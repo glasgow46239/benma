@@ -1395,3 +1395,27 @@ date,pollster,sample,option,value,base,n_merged
 2026-11-21,More in Common,Southern England,Positive,11.9,,3
 2026-11-21,More in Common,Wales,Negative,42.5,,1
 2026-11-21,More in Common,Wales,Positive,18.2,,1
+2026-11-26,Survation,18-34,Negative,26.7,1102,4
+2026-11-26,Survation,18-34,Positive,37.0,1102,4
+2026-11-26,Survation,35-49,Negative,42.4,1328,4
+2026-11-26,Survation,35-49,Positive,21.4,1328,4
+2026-11-26,Survation,50-64,Negative,55.3,644,2
+2026-11-26,Survation,50-64,Positive,15.9,644,2
+2026-11-26,Survation,65+,Negative,65.2,944,2
+2026-11-26,Survation,65+,Positive,8.7,944,2
+2026-11-26,Survation,ABC1,Negative,44.5,2290,2
+2026-11-26,Survation,ABC1,Positive,26.1,2290,2
+2026-11-26,Survation,C2DE,Negative,46.8,1728,2
+2026-11-26,Survation,C2DE,Positive,16.1,1728,2
+2026-11-26,Survation,London,Negative,37.4,522,2
+2026-11-26,Survation,London,Positive,30.6,522,2
+2026-11-26,Survation,Midlands,Negative,43.7,646,4
+2026-11-26,Survation,Midlands,Positive,22.1,646,4
+2026-11-26,Survation,Northern England,Negative,46.6,768,4
+2026-11-26,Survation,Northern England,Positive,22.0,768,4
+2026-11-26,Survation,Overall,Negative,45.6,4018,2
+2026-11-26,Survation,Overall,Positive,21.9,4018,2
+2026-11-26,Survation,Scotland,Negative,42.0,336,2
+2026-11-26,Survation,Scotland,Positive,23.1,336,2
+2026-11-26,Survation,Southern England,Negative,49.2,1280,6
+2026-11-26,Survation,Southern England,Positive,18.2,1280,6
