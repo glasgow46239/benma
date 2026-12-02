@@ -2613,3 +2613,35 @@ date,pollster,sample,option,value,base,n_merged
 2026-11-26,Survation,Scotland,Positive,31.8,336,2
 2026-11-26,Survation,Southern England,Negative,50.3,1280,6
 2026-11-26,Survation,Southern England,Positive,32.4,1280,6
+2026-11-28,Deltapoll,18-34,Negative,53.9,543,2
+2026-11-28,Deltapoll,18-34,Positive,34.6,543,2
+2026-11-28,Deltapoll,35-49,Negative,50.0,697,1
+2026-11-28,Deltapoll,35-49,Positive,40.0,697,1
+2026-11-28,Deltapoll,50-64,Negative,55.0,350,1
+2026-11-28,Deltapoll,50-64,Positive,41.0,350,1
+2026-11-28,Deltapoll,65+,Negative,59.0,485,1
+2026-11-28,Deltapoll,65+,Positive,38.0,485,1
+2026-11-28,Deltapoll,Overall,Negative,54.0,2076,1
+2026-11-28,Deltapoll,Overall,Positive,39.0,2076,1
+2026-11-29,More in Common,18-34,Negative,45.2,,2
+2026-11-29,More in Common,18-34,Positive,24.8,,2
+2026-11-29,More in Common,35-49,Negative,50.8,,2
+2026-11-29,More in Common,35-49,Positive,20.6,,2
+2026-11-29,More in Common,50-64,Negative,59.9,,1
+2026-11-29,More in Common,50-64,Positive,27.5,,1
+2026-11-29,More in Common,65+,Negative,56.2,,2
+2026-11-29,More in Common,65+,Positive,24.9,,2
+2026-11-29,More in Common,London,Negative,47.0,,1
+2026-11-29,More in Common,London,Positive,28.4,,1
+2026-11-29,More in Common,Midlands,Negative,50.4,,2
+2026-11-29,More in Common,Midlands,Positive,25.7,,2
+2026-11-29,More in Common,Northern England,Negative,53.1,,3
+2026-11-29,More in Common,Northern England,Positive,22.0,,3
+2026-11-29,More in Common,Overall,Negative,51.4,,1
+2026-11-29,More in Common,Overall,Positive,24.3,,1
+2026-11-29,More in Common,Scotland,Negative,61.1,,1
+2026-11-29,More in Common,Scotland,Positive,20.9,,1
+2026-11-29,More in Common,Southern England,Negative,50.1,,3
+2026-11-29,More in Common,Southern England,Positive,24.9,,3
+2026-11-29,More in Common,Wales,Negative,52.0,,1
+2026-11-29,More in Common,Wales,Positive,27.6,,1

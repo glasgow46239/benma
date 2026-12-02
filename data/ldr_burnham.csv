@@ -1015,3 +1015,51 @@ date,pollster,sample,option,value,base,n_merged
 2026-11-26,Survation,Scotland,Positive,47.6,336,2
 2026-11-26,Survation,Southern England,Negative,39.5,1280,6
 2026-11-26,Survation,Southern England,Positive,40.2,1280,6
+2026-11-28,Deltapoll,18-34,Negative,29.0,543,2
+2026-11-28,Deltapoll,18-34,Positive,61.2,543,2
+2026-11-28,Deltapoll,35-49,Negative,40.0,697,1
+2026-11-28,Deltapoll,35-49,Positive,50.0,697,1
+2026-11-28,Deltapoll,50-64,Negative,53.0,350,1
+2026-11-28,Deltapoll,50-64,Positive,40.0,350,1
+2026-11-28,Deltapoll,65+,Negative,54.0,485,1
+2026-11-28,Deltapoll,65+,Positive,39.0,485,1
+2026-11-28,Deltapoll,ABC1,Negative,42.0,1165,1
+2026-11-28,Deltapoll,ABC1,Positive,51.0,1165,1
+2026-11-28,Deltapoll,C2DE,Negative,43.0,901,1
+2026-11-28,Deltapoll,C2DE,Positive,46.0,901,1
+2026-11-28,Deltapoll,London,Negative,41.0,289,1
+2026-11-28,Deltapoll,London,Positive,54.0,289,1
+2026-11-28,Deltapoll,Midlands,Negative,43.0,347,1
+2026-11-28,Deltapoll,Midlands,Positive,48.0,347,1
+2026-11-28,Deltapoll,Northern England,Negative,43.0,500,1
+2026-11-28,Deltapoll,Northern England,Positive,49.0,500,1
+2026-11-28,Deltapoll,Overall,Negative,43.0,2076,1
+2026-11-28,Deltapoll,Overall,Positive,49.0,2076,1
+2026-11-28,Deltapoll,Scotland,Negative,34.0,178,1
+2026-11-28,Deltapoll,Scotland,Positive,57.0,178,1
+2026-11-28,Deltapoll,Southern England,Negative,46.0,659,1
+2026-11-28,Deltapoll,Southern England,Positive,45.0,659,1
+2026-11-28,Deltapoll,Wales,Negative,41.0,103,1
+2026-11-28,Deltapoll,Wales,Positive,47.0,103,1
+2026-11-29,More in Common,18-34,Negative,16.6,,2
+2026-11-29,More in Common,18-34,Positive,52.8,,2
+2026-11-29,More in Common,35-49,Negative,30.6,,2
+2026-11-29,More in Common,35-49,Positive,36.8,,2
+2026-11-29,More in Common,50-64,Negative,43.6,,1
+2026-11-29,More in Common,50-64,Positive,32.8,,1
+2026-11-29,More in Common,65+,Negative,43.6,,2
+2026-11-29,More in Common,65+,Positive,32.5,,2
+2026-11-29,More in Common,London,Negative,29.8,,1
+2026-11-29,More in Common,London,Positive,44.4,,1
+2026-11-29,More in Common,Midlands,Negative,34.1,,2
+2026-11-29,More in Common,Midlands,Positive,35.1,,2
+2026-11-29,More in Common,Northern England,Negative,31.7,,3
+2026-11-29,More in Common,Northern England,Positive,39.8,,3
+2026-11-29,More in Common,Overall,Negative,32.5,,1
+2026-11-29,More in Common,Overall,Positive,39.2,,1
+2026-11-29,More in Common,Scotland,Negative,29.0,,1
+2026-11-29,More in Common,Scotland,Positive,43.2,,1
+2026-11-29,More in Common,Southern England,Negative,32.0,,3
+2026-11-29,More in Common,Southern England,Positive,40.2,,3
+2026-11-29,More in Common,Wales,Negative,52.0,,1
+2026-11-29,More in Common,Wales,Positive,21.2,,1
