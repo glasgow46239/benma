@@ -55919,3 +55919,384 @@ date,pollster,sample,option,value,base,n_merged
 2026-12-02,Find Out Now,Wales,Oth,3.4,,1
 2026-12-02,Find Out Now,Wales,PC,22.3,,1
 2026-12-02,Find Out Now,Wales,Ref,23.1,,1
+2026-12-06,More in Common,18-34,Con,15.8,,2
+2026-12-06,More in Common,18-34,Grn,24.4,,2
+2026-12-06,More in Common,18-34,LDem,7.0,,2
+2026-12-06,More in Common,18-34,Lab,33.1,,2
+2026-12-06,More in Common,18-34,Oth,1.1,,2
+2026-12-06,More in Common,18-34,PC,0.5,,2
+2026-12-06,More in Common,18-34,Ref,12.6,,2
+2026-12-06,More in Common,18-34,SNP,1.4,,2
+2026-12-06,More in Common,35-49,Con,18.8,,2
+2026-12-06,More in Common,35-49,Grn,10.3,,2
+2026-12-06,More in Common,35-49,LDem,10.1,,2
+2026-12-06,More in Common,35-49,Lab,30.6,,2
+2026-12-06,More in Common,35-49,Oth,0.0,,2
+2026-12-06,More in Common,35-49,PC,0.3,,2
+2026-12-06,More in Common,35-49,Ref,16.5,,2
+2026-12-06,More in Common,35-49,SNP,3.5,,2
+2026-12-06,More in Common,50-64,Con,28.1,,1
+2026-12-06,More in Common,50-64,Grn,3.4,,1
+2026-12-06,More in Common,50-64,LDem,9.9,,1
+2026-12-06,More in Common,50-64,Lab,15.7,,1
+2026-12-06,More in Common,50-64,Oth,2.8,,1
+2026-12-06,More in Common,50-64,PC,0.8,,1
+2026-12-06,More in Common,50-64,Ref,30.0,,1
+2026-12-06,More in Common,50-64,SNP,2.6,,1
+2026-12-06,More in Common,65+,Con,35.4,,2
+2026-12-06,More in Common,65+,Grn,1.8,,2
+2026-12-06,More in Common,65+,LDem,12.4,,2
+2026-12-06,More in Common,65+,Lab,21.0,,2
+2026-12-06,More in Common,65+,Oth,0.9,,2
+2026-12-06,More in Common,65+,PC,0.8,,2
+2026-12-06,More in Common,65+,Ref,21.5,,2
+2026-12-06,More in Common,65+,SNP,2.1,,2
+2026-12-06,More in Common,London,Con,29.2,,1
+2026-12-06,More in Common,London,Grn,9.6,,1
+2026-12-06,More in Common,London,LDem,6.3,,1
+2026-12-06,More in Common,London,Lab,30.1,,1
+2026-12-06,More in Common,London,Oth,0.4,,1
+2026-12-06,More in Common,London,Ref,19.5,,1
+2026-12-06,More in Common,Midlands,Con,22.2,,2
+2026-12-06,More in Common,Midlands,Grn,10.8,,2
+2026-12-06,More in Common,Midlands,LDem,7.5,,2
+2026-12-06,More in Common,Midlands,Lab,29.8,,2
+2026-12-06,More in Common,Midlands,Oth,3.5,,2
+2026-12-06,More in Common,Midlands,Ref,18.4,,2
+2026-12-06,More in Common,Northern England,Con,26.3,,3
+2026-12-06,More in Common,Northern England,Grn,6.9,,3
+2026-12-06,More in Common,Northern England,LDem,10.3,,3
+2026-12-06,More in Common,Northern England,Lab,29.4,,3
+2026-12-06,More in Common,Northern England,Oth,0.8,,3
+2026-12-06,More in Common,Northern England,Ref,22.1,,3
+2026-12-06,More in Common,Overall,Con,24.6,,1
+2026-12-06,More in Common,Overall,Grn,9.1,,1
+2026-12-06,More in Common,Overall,LDem,9.8,,1
+2026-12-06,More in Common,Overall,Lab,27.0,,1
+2026-12-06,More in Common,Overall,Oth,1.1,,1
+2026-12-06,More in Common,Overall,PC,0.6,,1
+2026-12-06,More in Common,Overall,Ref,19.1,,1
+2026-12-06,More in Common,Overall,SNP,2.4,,1
+2026-12-06,More in Common,Scotland,Con,10.0,,1
+2026-12-06,More in Common,Scotland,Grn,15.4,,1
+2026-12-06,More in Common,Scotland,LDem,11.0,,1
+2026-12-06,More in Common,Scotland,Lab,20.6,,1
+2026-12-06,More in Common,Scotland,Oth,0.0,,1
+2026-12-06,More in Common,Scotland,Ref,10.9,,1
+2026-12-06,More in Common,Scotland,SNP,26.3,,1
+2026-12-06,More in Common,Southern England,Con,26.3,,3
+2026-12-06,More in Common,Southern England,Grn,9.0,,3
+2026-12-06,More in Common,Southern England,LDem,13.6,,3
+2026-12-06,More in Common,Southern England,Lab,23.4,,3
+2026-12-06,More in Common,Southern England,Oth,0.6,,3
+2026-12-06,More in Common,Southern England,Ref,18.6,,3
+2026-12-06,More in Common,Wales,Con,18.7,,1
+2026-12-06,More in Common,Wales,Grn,4.3,,1
+2026-12-06,More in Common,Wales,LDem,2.4,,1
+2026-12-06,More in Common,Wales,Lab,30.8,,1
+2026-12-06,More in Common,Wales,Oth,0.0,,1
+2026-12-06,More in Common,Wales,PC,12.0,,1
+2026-12-06,More in Common,Wales,Ref,28.7,,1
+2026-12-06,YouGov,18-34,Con,16.0,233,1
+2026-12-06,YouGov,18-34,Grn,28.0,233,1
+2026-12-06,YouGov,18-34,LDem,15.0,233,1
+2026-12-06,YouGov,18-34,Lab,27.0,233,1
+2026-12-06,YouGov,18-34,Oth,0.0,233,1
+2026-12-06,YouGov,18-34,PC,1.0,233,1
+2026-12-06,YouGov,18-34,Ref,6.0,233,1
+2026-12-06,YouGov,18-34,SNP,6.0,233,1
+2026-12-06,YouGov,35-49,Con,15.0,915,1
+2026-12-06,YouGov,35-49,Grn,17.0,915,1
+2026-12-06,YouGov,35-49,LDem,13.0,915,1
+2026-12-06,YouGov,35-49,Lab,33.0,915,1
+2026-12-06,YouGov,35-49,Oth,1.0,915,1
+2026-12-06,YouGov,35-49,PC,3.0,915,1
+2026-12-06,YouGov,35-49,Ref,12.0,915,1
+2026-12-06,YouGov,35-49,SNP,3.0,915,1
+2026-12-06,YouGov,50-64,Con,21.0,549,1
+2026-12-06,YouGov,50-64,Grn,6.0,549,1
+2026-12-06,YouGov,50-64,LDem,14.0,549,1
+2026-12-06,YouGov,50-64,Lab,25.0,549,1
+2026-12-06,YouGov,50-64,Oth,3.0,549,1
+2026-12-06,YouGov,50-64,PC,1.0,549,1
+2026-12-06,YouGov,50-64,Ref,23.0,549,1
+2026-12-06,YouGov,50-64,SNP,2.0,549,1
+2026-12-06,YouGov,65+,Con,31.0,524,1
+2026-12-06,YouGov,65+,Grn,3.0,524,1
+2026-12-06,YouGov,65+,LDem,14.0,524,1
+2026-12-06,YouGov,65+,Lab,19.0,524,1
+2026-12-06,YouGov,65+,Oth,1.0,524,1
+2026-12-06,YouGov,65+,PC,1.0,524,1
+2026-12-06,YouGov,65+,Ref,27.0,524,1
+2026-12-06,YouGov,65+,SNP,2.0,524,1
+2026-12-06,YouGov,England,Con,24.0,1921,1
+2026-12-06,YouGov,England,Grn,10.0,1921,1
+2026-12-06,YouGov,England,LDem,14.0,1921,1
+2026-12-06,YouGov,England,Lab,27.0,1921,1
+2026-12-06,YouGov,England,Oth,1.0,1921,1
+2026-12-06,YouGov,England,Ref,20.0,1921,1
+2026-12-06,YouGov,London,Con,18.0,269,1
+2026-12-06,YouGov,London,Grn,20.0,269,1
+2026-12-06,YouGov,London,LDem,13.0,269,1
+2026-12-06,YouGov,London,Lab,35.0,269,1
+2026-12-06,YouGov,London,Oth,2.0,269,1
+2026-12-06,YouGov,London,Ref,13.0,269,1
+2026-12-06,YouGov,Midlands,Con,29.0,364,1
+2026-12-06,YouGov,Midlands,Grn,7.0,364,1
+2026-12-06,YouGov,Midlands,LDem,7.0,364,1
+2026-12-06,YouGov,Midlands,Lab,30.0,364,1
+2026-12-06,YouGov,Midlands,Oth,2.0,364,1
+2026-12-06,YouGov,Midlands,Ref,21.0,364,1
+2026-12-06,YouGov,Northern England,Con,19.0,526,1
+2026-12-06,YouGov,Northern England,Grn,11.0,526,1
+2026-12-06,YouGov,Northern England,LDem,9.0,526,1
+2026-12-06,YouGov,Northern England,Lab,33.0,526,1
+2026-12-06,YouGov,Northern England,Oth,1.0,526,1
+2026-12-06,YouGov,Northern England,Ref,24.0,526,1
+2026-12-06,YouGov,Overall,Con,22.0,2221,1
+2026-12-06,YouGov,Overall,Grn,10.0,2221,1
+2026-12-06,YouGov,Overall,LDem,13.0,2221,1
+2026-12-06,YouGov,Overall,Lab,26.0,2221,1
+2026-12-06,YouGov,Overall,Oth,1.0,2221,1
+2026-12-06,YouGov,Overall,PC,2.0,2221,1
+2026-12-06,YouGov,Overall,Ref,20.0,2221,1
+2026-12-06,YouGov,Overall,SNP,3.0,2221,1
+2026-12-06,YouGov,Scotland,Con,8.0,193,1
+2026-12-06,YouGov,Scotland,Grn,9.0,193,1
+2026-12-06,YouGov,Scotland,LDem,14.0,193,1
+2026-12-06,YouGov,Scotland,Lab,18.0,193,1
+2026-12-06,YouGov,Scotland,Oth,1.0,193,1
+2026-12-06,YouGov,Scotland,Ref,14.0,193,1
+2026-12-06,YouGov,Scotland,SNP,31.0,193,1
+2026-12-06,YouGov,Wales,Con,10.0,107,1
+2026-12-06,YouGov,Wales,Grn,7.0,107,1
+2026-12-06,YouGov,Wales,LDem,1.0,107,1
+2026-12-06,YouGov,Wales,Lab,19.0,107,1
+2026-12-06,YouGov,Wales,Oth,3.0,107,1
+2026-12-06,YouGov,Wales,PC,36.0,107,1
+2026-12-06,YouGov,Wales,Ref,23.0,107,1
+2026-12-09,Find Out Now,18-34,Con,8.1,,1
+2026-12-09,Find Out Now,18-34,Grn,25.2,,1
+2026-12-09,Find Out Now,18-34,LDem,9.7,,1
+2026-12-09,Find Out Now,18-34,Lab,33.3,,1
+2026-12-09,Find Out Now,18-34,Oth,5.4,,1
+2026-12-09,Find Out Now,18-34,PC,1.0,,1
+2026-12-09,Find Out Now,18-34,Ref,16.4,,1
+2026-12-09,Find Out Now,18-34,SNP,1.1,,1
+2026-12-09,Find Out Now,35-49,Con,12.8,,2
+2026-12-09,Find Out Now,35-49,Grn,16.4,,2
+2026-12-09,Find Out Now,35-49,LDem,11.3,,2
+2026-12-09,Find Out Now,35-49,Lab,36.1,,2
+2026-12-09,Find Out Now,35-49,Oth,5.9,,2
+2026-12-09,Find Out Now,35-49,PC,2.1,,2
+2026-12-09,Find Out Now,35-49,Ref,12.2,,2
+2026-12-09,Find Out Now,35-49,SNP,3.1,,2
+2026-12-09,Find Out Now,50-64,Con,25.1,,1
+2026-12-09,Find Out Now,50-64,Grn,4.6,,1
+2026-12-09,Find Out Now,50-64,LDem,8.5,,1
+2026-12-09,Find Out Now,50-64,Lab,20.5,,1
+2026-12-09,Find Out Now,50-64,Oth,6.7,,1
+2026-12-09,Find Out Now,50-64,PC,1.4,,1
+2026-12-09,Find Out Now,50-64,Ref,28.9,,1
+2026-12-09,Find Out Now,50-64,SNP,4.3,,1
+2026-12-09,Find Out Now,65+,Con,37.2,,2
+2026-12-09,Find Out Now,65+,Grn,3.1,,2
+2026-12-09,Find Out Now,65+,LDem,8.8,,2
+2026-12-09,Find Out Now,65+,Lab,13.2,,2
+2026-12-09,Find Out Now,65+,Oth,5.1,,2
+2026-12-09,Find Out Now,65+,PC,2.0,,2
+2026-12-09,Find Out Now,65+,Ref,28.9,,2
+2026-12-09,Find Out Now,65+,SNP,1.5,,2
+2026-12-09,Find Out Now,London,Con,25.4,,1
+2026-12-09,Find Out Now,London,Grn,11.3,,1
+2026-12-09,Find Out Now,London,LDem,7.8,,1
+2026-12-09,Find Out Now,London,Lab,39.3,,1
+2026-12-09,Find Out Now,London,Oth,2.9,,1
+2026-12-09,Find Out Now,London,Ref,13.4,,1
+2026-12-09,Find Out Now,Midlands,Con,25.4,,2
+2026-12-09,Find Out Now,Midlands,Grn,13.8,,2
+2026-12-09,Find Out Now,Midlands,LDem,6.3,,2
+2026-12-09,Find Out Now,Midlands,Lab,22.8,,2
+2026-12-09,Find Out Now,Midlands,Oth,5.8,,2
+2026-12-09,Find Out Now,Midlands,Ref,25.9,,2
+2026-12-09,Find Out Now,Northern England,Con,15.3,,3
+2026-12-09,Find Out Now,Northern England,Grn,11.8,,3
+2026-12-09,Find Out Now,Northern England,LDem,4.9,,3
+2026-12-09,Find Out Now,Northern England,Lab,36.7,,3
+2026-12-09,Find Out Now,Northern England,Oth,7.5,,3
+2026-12-09,Find Out Now,Northern England,Ref,23.6,,3
+2026-12-09,Find Out Now,Overall,Con,21.3,,1
+2026-12-09,Find Out Now,Overall,Grn,11.8,,1
+2026-12-09,Find Out Now,Overall,LDem,9.9,,1
+2026-12-09,Find Out Now,Overall,Lab,26.2,,1
+2026-12-09,Find Out Now,Overall,Oth,5.7,,1
+2026-12-09,Find Out Now,Overall,PC,1.8,,1
+2026-12-09,Find Out Now,Overall,Ref,20.7,,1
+2026-12-09,Find Out Now,Overall,SNP,2.6,,1
+2026-12-09,Find Out Now,Scotland,Con,15.3,,1
+2026-12-09,Find Out Now,Scotland,Grn,12.3,,1
+2026-12-09,Find Out Now,Scotland,LDem,14.1,,1
+2026-12-09,Find Out Now,Scotland,Lab,11.7,,1
+2026-12-09,Find Out Now,Scotland,Oth,5.7,,1
+2026-12-09,Find Out Now,Scotland,Ref,11.1,,1
+2026-12-09,Find Out Now,Scotland,SNP,29.7,,1
+2026-12-09,Find Out Now,Southern England,Con,23.2,,3
+2026-12-09,Find Out Now,Southern England,Grn,13.0,,3
+2026-12-09,Find Out Now,Southern England,LDem,15.6,,3
+2026-12-09,Find Out Now,Southern England,Lab,19.8,,3
+2026-12-09,Find Out Now,Southern England,Oth,6.1,,3
+2026-12-09,Find Out Now,Southern England,Ref,22.0,,3
+2026-12-09,Find Out Now,Wales,Con,16.0,,1
+2026-12-09,Find Out Now,Wales,Grn,5.5,,1
+2026-12-09,Find Out Now,Wales,LDem,5.9,,1
+2026-12-09,Find Out Now,Wales,Lab,11.6,,1
+2026-12-09,Find Out Now,Wales,Oth,7.3,,1
+2026-12-09,Find Out Now,Wales,PC,30.5,,1
+2026-12-09,Find Out Now,Wales,Ref,23.2,,1
+2026-12-09,Survation,18-34,Con,11.5,441,2
+2026-12-09,Survation,18-34,Grn,19.2,441,2
+2026-12-09,Survation,18-34,LDem,5.8,441,2
+2026-12-09,Survation,18-34,Lab,35.2,441,2
+2026-12-09,Survation,18-34,Oth,6.8,441,2
+2026-12-09,Survation,18-34,PC,1.1,441,2
+2026-12-09,Survation,18-34,Ref,15.2,441,2
+2026-12-09,Survation,18-34,SNP,3.1,441,2
+2026-12-09,Survation,35-49,Con,17.3,557,2
+2026-12-09,Survation,35-49,Grn,6.5,557,2
+2026-12-09,Survation,35-49,LDem,6.5,557,2
+2026-12-09,Survation,35-49,Lab,37.0,557,2
+2026-12-09,Survation,35-49,Oth,5.1,557,2
+2026-12-09,Survation,35-49,PC,1.2,557,2
+2026-12-09,Survation,35-49,Ref,19.4,557,2
+2026-12-09,Survation,35-49,SNP,2.3,557,2
+2026-12-09,Survation,50-64,Con,19.5,276,1
+2026-12-09,Survation,50-64,Grn,2.9,276,1
+2026-12-09,Survation,50-64,LDem,9.1,276,1
+2026-12-09,Survation,50-64,Lab,25.0,276,1
+2026-12-09,Survation,50-64,Oth,3.4,276,1
+2026-12-09,Survation,50-64,PC,1.2,276,1
+2026-12-09,Survation,50-64,Ref,32.5,276,1
+2026-12-09,Survation,50-64,SNP,2.8,276,1
+2026-12-09,Survation,65+,Con,30.4,438,1
+2026-12-09,Survation,65+,Grn,2.8,438,1
+2026-12-09,Survation,65+,LDem,12.0,438,1
+2026-12-09,Survation,65+,Lab,17.2,438,1
+2026-12-09,Survation,65+,Oth,2.2,438,1
+2026-12-09,Survation,65+,PC,0.9,438,1
+2026-12-09,Survation,65+,Ref,29.4,438,1
+2026-12-09,Survation,65+,SNP,2.9,438,1
+2026-12-09,Survation,London,Con,18.5,222,1
+2026-12-09,Survation,London,Grn,12.9,222,1
+2026-12-09,Survation,London,LDem,7.7,222,1
+2026-12-09,Survation,London,Lab,38.5,222,1
+2026-12-09,Survation,London,Oth,0.9,222,1
+2026-12-09,Survation,London,Ref,19.0,222,1
+2026-12-09,Survation,Midlands,Con,24.8,270,2
+2026-12-09,Survation,Midlands,Grn,7.6,270,2
+2026-12-09,Survation,Midlands,LDem,5.2,270,2
+2026-12-09,Survation,Midlands,Lab,32.5,270,2
+2026-12-09,Survation,Midlands,Oth,0.9,122,1
+2026-12-09,Survation,Midlands,Ref,23.8,270,2
+2026-12-09,Survation,Northern England,Con,17.1,327,2
+2026-12-09,Survation,Northern England,Grn,8.7,327,2
+2026-12-09,Survation,Northern England,LDem,5.9,327,2
+2026-12-09,Survation,Northern England,Lab,38.6,327,2
+2026-12-09,Survation,Northern England,Oth,2.0,327,2
+2026-12-09,Survation,Northern England,Ref,23.5,327,2
+2026-12-09,Survation,Overall,Con,19.5,1712,1
+2026-12-09,Survation,Overall,Grn,8.2,1712,1
+2026-12-09,Survation,Overall,LDem,8.1,1712,1
+2026-12-09,Survation,Overall,Lab,29.5,1712,1
+2026-12-09,Survation,Overall,Oth,4.5,1712,1
+2026-12-09,Survation,Overall,PC,1.1,1712,1
+2026-12-09,Survation,Overall,Ref,23.0,1712,1
+2026-12-09,Survation,Overall,SNP,2.8,1712,1
+2026-12-09,Survation,Scotland,Con,16.1,140,1
+2026-12-09,Survation,Scotland,Grn,5.4,140,1
+2026-12-09,Survation,Scotland,LDem,4.6,140,1
+2026-12-09,Survation,Scotland,Lab,23.8,140,1
+2026-12-09,Survation,Scotland,Ref,15.4,140,1
+2026-12-09,Survation,Scotland,SNP,33.7,140,1
+2026-12-09,Survation,Southern England,Con,23.2,547,3
+2026-12-09,Survation,Southern England,Grn,8.2,547,3
+2026-12-09,Survation,Southern England,LDem,13.4,547,3
+2026-12-09,Survation,Southern England,Lab,22.5,547,3
+2026-12-09,Survation,Southern England,Oth,1.9,396,2
+2026-12-09,Survation,Southern England,Ref,29.6,547,3
+2026-12-10,Opinium,18-34,Con,9.8,434,1
+2026-12-10,Opinium,18-34,Grn,19.8,434,1
+2026-12-10,Opinium,18-34,LDem,7.0,434,1
+2026-12-10,Opinium,18-34,Lab,36.4,434,1
+2026-12-10,Opinium,18-34,Oth,2.6,434,1
+2026-12-10,Opinium,18-34,PC,0.5,434,1
+2026-12-10,Opinium,18-34,Ref,20.8,434,1
+2026-12-10,Opinium,18-34,SNP,3.2,434,1
+2026-12-10,Opinium,35-49,Con,15.5,351,1
+2026-12-10,Opinium,35-49,Grn,11.4,351,1
+2026-12-10,Opinium,35-49,LDem,10.0,351,1
+2026-12-10,Opinium,35-49,Lab,30.6,351,1
+2026-12-10,Opinium,35-49,Oth,4.6,351,1
+2026-12-10,Opinium,35-49,PC,0.2,351,1
+2026-12-10,Opinium,35-49,Ref,23.1,351,1
+2026-12-10,Opinium,35-49,SNP,4.4,351,1
+2026-12-10,Opinium,50-64,Con,24.5,378,1
+2026-12-10,Opinium,50-64,Grn,5.2,378,1
+2026-12-10,Opinium,50-64,LDem,12.4,378,1
+2026-12-10,Opinium,50-64,Lab,29.0,378,1
+2026-12-10,Opinium,50-64,Oth,7.0,378,1
+2026-12-10,Opinium,50-64,PC,0.4,378,1
+2026-12-10,Opinium,50-64,Ref,17.9,378,1
+2026-12-10,Opinium,50-64,SNP,3.5,378,1
+2026-12-10,Opinium,65+,Con,33.1,365,1
+2026-12-10,Opinium,65+,Grn,3.6,365,1
+2026-12-10,Opinium,65+,LDem,8.6,365,1
+2026-12-10,Opinium,65+,Lab,17.7,365,1
+2026-12-10,Opinium,65+,Oth,6.0,365,1
+2026-12-10,Opinium,65+,PC,1.6,365,1
+2026-12-10,Opinium,65+,Ref,26.9,365,1
+2026-12-10,Opinium,65+,SNP,2.6,365,1
+2026-12-10,Opinium,London,Con,22.0,212,1
+2026-12-10,Opinium,London,Grn,9.2,212,1
+2026-12-10,Opinium,London,LDem,12.1,212,1
+2026-12-10,Opinium,London,Lab,37.5,212,1
+2026-12-10,Opinium,London,Oth,3.4,212,1
+2026-12-10,Opinium,London,Ref,15.8,212,1
+2026-12-10,Opinium,Midlands,Con,19.1,248,2
+2026-12-10,Opinium,Midlands,Grn,11.2,248,2
+2026-12-10,Opinium,Midlands,LDem,7.7,248,2
+2026-12-10,Opinium,Midlands,Lab,29.5,248,2
+2026-12-10,Opinium,Midlands,Oth,5.6,248,2
+2026-12-10,Opinium,Midlands,Ref,27.0,248,2
+2026-12-10,Opinium,Northern England,Con,15.6,170,1
+2026-12-10,Opinium,Northern England,Grn,12.2,170,1
+2026-12-10,Opinium,Northern England,LDem,7.7,170,1
+2026-12-10,Opinium,Northern England,Lab,37.8,170,1
+2026-12-10,Opinium,Northern England,Oth,3.8,170,1
+2026-12-10,Opinium,Northern England,Ref,22.9,170,1
+2026-12-10,Opinium,Overall,Con,20.3,1528,1
+2026-12-10,Opinium,Overall,Grn,10.4,1528,1
+2026-12-10,Opinium,Overall,LDem,9.4,1528,1
+2026-12-10,Opinium,Overall,Lab,28.8,1528,1
+2026-12-10,Opinium,Overall,Oth,5.0,1528,1
+2026-12-10,Opinium,Overall,PC,0.7,1528,1
+2026-12-10,Opinium,Overall,Ref,22.1,1528,1
+2026-12-10,Opinium,Overall,SNP,3.4,1528,1
+2026-12-10,Opinium,Scotland,Con,12.8,142,1
+2026-12-10,Opinium,Scotland,Grn,7.3,142,1
+2026-12-10,Opinium,Scotland,LDem,6.2,142,1
+2026-12-10,Opinium,Scotland,Lab,18.9,142,1
+2026-12-10,Opinium,Scotland,Oth,2.4,142,1
+2026-12-10,Opinium,Scotland,Ref,15.6,142,1
+2026-12-10,Opinium,Scotland,SNP,36.9,142,1
+2026-12-10,Opinium,Southern England,Con,26.6,486,3
+2026-12-10,Opinium,Southern England,Grn,10.4,486,3
+2026-12-10,Opinium,Southern England,LDem,11.9,486,3
+2026-12-10,Opinium,Southern England,Lab,23.4,486,3
+2026-12-10,Opinium,Southern England,Oth,6.6,486,3
+2026-12-10,Opinium,Southern England,Ref,21.1,486,3
+2026-12-10,Opinium,Yorkshire and Humberside,Con,15.5,130,1
+2026-12-10,Opinium,Yorkshire and Humberside,Grn,10.1,130,1
+2026-12-10,Opinium,Yorkshire and Humberside,LDem,9.6,130,1
+2026-12-10,Opinium,Yorkshire and Humberside,Lab,36.0,130,1
+2026-12-10,Opinium,Yorkshire and Humberside,Oth,4.8,130,1
+2026-12-10,Opinium,Yorkshire and Humberside,Ref,24.1,130,1
