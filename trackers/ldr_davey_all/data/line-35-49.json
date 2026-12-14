@@ -2,7 +2,7 @@
   "meta": {
     "trackerName": "Leadership view",
     "subgroup": "35-49",
-    "generated": "2026-12-13T20:47:33Z",
+    "generated": "2026-12-14T17:31:57Z",
     "bandwidthDays": 100,
     "minPollsInWindow": 2,
     "bootstrapIterations": 200,

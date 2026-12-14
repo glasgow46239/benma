@@ -2,14 +2,14 @@
   "meta": {
     "trackerName": "Leadership view",
     "subgroup": "C2DE voters",
-    "generated": "2026-12-13T20:49:05Z",
+    "generated": "2026-12-14T17:33:20Z",
     "bandwidthDays": 80,
     "minPollsInWindow": 2,
     "bootstrapIterations": 200,
     "headline": "Negative lead (C2DE voters) at 53.5%",
     "intro": "Latest poll: Survation \u00b7 9 December 2026 \u00b7 Negative 53.5% \u00b7 Positive 17.2%",
     "latestSmoothed": {
-      "Positive": 16.83,
+      "Positive": 16.87,
       "Negative": 51.44
     },
     "latestPollDate": "09-Dec-2026"
@@ -1081,7 +1081,7 @@
       {
         "t": 20712,
         "date": "2026-09-16",
-        "value": 18.2,
+        "value": 18.21,
         "low": 14.92,
         "high": 22.55,
         "sparse": false,
@@ -1126,7 +1126,7 @@
       {
         "t": 20717,
         "date": "2026-09-21",
-        "value": 18.13,
+        "value": 18.14,
         "low": 14.89,
         "high": 22.31,
         "sparse": false,
@@ -1135,7 +1135,7 @@
       {
         "t": 20718,
         "date": "2026-09-22",
-        "value": 18.11,
+        "value": 18.12,
         "low": 14.89,
         "high": 22.21,
         "sparse": false,
@@ -1153,7 +1153,7 @@
       {
         "t": 20720,
         "date": "2026-09-24",
-        "value": 18.06,
+        "value": 18.07,
         "low": 14.9,
         "high": 22.06,
         "sparse": false,
@@ -1162,18 +1162,18 @@
       {
         "t": 20721,
         "date": "2026-09-25",
-        "value": 18.03,
+        "value": 18.04,
         "low": 14.9,
-        "high": 22.06,
+        "high": 22.07,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20722,
         "date": "2026-09-26",
-        "value": 18.0,
+        "value": 18.01,
         "low": 14.91,
-        "high": 21.96,
+        "high": 21.97,
         "sparse": false,
         "party": "Positive"
       },
@@ -1181,17 +1181,17 @@
         "t": 20723,
         "date": "2026-09-27",
         "value": 17.97,
-        "low": 14.91,
-        "high": 21.86,
+        "low": 14.92,
+        "high": 21.87,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20724,
         "date": "2026-09-28",
-        "value": 17.93,
-        "low": 14.92,
-        "high": 21.76,
+        "value": 17.94,
+        "low": 14.93,
+        "high": 21.77,
         "sparse": false,
         "party": "Positive"
       },
@@ -1208,7 +1208,7 @@
         "t": 20726,
         "date": "2026-09-30",
         "value": 17.86,
-        "low": 14.94,
+        "low": 14.95,
         "high": 21.47,
         "sparse": false,
         "party": "Positive"
@@ -1217,7 +1217,7 @@
         "t": 20727,
         "date": "2026-10-01",
         "value": 17.82,
-        "low": 14.95,
+        "low": 14.96,
         "high": 21.34,
         "sparse": false,
         "party": "Positive"
@@ -1225,7 +1225,7 @@
       {
         "t": 20728,
         "date": "2026-10-02",
-        "value": 17.77,
+        "value": 17.78,
         "low": 14.97,
         "high": 21.22,
         "sparse": false,
@@ -1234,9 +1234,9 @@
       {
         "t": 20729,
         "date": "2026-10-03",
-        "value": 17.73,
-        "low": 14.97,
-        "high": 21.22,
+        "value": 17.74,
+        "low": 14.98,
+        "high": 21.23,
         "sparse": false,
         "party": "Positive"
       },
@@ -1252,7 +1252,7 @@
       {
         "t": 20731,
         "date": "2026-10-05",
-        "value": 17.64,
+        "value": 17.65,
         "low": 14.94,
         "high": 21.02,
         "sparse": false,
@@ -1262,7 +1262,7 @@
         "t": 20732,
         "date": "2026-10-06",
         "value": 17.6,
-        "low": 14.89,
+        "low": 14.9,
         "high": 20.91,
         "sparse": false,
         "party": "Positive"
@@ -1270,8 +1270,8 @@
       {
         "t": 20733,
         "date": "2026-10-07",
-        "value": 17.55,
-        "low": 14.87,
+        "value": 17.56,
+        "low": 14.88,
         "high": 20.8,
         "sparse": false,
         "party": "Positive"
@@ -1279,7 +1279,7 @@
       {
         "t": 20734,
         "date": "2026-10-08",
-        "value": 17.5,
+        "value": 17.51,
         "low": 14.84,
         "high": 20.69,
         "sparse": false,
@@ -1288,9 +1288,9 @@
       {
         "t": 20735,
         "date": "2026-10-09",
-        "value": 17.45,
-        "low": 14.83,
-        "high": 20.58,
+        "value": 17.46,
+        "low": 14.84,
+        "high": 20.61,
         "sparse": false,
         "party": "Positive"
       },
@@ -1298,96 +1298,96 @@
         "t": 20736,
         "date": "2026-10-10",
         "value": 17.41,
-        "low": 14.82,
-        "high": 20.51,
+        "low": 14.83,
+        "high": 20.53,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20737,
         "date": "2026-10-11",
-        "value": 17.36,
+        "value": 17.37,
         "low": 14.8,
-        "high": 20.45,
+        "high": 20.46,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20738,
         "date": "2026-10-12",
-        "value": 17.31,
-        "low": 14.79,
-        "high": 20.33,
+        "value": 17.32,
+        "low": 14.8,
+        "high": 20.34,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20739,
         "date": "2026-10-13",
-        "value": 17.26,
+        "value": 17.27,
         "low": 14.81,
-        "high": 20.21,
+        "high": 20.23,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20740,
         "date": "2026-10-14",
-        "value": 17.22,
-        "low": 14.77,
-        "high": 20.12,
+        "value": 17.23,
+        "low": 14.78,
+        "high": 20.14,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20741,
         "date": "2026-10-15",
-        "value": 17.17,
-        "low": 14.72,
-        "high": 20.03,
+        "value": 17.18,
+        "low": 14.73,
+        "high": 20.05,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20742,
         "date": "2026-10-16",
-        "value": 17.12,
-        "low": 14.7,
-        "high": 19.94,
+        "value": 17.13,
+        "low": 14.71,
+        "high": 19.96,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20743,
         "date": "2026-10-17",
-        "value": 17.08,
-        "low": 14.68,
-        "high": 19.85,
+        "value": 17.09,
+        "low": 14.69,
+        "high": 19.87,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20744,
         "date": "2026-10-18",
-        "value": 17.03,
+        "value": 17.04,
         "low": 14.58,
-        "high": 19.76,
+        "high": 19.78,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20745,
         "date": "2026-10-19",
-        "value": 16.99,
+        "value": 17.0,
         "low": 14.5,
-        "high": 19.66,
+        "high": 19.67,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20746,
         "date": "2026-10-20",
-        "value": 16.94,
+        "value": 16.95,
         "low": 14.4,
         "high": 19.56,
         "sparse": false,
@@ -1396,70 +1396,70 @@
       {
         "t": 20747,
         "date": "2026-10-21",
-        "value": 16.89,
+        "value": 16.91,
         "low": 14.33,
-        "high": 19.46,
+        "high": 19.48,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20748,
         "date": "2026-10-22",
-        "value": 16.85,
+        "value": 16.86,
         "low": 14.29,
-        "high": 19.36,
+        "high": 19.39,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20749,
         "date": "2026-10-23",
-        "value": 16.81,
-        "low": 14.23,
-        "high": 19.27,
+        "value": 16.82,
+        "low": 14.24,
+        "high": 19.29,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20750,
         "date": "2026-10-24",
-        "value": 16.76,
+        "value": 16.78,
         "low": 14.08,
-        "high": 19.21,
+        "high": 19.22,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20751,
         "date": "2026-10-25",
-        "value": 16.72,
-        "low": 14.02,
-        "high": 19.14,
+        "value": 16.73,
+        "low": 14.03,
+        "high": 19.15,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20752,
         "date": "2026-10-26",
-        "value": 16.67,
-        "low": 13.98,
-        "high": 19.06,
+        "value": 16.69,
+        "low": 13.99,
+        "high": 19.08,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20753,
         "date": "2026-10-27",
-        "value": 16.63,
+        "value": 16.65,
         "low": 14.01,
-        "high": 18.99,
+        "high": 19.01,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20754,
         "date": "2026-10-28",
-        "value": 16.59,
+        "value": 16.61,
         "low": 13.99,
         "high": 18.88,
         "sparse": false,
@@ -1468,17 +1468,17 @@
       {
         "t": 20755,
         "date": "2026-10-29",
-        "value": 16.55,
+        "value": 16.56,
         "low": 13.94,
-        "high": 18.74,
+        "high": 18.75,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20756,
         "date": "2026-10-30",
-        "value": 16.51,
-        "low": 13.89,
+        "value": 16.52,
+        "low": 13.9,
         "high": 18.65,
         "sparse": false,
         "party": "Positive"
@@ -1486,8 +1486,8 @@
       {
         "t": 20757,
         "date": "2026-10-31",
-        "value": 16.47,
-        "low": 13.86,
+        "value": 16.48,
+        "low": 13.88,
         "high": 18.58,
         "sparse": false,
         "party": "Positive"
@@ -1495,8 +1495,8 @@
       {
         "t": 20758,
         "date": "2026-11-01",
-        "value": 16.43,
-        "low": 13.84,
+        "value": 16.45,
+        "low": 13.87,
         "high": 18.51,
         "sparse": false,
         "party": "Positive"
@@ -1504,8 +1504,8 @@
       {
         "t": 20759,
         "date": "2026-11-02",
-        "value": 16.39,
-        "low": 13.82,
+        "value": 16.41,
+        "low": 13.84,
         "high": 18.44,
         "sparse": false,
         "party": "Positive"
@@ -1513,8 +1513,8 @@
       {
         "t": 20760,
         "date": "2026-11-03",
-        "value": 16.35,
-        "low": 13.79,
+        "value": 16.37,
+        "low": 13.82,
         "high": 18.37,
         "sparse": false,
         "party": "Positive"
@@ -1522,8 +1522,8 @@
       {
         "t": 20761,
         "date": "2026-11-04",
-        "value": 16.32,
-        "low": 13.77,
+        "value": 16.33,
+        "low": 13.8,
         "high": 18.3,
         "sparse": false,
         "party": "Positive"
@@ -1531,44 +1531,44 @@
       {
         "t": 20762,
         "date": "2026-11-05",
-        "value": 16.28,
-        "low": 13.76,
-        "high": 18.21,
+        "value": 16.3,
+        "low": 13.79,
+        "high": 18.23,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20763,
         "date": "2026-11-06",
-        "value": 16.25,
-        "low": 13.74,
-        "high": 18.13,
+        "value": 16.27,
+        "low": 13.77,
+        "high": 18.14,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20764,
         "date": "2026-11-07",
-        "value": 16.21,
-        "low": 13.72,
-        "high": 18.06,
+        "value": 16.23,
+        "low": 13.73,
+        "high": 18.08,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20765,
         "date": "2026-11-08",
-        "value": 16.18,
+        "value": 16.2,
         "low": 13.65,
-        "high": 17.98,
+        "high": 18.0,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20766,
         "date": "2026-11-09",
-        "value": 16.15,
-        "low": 13.6,
+        "value": 16.17,
+        "low": 13.61,
         "high": 17.94,
         "sparse": false,
         "party": "Positive"
@@ -1576,8 +1576,8 @@
       {
         "t": 20767,
         "date": "2026-11-10",
-        "value": 16.12,
-        "low": 13.59,
+        "value": 16.14,
+        "low": 13.6,
         "high": 17.88,
         "sparse": false,
         "party": "Positive"
@@ -1585,26 +1585,26 @@
       {
         "t": 20768,
         "date": "2026-11-11",
-        "value": 16.1,
-        "low": 13.59,
-        "high": 17.81,
+        "value": 16.12,
+        "low": 13.61,
+        "high": 17.84,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20769,
         "date": "2026-11-12",
-        "value": 16.07,
-        "low": 13.6,
-        "high": 17.75,
+        "value": 16.09,
+        "low": 13.62,
+        "high": 17.76,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20770,
         "date": "2026-11-13",
-        "value": 16.05,
-        "low": 13.61,
+        "value": 16.07,
+        "low": 13.63,
         "high": 17.68,
         "sparse": false,
         "party": "Positive"
@@ -1612,8 +1612,8 @@
       {
         "t": 20771,
         "date": "2026-11-14",
-        "value": 16.03,
-        "low": 13.59,
+        "value": 16.05,
+        "low": 13.62,
         "high": 17.66,
         "sparse": false,
         "party": "Positive"
@@ -1621,8 +1621,8 @@
       {
         "t": 20772,
         "date": "2026-11-15",
-        "value": 16.01,
-        "low": 13.54,
+        "value": 16.03,
+        "low": 13.55,
         "high": 17.65,
         "sparse": false,
         "party": "Positive"
@@ -1630,7 +1630,7 @@
       {
         "t": 20773,
         "date": "2026-11-16",
-        "value": 15.99,
+        "value": 16.02,
         "low": 13.48,
         "high": 17.65,
         "sparse": false,
@@ -1639,7 +1639,7 @@
       {
         "t": 20774,
         "date": "2026-11-17",
-        "value": 15.98,
+        "value": 16.01,
         "low": 13.42,
         "high": 17.61,
         "sparse": false,
@@ -1648,7 +1648,7 @@
       {
         "t": 20775,
         "date": "2026-11-18",
-        "value": 15.97,
+        "value": 16.0,
         "low": 13.34,
         "high": 17.57,
         "sparse": false,
@@ -1657,7 +1657,7 @@
       {
         "t": 20776,
         "date": "2026-11-19",
-        "value": 15.97,
+        "value": 15.99,
         "low": 13.26,
         "high": 17.52,
         "sparse": false,
@@ -1666,7 +1666,7 @@
       {
         "t": 20777,
         "date": "2026-11-20",
-        "value": 15.97,
+        "value": 15.99,
         "low": 13.2,
         "high": 17.54,
         "sparse": false,
@@ -1675,7 +1675,7 @@
       {
         "t": 20778,
         "date": "2026-11-21",
-        "value": 15.97,
+        "value": 16.0,
         "low": 13.14,
         "high": 17.52,
         "sparse": false,
@@ -1684,7 +1684,7 @@
       {
         "t": 20779,
         "date": "2026-11-22",
-        "value": 15.98,
+        "value": 16.01,
         "low": 13.08,
         "high": 17.55,
         "sparse": false,
@@ -1693,43 +1693,43 @@
       {
         "t": 20780,
         "date": "2026-11-23",
-        "value": 16.0,
+        "value": 16.02,
         "low": 13.04,
-        "high": 17.55,
+        "high": 17.57,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20781,
         "date": "2026-11-24",
-        "value": 16.01,
+        "value": 16.04,
         "low": 13.0,
-        "high": 17.54,
+        "high": 17.56,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20782,
         "date": "2026-11-25",
-        "value": 16.04,
+        "value": 16.07,
         "low": 13.18,
-        "high": 17.53,
+        "high": 17.55,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20783,
         "date": "2026-11-26",
-        "value": 16.07,
+        "value": 16.1,
         "low": 13.18,
-        "high": 17.53,
+        "high": 17.54,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20784,
         "date": "2026-11-27",
-        "value": 16.1,
+        "value": 16.13,
         "low": 13.18,
         "high": 17.53,
         "sparse": false,
@@ -1738,7 +1738,7 @@
       {
         "t": 20785,
         "date": "2026-11-28",
-        "value": 16.14,
+        "value": 16.17,
         "low": 13.18,
         "high": 17.53,
         "sparse": false,
@@ -1747,7 +1747,7 @@
       {
         "t": 20786,
         "date": "2026-11-29",
-        "value": 16.18,
+        "value": 16.21,
         "low": 13.17,
         "high": 17.55,
         "sparse": false,
@@ -1756,7 +1756,7 @@
       {
         "t": 20787,
         "date": "2026-11-30",
-        "value": 16.23,
+        "value": 16.26,
         "low": 13.16,
         "high": 17.56,
         "sparse": false,
@@ -1765,7 +1765,7 @@
       {
         "t": 20788,
         "date": "2026-12-01",
-        "value": 16.27,
+        "value": 16.3,
         "low": 13.15,
         "high": 17.55,
         "sparse": false,
@@ -1774,7 +1774,7 @@
       {
         "t": 20789,
         "date": "2026-12-02",
-        "value": 16.33,
+        "value": 16.36,
         "low": 13.19,
         "high": 17.53,
         "sparse": false,
@@ -1783,7 +1783,7 @@
       {
         "t": 20790,
         "date": "2026-12-03",
-        "value": 16.38,
+        "value": 16.42,
         "low": 13.21,
         "high": 17.52,
         "sparse": false,
@@ -1792,7 +1792,7 @@
       {
         "t": 20791,
         "date": "2026-12-04",
-        "value": 16.45,
+        "value": 16.48,
         "low": 13.16,
         "high": 17.5,
         "sparse": false,
@@ -1801,7 +1801,7 @@
       {
         "t": 20792,
         "date": "2026-12-05",
-        "value": 16.52,
+        "value": 16.55,
         "low": 13.14,
         "high": 17.46,
         "sparse": false,
@@ -1810,7 +1810,7 @@
       {
         "t": 20793,
         "date": "2026-12-06",
-        "value": 16.59,
+        "value": 16.63,
         "low": 13.15,
         "high": 17.46,
         "sparse": false,
@@ -1819,16 +1819,16 @@
       {
         "t": 20794,
         "date": "2026-12-07",
-        "value": 16.67,
+        "value": 16.7,
         "low": 13.16,
-        "high": 17.42,
+        "high": 17.45,
         "sparse": false,
         "party": "Positive"
       },
       {
         "t": 20795,
         "date": "2026-12-08",
-        "value": 16.75,
+        "value": 16.79,
         "low": 13.18,
         "high": 17.43,
         "sparse": false,
@@ -1837,9 +1837,9 @@
       {
         "t": 20796,
         "date": "2026-12-09",
-        "value": 16.83,
+        "value": 16.87,
         "low": 13.02,
-        "high": 17.53,
+        "high": 17.56,
         "sparse": false,
         "party": "Positive"
       }
@@ -3775,7 +3775,7 @@
       "date": "2026-11-26",
       "pollster": "Survation",
       "values": {
-        "Positive": 16.1,
+        "Positive": 16.2,
         "Negative": 46.8
       }
     },
