@@ -68,6 +68,15 @@
   .status-dot.error { background: #ef4444; }
   .toast { position: fixed; bottom: 1.5rem; right: 1.5rem; background: var(--text); color: #fff; font-size: 13px; padding: 8px 16px; border-radius: var(--radius); opacity: 0; pointer-events: none; transition: opacity 0.2s; }
   .toast.show { opacity: 1; }
+  .panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; margin-top: 1rem; }
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 0.75rem 1rem; }
+  .panel h3 { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 0.5rem; }
+  .panel table { width: 100%; border-collapse: collapse; font-size: 12px; font-family: var(--font-mono); }
+  .panel th { text-align: right; font-weight: 500; color: var(--muted); padding: 3px 6px; }
+  .panel td { text-align: right; padding: 3px 6px; border-top: 1px solid var(--border); }
+  .panel th:first-child, .panel td:first-child { text-align: left; }
+  .delta-up { color: #15803d; } .delta-down { color: #b91c1c; } .delta-zero { color: var(--muted); }
+  .reset-btn { font-size: 12px; padding: 4px 10px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); cursor: pointer; }
   @media (max-width: 600px) { body { padding: 1rem; } .controls-bar { gap: 1rem; } input[type=range] { width: 80px; } }
 </style>
 <link rel="stylesheet" href="https://glasgow46239.github.io/style/be.css">
@@ -92,7 +101,8 @@
 
 <!-- URL loader -->
 <div class="url-bar">
-  <input type="text" id="url-input" placeholder="Paste Google Sheets CSV URL or config.json URL…">
+  <select id="tracker-select" title="Load a tracker straight from this repo"><option value="">Pick a tracker…</option></select>
+  <input type="text" id="url-input" placeholder="…or paste a Google Sheets CSV URL or tracker config.json path">
   <button id="load-btn">Load</button>
   <button class="secondary" id="config-btn">Load config.json</button>
 </div>
@@ -130,7 +140,7 @@
   <div class="ctrl-divider" id="subgroup-divider" style="display:none"></div>
   <div class="ctrl-group">
     <label for="bw-slider">Bandwidth</label>
-    <input type="range" id="bw-slider" min="30" max="400" step="10" value="120">
+    <input type="range" id="bw-slider" min="30" max="400" step="1" value="120">
     <span class="ctrl-val"><span id="bw-val">120</span>d</span>
   </div>
   <div class="ctrl-divider"></div>
@@ -139,6 +149,32 @@
     <input type="range" id="mp-slider" min="2" max="10" step="1" value="4">
     <span class="ctrl-val" id="mp-val">4</span>
   </div>
+  <div class="ctrl-divider"></div>
+  <div class="ctrl-group" title="Damps a pollster's weight by 1/(its total kernel weight in the window)^alpha. 0 = off (every poll counts equally).">
+    <label for="al-slider">Pollster damping &alpha;</label>
+    <input type="range" id="al-slider" min="0" max="1" step="0.05" value="0">
+    <span class="ctrl-val" id="al-val">0</span>
+  </div>
+  <div class="ctrl-divider"></div>
+  <label class="ctrl-group" style="cursor:pointer" title="Local-linear fit (slope shrunk towards 0), as in the pipeline's localLinear">
+    <input type="checkbox" id="ll-check">
+    <span>Local-linear</span>
+  </label>
+  <div class="ctrl-group" title="No curve where the polls either side are further apart than this. 0 = off.">
+    <label for="gap-slider">Max gap</label>
+    <input type="range" id="gap-slider" min="0" max="180" step="5" value="0">
+    <span class="ctrl-val"><span id="gap-val">0</span>d</span>
+  </div>
+  <label class="ctrl-group" style="cursor:pointer" title="Drop exact duplicate rows (same date, pollster, subgroup, figures)">
+    <input type="checkbox" id="dd-check" checked>
+    <span>Dedupe</span>
+  </label>
+  <div class="ctrl-divider"></div>
+  <label class="ctrl-group" style="cursor:pointer" title="Draw the pipeline's current settings as a faint dashed line">
+    <input type="checkbox" id="ghost-check" checked>
+    <span>Show pipeline line</span>
+  </label>
+  <button class="reset-btn" id="reset-btn">Reset to pipeline</button>
   <div class="ctrl-divider"></div>
   <label class="ctrl-group" style="cursor:pointer">
     <input type="checkbox" id="show-dots" checked>
@@ -156,6 +192,11 @@
   <div style="position:relative; height:440px;">
     <canvas id="chart-canvas"></canvas>
   </div>
+</div>
+
+<div class="panels">
+  <div class="panel"><h3>Latest smoothed: pipeline vs test</h3><div id="latest-table"></div></div>
+  <div class="panel"><h3>Who drives the latest window</h3><div id="mix-table"></div></div>
 </div>
 
 <div class="status">
@@ -177,7 +218,12 @@ let allPolls  = [];
 let hiddenParties = new Set();
 let chart = null;
 let activeSubgroup = null;
-let rawCsvText = null;  // stored for re-parsing after mapper changes
+let rawCsvText = null;
+let baseline = null;     // the pipeline's current settings for this tracker
+let pipelineDefaults = {};
+let centralSmoothing = {};  // whole config/smoothing.json
+const SMOOTH_KEYS = ["bandwidthDays","minPollsInWindow","marginOfError","pollsterAlpha","bootstrapMode"];
+const OPTION_ALIASES = {reform:"ref", ukip:"ukip", ldem:"ldem", libdem:"ldem", plaid:"pc", restore:"rtr", other:"oth"}; // defaults block from config/smoothing.json  // stored for re-parsing after mapper changes
 
 const DEFAULT_COLORS = [
   ...["con","lab","ldem","grn","ref","ukip","pc","snp","rst","oth"].map(k => (window.BE && BE.fill(k)) || "#999999")
@@ -194,7 +240,11 @@ function readUrlParams() {
     minPolls: p.has("mp")     ? +p.get("mp")  : null,
     showDots: p.has("dots")   ? p.get("dots") !== "0" : null,
     hidden:   p.has("hidden") ? p.get("hidden").split(",").filter(Boolean) : [],
-    subgroup: p.get("sg")     || null
+    subgroup: p.get("sg")     || null,
+    alpha:    p.has("al")     ? +p.get("al")  : null,
+    linear:   p.has("ll")     ? p.get("ll") === "1" : null,
+    gap:      p.has("gap")    ? +p.get("gap") : null,
+    dedupe:   p.has("dd")     ? p.get("dd") !== "0" : null
   };
 }
 
@@ -205,6 +255,10 @@ function writeUrlParams() {
   p.set("bw",   document.getElementById("bw-slider").value);
   p.set("mp",   document.getElementById("mp-slider").value);
   p.set("dots", document.getElementById("show-dots").checked ? "1" : "0");
+  p.set("al",  document.getElementById("al-slider").value);
+  p.set("ll",  document.getElementById("ll-check").checked ? "1" : "0");
+  p.set("gap", document.getElementById("gap-slider").value);
+  p.set("dd",  document.getElementById("dd-check").checked ? "1" : "0");
   if (hiddenParties.size) p.set("hidden", [...hiddenParties].join(","));
   if (activeSubgroup) p.set("sg", activeSubgroup);
   history.replaceState(null, "", "?" + p.toString());
@@ -239,6 +293,51 @@ function findHeaderIdx(rows) {
     if (rows[i][0] && rows[i][0].toLowerCase() === "date") return i;
   }
   return 0;
+}
+
+function csvLine(line) {
+  const out = []; let cur = "", q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) { if (c === '"') { if (line[i+1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { out.push(cur); cur = ""; }
+    else cur += c;
+  }
+  out.push(cur); return out;
+}
+
+// Port of fetch_polls_long: date,pollster,sample,option,value,... -> one poll per (date,pollster,sample)
+function pollsFromLong(text, cfg) {
+  const lines = text.replace(/\r/g,"").split("\n").filter(Boolean);
+  const hdr = csvLine(lines[0]).map(h => h.trim().toLowerCase());
+  const ix = n => hdr.indexOf(n);
+  const [iD,iP,iS,iO,iV] = ["date","pollster","sample","option","value"].map(ix);
+  const skip = (cfg.skipPollsterPatterns || []).map(p => p.toLowerCase());
+  const since = cfg.dataSource && cfg.dataSource.since;
+  const want = {};
+  for (const p of cfg.parties) { const n = p.name.toLowerCase(); want[OPTION_ALIASES[n] || n] = p.name; }
+  const grouped = new Map();
+  for (const ln of lines.slice(1)) {
+    const r = csvLine(ln);
+    const pollster = (r[iP]||"").trim();
+    if (skip.some(p => pollster.toLowerCase().includes(p))) continue;
+    if (since && r[iD] < since) continue;
+    let o = (r[iO]||"").toLowerCase(); o = OPTION_ALIASES[o] || o;
+    if (!(o in want)) continue;
+    const v = parseFloat(r[iV]); if (isNaN(v)) continue;
+    const key = [r[iD], pollster, (r[iS]||"").trim().toLowerCase()].join("|");
+    if (!grouped.has(key)) grouped.set(key, {date: r[iD], pollster, sample: (r[iS]||"").trim().toLowerCase(), vals: {}});
+    grouped.get(key).vals[want[o]] = v;
+  }
+  const polls = [];
+  for (const g of grouped.values()) {
+    const date = parseDate(g.date); if (isNaN(date)) continue;
+    const values = {}; for (const p of cfg.parties) values[p.name] = g.vals[p.name] ?? null;
+    polls.push({date, ts: date.getTime(), pollster: g.pollster, subgroup: g.sample, values});
+  }
+  polls.sort((a,b) => a.ts - b.ts);
+  return polls;
 }
 
 function pollsFromCsv(text, cfg) {
@@ -351,7 +450,7 @@ function buildSubgroupDropdown(cfg, polls) {
   const ctrl = document.getElementById("subgroup-ctrl");
   const div  = document.getElementById("subgroup-divider");
 
-  if (cfg.subgroupColumn == null) { ctrl.style.display = "none"; div.style.display = "none"; return; }
+  if (cfg.subgroupColumn == null && !cfg.dataSource) { ctrl.style.display = "none"; div.style.display = "none"; return; }
 
   // Discover subgroups from data
   const seen = [...new Set(polls.map(p => p.subgroup).filter(Boolean))].sort();
@@ -372,11 +471,19 @@ function buildSubgroupDropdown(cfg, polls) {
 
   if (activeSubgroup) sel.value = activeSubgroup;
 
-  sel.addEventListener("change", () => {
+  sel.onchange = () => {
+    const prev = baseline;
     activeSubgroup = sel.value || null;
+    const cur = readOpts();
+    const cfgNow = rawConfig || config;
+    const nb = captureBaseline(cfgNow, activeSubgroup);
+    // keep any damping / local-linear / gap you're testing; follow the new subgroup's own bandwidth if you hadn't moved it
+    if (prev && cur.bw === prev.bw) cur.bw = nb.bw;
+    if (prev && cur.minPolls === prev.minPolls) cur.minPolls = nb.minPolls;
+    setControls(cur);
     writeUrlParams();
     rebuildChart();
-  });
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -408,21 +515,194 @@ function buildLegend(cfg) {
 // ---------------------------------------------------------------------------
 function tricube(u) { const a=Math.abs(u); if(a>=1) return 0; return Math.pow(1-Math.pow(a,3),3); }
 
-function kernelLoess(pts, bwMs, minPolls, nSteps=300) {
-  if (pts.length < 2) return [];
-  const tMin=pts[0][0], tMax=pts[pts.length-1][0];
-  const results=[];
-  for (let i=0; i<=nSteps; i++) {
-    const t = tMin+(tMax-tMin)*(i/nSteps);
-    const nearby = pts.filter(([tx])=>Math.abs(tx-t)<=bwMs);
-    if (nearby.length<minPolls) { results.push({t,y:null,sparse:false}); continue; }
-    const wider = pts.filter(([tx])=>Math.abs(tx-t)<=bwMs*1.8);
-    const sparse = wider.length<minPolls*2;
-    let wSum=0,wySum=0;
-    for (const [tx,y] of nearby) { const w=tricube((tx-t)/bwMs); wSum+=w; wySum+=w*y; }
-    results.push({t, y: wSum>0 ? Math.round(wySum/wSum*10)/10 : null, sparse});
+const DAY = 86400000;
+const SLOPE_RIDGE = 60.0;   // same as pipeline/smooth.py
+
+// Port of pipeline/smooth.py _estimate: pts are [tDays, y, pollster]
+function estimate(nearby, t, bw, linear, alpha) {
+  let ws = nearby.map(d => tricube((d[0]-t)/bw));
+  if (alpha > 0) {
+    const tot = {};
+    nearby.forEach((d,i) => { tot[d[2]] = (tot[d[2]]||0) + ws[i]; });
+    ws = ws.map((w,i) => tot[nearby[i][2]] > 0 ? w / Math.pow(tot[nearby[i][2]], alpha) : 0);
   }
-  return results;
+  const wSum = ws.reduce((a,b)=>a+b, 0);
+  if (wSum <= 0) return null;
+  const xs = nearby.map(d => d[0]-t);
+  const xmin = Math.min(...xs), xmax = Math.max(...xs);
+  if (linear && nearby.length >= 3 && ((xmin < 0 && 0 < xmax) || nearby.length >= 4) && xmax > xmin) {
+    let sx=0, sxx=0, sy=0, sxy=0;
+    for (let i=0;i<nearby.length;i++) { const w=ws[i], x=xs[i], y=nearby[i][1]; sx+=w*x; sxx+=w*x*x; sy+=w*y; sxy+=w*x*y; }
+    const det = wSum*(sxx+SLOPE_RIDGE) - sx*sx;
+    if (Math.abs(det) > 1e-9) return Math.round(((sy*(sxx+SLOPE_RIDGE) - sx*sxy)/det)*100)/100;
+  }
+  let sy=0; for (let i=0;i<nearby.length;i++) sy += ws[i]*nearby[i][1];
+  return Math.round(sy/wSum*100)/100;
+}
+
+// Port of _in_gap
+function inGap(tsSorted, t, maxGap) {
+  if (!maxGap) return false;
+  let lo=0, hi=tsSorted.length;
+  while (lo<hi) { const m=(lo+hi)>>1; if (tsSorted[m] < t) lo=m+1; else hi=m; }
+  const i = lo;
+  if (i < tsSorted.length && tsSorted[i] === t) return false;
+  if (i === 0 || i === tsSorted.length) return false;
+  return tsSorted[i] - tsSorted[i-1] > maxGap;
+}
+
+// pts: [[tMs, y, pollster]]; o: {bw, minPolls, linear, alpha, gap}. Returns [{t (ms), y, sparse}]
+function kernelLoess(pts, o, steps) {
+  if (pts.length < 2) return [];
+  const P = pts.map(([tx,y,pl]) => [tx/DAY, y, pl]);
+  const tsSorted = P.map(d=>d[0]).sort((a,b)=>a-b);
+  const tMin = tsSorted[0], tMax = tsSorted[tsSorted.length-1];
+  const n = Math.max(1, Math.min(Math.round(tMax-tMin), steps||700));   // ~daily, capped for speed
+  const out = [];
+  for (let i=0;i<=n;i++) {
+    const t = tMin + (tMax-tMin)*(i/n);
+    const nearby = P.filter(d => Math.abs(d[0]-t) <= o.bw);
+    if (nearby.length < o.minPolls || inGap(tsSorted, t, o.gap)) { out.push({t:t*DAY, y:null, sparse:false}); continue; }
+    const wider = P.filter(d => Math.abs(d[0]-t) <= o.bw*1.8);
+    out.push({t:t*DAY, y: estimate(nearby, t, o.bw, o.linear, o.alpha), sparse: wider.length < o.minPolls*2});
+  }
+  return out;
+}
+
+function dedupePolls(polls) {
+  const seen = new Set(), out = [];
+  for (const p of polls) {
+    const key = [p.ts, p.pollster.toLowerCase(), p.subgroup, JSON.stringify(Object.keys(p.values).sort().map(k=>[k,p.values[k]]))].join("|");
+    if (seen.has(key)) continue;
+    seen.add(key); out.push(p);
+  }
+  return out;
+}
+
+function readOpts() {
+  return {
+    bw:       +document.getElementById("bw-slider").value,
+    minPolls: +document.getElementById("mp-slider").value,
+    alpha:    +document.getElementById("al-slider").value,
+    linear:   document.getElementById("ll-check").checked,
+    gap:      +document.getElementById("gap-slider").value,
+    dedupe:   document.getElementById("dd-check").checked
+  };
+}
+
+function setControls(o) {
+  const set = (id, v, valId, fmt) => { document.getElementById(id).value = v; if (valId) document.getElementById(valId).textContent = fmt ? fmt(v) : v; };
+  set("bw-slider", o.bw, "bw-val"); set("mp-slider", o.minPolls, "mp-val");
+  set("al-slider", o.alpha, "al-val"); set("gap-slider", o.gap, "gap-val");
+  document.getElementById("ll-check").checked = !!o.linear;
+  document.getElementById("dd-check").checked = o.dedupe !== false;
+}
+
+function tidFromUrl(u) { const m = (u||"").match(/trackers\/([^\/]+)\/config\.json/); return m ? m[1] : null; }
+
+// Mirror of load_config(): central smoothing.json fills gaps in the tracker config
+function mergeCentral(cfg, tid) {
+  const c = centralSmoothing || {};
+  const t = Object.assign({}, c.defaults || {}, (c.trackers || {})[tid] || {});
+  const sm = cfg.smoothing = cfg.smoothing || {};
+  for (const k in t) if (k !== "subgroups" && !(k in sm)) sm[k] = t[k];
+  cfg._sgOver = t.subgroups || {};
+  cfg._tid = tid;
+}
+
+// Settings the pipeline would use for this tracker (and subgroup, if any)
+function smoothingFor(cfg, sgValue) {
+  const sm = Object.assign({}, pipelineDefaults, (cfg && cfg.smoothing) || {});
+  if (sgValue && cfg) {
+    const over = (cfg._sgOver || {})[sgValue] || {};
+    const sgc  = (cfg.subgroups || []).find(x => (x.value||"").toLowerCase() === sgValue) || {};
+    for (const k of SMOOTH_KEYS) { if (k in over) sm[k] = over[k]; else if (k in sgc) sm[k] = sgc[k]; }
+  }
+  return sm;
+}
+
+function captureBaseline(cfg, sgValue) {
+  const sm = smoothingFor(cfg, sgValue);
+  baseline = {
+    bw: sm.bandwidthDays || 120, minPolls: sm.minPollsInWindow || 4,
+    alpha: sm.pollsterAlpha || 0, linear: !!sm.localLinear,
+    gap: sm.maxGapDays || 0, dedupe: sm.dedupeExact !== false
+  };
+  return baseline;
+}
+
+// Break dates (epoch days), as in build_line_json
+function breakDays(cfg) {
+  return ((cfg && cfg.breaks) || []).map(b => {
+    const [d,m,y] = b.date.trim().split("/");
+    return Math.round(Date.UTC(+y, +m-1, +d) / DAY);
+  });
+}
+
+// Smooth a party's points, splitting at election breaks like the pipeline does
+function smoothSeries(pts, o) {
+  const cfg = rawConfig || config;
+  const bd = breakDays(cfg);
+  if (!bd.length) return kernelLoess(pts, o);
+  const bounds = [-Infinity, ...bd, Infinity];
+  const out = [];
+  for (let i = 0; i < bounds.length-1; i++) {
+    const seg = pts.filter(p => { const d = Math.round(p[0]/DAY); return d >= bounds[i] && d < bounds[i+1]; });
+    if (!seg.length) continue;
+    let so = o;
+    if (i > 0) {
+      const brk = cfg.breaks[i-1] || {};
+      so = Object.assign({}, o);
+      // a post-break segment keeps the config's own bandwidth/min polls unless you've moved the slider
+      if (!baseline || o.bw === baseline.bw)             so.bw = brk.bandwidthDays ?? o.bw;
+      if (!baseline || o.minPolls === baseline.minPolls) so.minPolls = brk.minPollsInWindow ?? o.minPolls;
+    }
+    const r = kernelLoess(seg, so);
+    if (out.length && r.length) out.push({t: r[0].t - 1, y: null, sparse: false});
+    out.push(...r);
+  }
+  return out;
+}
+
+function cloneOpts(o) { return Object.assign({}, o); }
+
+function renderLatestTable(rows) {
+  const el = document.getElementById("latest-table");
+  if (!rows.length) { el.innerHTML = ""; return; }
+  let h = "<table><tr><th>Party</th><th>Pipeline</th><th>Test</th><th>Change</th></tr>";
+  for (const r of rows) {
+    const d = (r.pipe!=null && r.test!=null) ? Math.round((r.test-r.pipe)*100)/100 : null;
+    const cls = d==null || d===0 ? "delta-zero" : d>0 ? "delta-up" : "delta-down";
+    h += `<tr><td><span class="legend-dot" style="display:inline-block;background:${r.color};margin-right:6px"></span>${r.name}</td>`
+       + `<td>${r.pipe==null?"–":r.pipe.toFixed(1)}</td><td>${r.test==null?"–":r.test.toFixed(1)}</td>`
+       + `<td class="${cls}">${d==null?"–":(d>0?"+":"")+d.toFixed(1)}</td></tr>`;
+  }
+  el.innerHTML = h + "</table>";
+}
+
+// Share of the latest window's kernel weight held by each pollster, before and after damping
+function renderMixTable(polls, o) {
+  const el = document.getElementById("mix-table");
+  if (!polls.length) { el.innerHTML = ""; return; }
+  const t = polls[polls.length-1].ts / DAY;
+  const win = polls.filter(p => Math.abs(p.ts/DAY - t) <= o.bw);
+  const raw = {};
+  for (const p of win) raw[p.pollster] = (raw[p.pollster]||0) + tricube((p.ts/DAY - t)/o.bw);
+  const rawTot = Object.values(raw).reduce((a,b)=>a+b,0);
+  const adj = {};
+  for (const k in raw) adj[k] = raw[k] > 0 ? raw[k] / Math.pow(raw[k], o.alpha) : 0;
+  // damped pollster total = sum(w/T^a) over its polls = T^(1-a)
+  const adjTot = Object.values(adj).reduce((a,b)=>a+b,0);
+  const counts = {}; for (const p of win) counts[p.pollster] = (counts[p.pollster]||0)+1;
+  const names = Object.keys(raw).sort((a,b)=>raw[b]-raw[a]).slice(0,8);
+  let h = `<table><tr><th>Pollster</th><th>Polls</th><th>Weight now</th><th>With α=${o.alpha}</th></tr>`;
+  for (const k of names) {
+    h += `<tr><td>${k.slice(0,26)}</td><td>${counts[k]}</td><td>${(100*raw[k]/rawTot).toFixed(0)}%</td>`
+       + `<td>${o.alpha>0 ? (100*adj[k]/adjTot).toFixed(0)+"%" : "–"}</td></tr>`;
+  }
+  const more = Object.keys(raw).length - names.length;
+  el.innerHTML = h + "</table>" + (more>0 ? `<div style="font-size:11px;color:var(--muted);margin-top:4px">+ ${more} more pollsters</div>` : "") +
+    `<div style="font-size:11px;color:var(--muted);margin-top:4px">Window: ${o.bw} days to the latest poll. "Weight now" is each pollster's share of the kernel weight.</div>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -432,14 +712,18 @@ function rebuildChart() {
   const cfg = rawConfig || config;
   if (!cfg || !allPolls.length) return;
 
-  const bwDays   = +document.getElementById("bw-slider").value;
-  const minPolls = +document.getElementById("mp-slider").value;
+  const test      = readOpts();
+  const bwDays    = test.bw, minPolls = test.minPolls;
   const showDots  = document.getElementById("show-dots").checked;
   const showSparse = document.getElementById("show-sparse").checked;
-  const bwMs     = bwDays * 86400000;
+  const showGhost = document.getElementById("ghost-check").checked && baseline;
 
-  let polls = allPolls;
-  if (activeSubgroup) polls = allPolls.filter(p => p.subgroup === activeSubgroup);
+  let base = allPolls;
+  if (activeSubgroup) base = allPolls.filter(p => p.subgroup === activeSubgroup);
+  const polls     = test.dedupe ? dedupePolls(base) : base;
+  const ghostPolls = baseline && baseline.dedupe ? dedupePolls(base) : base;
+  const removed   = base.length - polls.length;
+  const latestRows = [];
 
   writeUrlParams();
 
@@ -447,10 +731,26 @@ function rebuildChart() {
   for (const party of cfg.parties) {
     if (!party.includeInLine) continue;
     const hidden = hiddenParties.has(party.name);
-    const pts = polls.filter(p=>p.values[party.name]!=null).map(p=>[p.ts,p.values[party.name]]);
+    const pts = polls.filter(p=>p.values[party.name]!=null).map(p=>[p.ts,p.values[party.name],p.pollster]);
     if (!pts.length) continue;
 
-    const smooth = kernelLoess(pts, bwMs, minPolls);
+    const smooth = smoothSeries(pts, test);
+
+    let ghost = null;
+    if (baseline) {
+      const gpts = ghostPolls.filter(p=>p.values[party.name]!=null).map(p=>[p.ts,p.values[party.name],p.pollster]);
+      ghost = gpts.length ? smoothSeries(gpts, baseline) : [];
+      if (showGhost && ghost.length) {
+        datasets.push({
+          label: party.name+"_pipeline",
+          data: ghost.map(s=>({x:s.t,y:s.y})),
+          borderColor: party.color+"66", borderWidth: 1.5, borderDash: [6,4], pointRadius: 0,
+          tension: 0.4, fill: false, spanGaps: false, hidden, partyName: party.name
+        });
+      }
+    }
+    const lastVal = a => { for (let i=a.length-1;i>=0;i--) if (a[i].y!=null) return a[i].y; return null; };
+    if (!hidden) latestRows.push({name: party.name, color: party.color, pipe: ghost ? lastVal(ghost) : null, test: lastVal(smooth)});
     datasets.push({
       label: party.name,
       data: smooth.map(s=>({x:s.t,y:s.y})),
@@ -476,8 +776,11 @@ function rebuildChart() {
   // Status
   const latest = polls[polls.length-1];
   const sgLabel = activeSubgroup ? ` · ${activeSubgroup}` : "";
-  document.getElementById("status-polls").textContent = `${polls.length} polls${sgLabel}`;
-  document.getElementById("status-params").textContent = `bandwidth ${bwDays}d · min polls ${minPolls}`;
+  document.getElementById("status-polls").textContent = `${polls.length} polls${sgLabel}` + (removed ? ` (${removed} duplicates removed)` : "");
+  document.getElementById("status-params").textContent =
+    `bandwidth ${bwDays}d · min polls ${minPolls} · α ${test.alpha} · ${test.linear ? "local-linear" : "local-mean"}` + (test.gap ? ` · max gap ${test.gap}d` : "");
+  renderLatestTable(latestRows);
+  renderMixTable(polls, test);
   if (latest) {
     document.getElementById("status-text").textContent =
       `Latest: ${latest.pollster}, ${latest.date.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}`;
@@ -512,10 +815,10 @@ function rebuildChart() {
         tooltip: {
           callbacks: {
             title: items => new Date(items[0].parsed.x).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}),
-            label: item => item.dataset.label.endsWith("_dots")||item.parsed.y==null ? null
+            label: item => item.dataset.label.endsWith("_dots")||item.dataset.label.endsWith("_pipeline")||item.parsed.y==null ? null
               : ` ${item.dataset.partyName}: ${item.parsed.y.toFixed(1)}%`
           },
-          filter: item => !item.dataset.label.endsWith("_dots") && item.parsed.y!==null
+          filter: item => !item.dataset.label.endsWith("_dots") && !item.dataset.label.endsWith("_pipeline") && item.parsed.y!==null
         }
       },
       scales: {
@@ -555,19 +858,26 @@ async function loadFromUrl(url) {
       rawConfig = null;
       document.getElementById("col-mapper").style.display = "none";
       document.getElementById("tracker-name").textContent = config.trackerName || "Explorer";
+      mergeCentral(config, tidFromUrl(url));
 
-      // Re-fetch data URL
-      const dataText = await fetchCsv(config.dataUrl);
-      allPolls = pollsFromCsv(dataText, config);
+      // Data: long-format CSV in this repo, or the Google Sheets URL
+      if (config.dataSource) {
+        const dataText = await fetchCsv(config.dataSource.path);
+        allPolls = pollsFromLong(dataText, config);
+      } else {
+        const dataText = await fetchCsv(config.dataUrl);
+        allPolls = pollsFromCsv(dataText, config);
+      }
 
       const urlParams = readUrlParams();
-      if (urlParams.bw) { document.getElementById("bw-slider").value=urlParams.bw; document.getElementById("bw-val").textContent=urlParams.bw; }
-      else { document.getElementById("bw-slider").value=config.smoothing.bandwidthDays; document.getElementById("bw-val").textContent=config.smoothing.bandwidthDays; }
-      if (urlParams.minPolls) { document.getElementById("mp-slider").value=urlParams.minPolls; document.getElementById("mp-val").textContent=urlParams.minPolls; }
-      else { document.getElementById("mp-slider").value=config.smoothing.minPollsInWindow; document.getElementById("mp-val").textContent=config.smoothing.minPollsInWindow; }
+      if (urlParams.subgroup) activeSubgroup = urlParams.subgroup;
+      else if (config.dataSource && allPolls.some(p => p.subgroup === "overall")) activeSubgroup = "overall";
+      else activeSubgroup = null;
+      const start = cloneOpts(captureBaseline(config, activeSubgroup));
+      applyUrlOverrides(start, urlParams);
+      setControls(start);
 
       hiddenParties = new Set(urlParams.hidden);
-      if (urlParams.subgroup) activeSubgroup = urlParams.subgroup;
 
       buildLegend(config);
       buildSubgroupDropdown(config, allPolls);
@@ -586,12 +896,24 @@ async function loadFromUrl(url) {
   }
 }
 
+function applyUrlOverrides(o, u) {
+  if (u.bw)            o.bw = u.bw;
+  if (u.minPolls)      o.minPolls = u.minPolls;
+  if (u.alpha != null) o.alpha = u.alpha;
+  if (u.linear != null) o.linear = u.linear;
+  if (u.gap != null)   o.gap = u.gap;
+  if (u.dedupe != null) o.dedupe = u.dedupe;
+}
+
 // Apply button
 document.getElementById("apply-btn").addEventListener("click", () => {
   rawConfig = buildConfigFromMapper();
   config    = null;
   document.getElementById("tracker-name").textContent = "Explorer";
   allPolls  = pollsFromCsv(rawCsvText, rawConfig);
+  // For a raw CSV the "pipeline" line is the sliders as they stood when drawn, on the central defaults
+  captureBaseline({smoothing: {bandwidthDays: rawConfig.smoothing.bandwidthDays, minPollsInWindow: rawConfig.smoothing.minPollsInWindow}});
+  setControls(baseline);
   hiddenParties = new Set();
   if (chart) { chart.destroy(); chart = null; }
   buildLegend(rawConfig);
@@ -611,6 +933,15 @@ document.getElementById("load-btn").addEventListener("click", () => {
   loadFromUrl(url);
 });
 
+document.getElementById("tracker-select").addEventListener("change", function() {
+  if (!this.value) return;
+  const path = `trackers/${this.value}/config.json`;
+  document.getElementById("url-input").value = path;
+  if (chart) { chart.destroy(); chart=null; }
+  activeSubgroup = null; hiddenParties = new Set();
+  loadFromUrl(path);
+});
+
 document.getElementById("config-btn").addEventListener("click", () => {
   loadFromUrl("config.json");
 });
@@ -628,6 +959,18 @@ document.getElementById("mp-slider").addEventListener("input", function() {
   document.getElementById("mp-val").textContent = this.value;
   rebuildChart();
 });
+document.getElementById("al-slider").addEventListener("input", function() {
+  document.getElementById("al-val").textContent = (+this.value).toFixed(2).replace(/0$/,"").replace(/\.$/,"") || "0";
+  rebuildChart();
+});
+document.getElementById("gap-slider").addEventListener("input", function() {
+  document.getElementById("gap-val").textContent = this.value;
+  rebuildChart();
+});
+document.getElementById("ll-check").addEventListener("change", rebuildChart);
+document.getElementById("dd-check").addEventListener("change", rebuildChart);
+document.getElementById("ghost-check").addEventListener("change", rebuildChart);
+document.getElementById("reset-btn").addEventListener("click", () => { if (baseline) { setControls(baseline); rebuildChart(); } });
 document.getElementById("show-dots").addEventListener("change", rebuildChart);
 document.getElementById("show-sparse").addEventListener("change", rebuildChart);
 
@@ -646,11 +989,25 @@ document.getElementById("share-btn").addEventListener("click", () => {
 // ---------------------------------------------------------------------------
 async function boot() {
   const urlParams = readUrlParams();
+  // Central pipeline defaults (localLinear, maxGapDays, ...) so the explorer starts from what the pipeline uses
+  try {
+    const r = await fetch("config/smoothing.json");
+    if (r.ok) { centralSmoothing = await r.json(); pipelineDefaults = centralSmoothing.defaults || {}; }
+  } catch(e) { /* optional */ }
   if (urlParams.bw) { document.getElementById("bw-slider").value=urlParams.bw; document.getElementById("bw-val").textContent=urlParams.bw; }
   if (urlParams.minPolls) { document.getElementById("mp-slider").value=urlParams.minPolls; document.getElementById("mp-val").textContent=urlParams.minPolls; }
   if (urlParams.showDots!==null) document.getElementById("show-dots").checked=urlParams.showDots;
   hiddenParties = new Set(urlParams.hidden);
   if (urlParams.subgroup) activeSubgroup = urlParams.subgroup;
+
+  try {
+    const r = await fetch("trackers/index.csv");
+    if (r.ok) {
+      const ids = [...new Set((await r.text()).split("\n").slice(1).map(l => l.split(",")[0]).filter(Boolean))].sort();
+      const sel = document.getElementById("tracker-select");
+      for (const id of ids) { const o = document.createElement("option"); o.value = id; o.textContent = id; sel.appendChild(o); }
+    }
+  } catch(e) { /* optional */ }
 
   if (urlParams.url) {
     document.getElementById("url-input").value = urlParams.url;
