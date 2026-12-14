@@ -63,7 +63,7 @@ def parse_args():
 # Config loading
 # ---------------------------------------------------------------------------
 
-SMOOTH_KEYS = ("bandwidthDays", "minPollsInWindow", "marginOfError")
+SMOOTH_KEYS = ("bandwidthDays", "minPollsInWindow", "marginOfError", "pollsterAlpha", "bootstrapMode")
 CENTRAL_SMOOTHING = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                                  "config", "smoothing.json")
 
@@ -154,6 +154,23 @@ def fetch_polls_long(config):
 
 
 def fetch_polls(config):
+    polls = _fetch_polls_raw(config)
+    if config.get("smoothing", {}).get("dedupeExact", True):
+        seen, unique, dropped = set(), [], 0
+        for p in polls:
+            key = (p["date"], p["pollster"].lower(), p["subgroup"],
+                   tuple(sorted((k, v) for k, v in p["values"].items())))
+            if key in seen:
+                dropped += 1
+                continue
+            seen.add(key)
+            unique.append(p)
+        if dropped:
+            print(f"  Removed {dropped} exact duplicate rows (same date, pollster, subgroup and figures)")
+        polls = unique
+    return polls
+
+def _fetch_polls_raw(config):
     if config.get("dataSource"):
         return fetch_polls_long(config)
     url           = config["dataUrl"]
@@ -220,10 +237,17 @@ def tricube_weight(u):
         return 0.0
     return (1 - abs(u) ** 3) ** 3
 
-def _estimate(nearby, t, bw, linear):
+def _estimate(nearby, t, bw, linear, alpha=0.0):
     """Weighted local mean, or a local-linear fit (slope ridge-shrunk toward 0
     so sparse windows cannot extrapolate wildly)."""
-    ws = [tricube_weight((tx - t) / bw) for tx, _ in nearby]
+    ws = [tricube_weight((d[0] - t) / bw) for d in nearby]
+    if alpha > 0:
+        # pollster-aware damping: a pollster's weights are divided by its total^alpha
+        tot = {}
+        for w, d in zip(ws, nearby):
+            tot[d[2]] = tot.get(d[2], 0.0) + w
+        ws = [w / (tot[d[2]] ** alpha) if tot[d[2]] > 0 else 0.0 for w, d in zip(ws, nearby)]
+    nearby = [(d[0], d[1]) for d in nearby]
     w_sum = sum(ws)
     if w_sum <= 0:
         return None
@@ -257,7 +281,7 @@ def _in_gap(ts_sorted, t, max_gap):
 
 
 def kernel_loess(data_points, bandwidth_days, min_polls, step_days=1,
-                 linear=False, max_gap=None):
+                 linear=False, max_gap=None, alpha=0.0):
     if not data_points:
         return []
     bw = bandwidth_days
@@ -267,43 +291,56 @@ def kernel_loess(data_points, bandwidth_days, min_polls, step_days=1,
     results = []
     t = t_min
     while t <= t_max:
-        nearby = [(tx, y) for tx, y in data_points if abs(tx - t) <= bw]
+        nearby = [d for d in data_points if abs(d[0] - t) <= bw]
         if len(nearby) < min_polls or _in_gap(ts_sorted, t, max_gap):
             results.append((t, None, False))
             t += step_days
             continue
-        wider    = [(tx, y) for tx, y in data_points if abs(tx - t) <= bw * 1.8]
+        wider    = [d for d in data_points if abs(d[0] - t) <= bw * 1.8]
         is_sparse = len(wider) < min_polls * 2
-        results.append((t, _estimate(nearby, t, bw, linear), is_sparse))
+        results.append((t, _estimate(nearby, t, bw, linear, alpha), is_sparse))
         t += step_days
     return results
 
-def kernel_loess_simple(data_points, bandwidth_days, min_polls, t_values, linear=False):
+def kernel_loess_simple(data_points, bandwidth_days, min_polls, t_values, linear=False, alpha=0.0):
     bw = bandwidth_days
     results = []
     for t in t_values:
-        nearby = [(tx, y) for tx, y in data_points if abs(tx - t) <= bw]
+        nearby = [d for d in data_points if abs(d[0] - t) <= bw]
         if len(nearby) < min_polls:
             results.append(None)
             continue
-        results.append(_estimate(nearby, t, bw, linear))
+        results.append(_estimate(nearby, t, bw, linear, alpha))
     return results
 
 def bootstrap_ci(data_points, bandwidth_days, min_polls, t_values,
-                 n_boot=200, ci_low=5, ci_high=95, margin_of_error=0, linear=False):
+                 n_boot=200, ci_low=5, ci_high=95, margin_of_error=0, linear=False,
+                 alpha=0.0, mode="poll"):
     if len(data_points) < min_polls:
         return [None] * len(t_values), [None] * len(t_values)
     rng = np.random.default_rng(42)
+    by_pollster = {}
+    for d in data_points:
+        by_pollster.setdefault(d[2], []).append(d)
+    names = list(by_pollster)
     boot_results = []
     for _ in range(n_boot):
-        idx = rng.integers(0, len(data_points), size=len(data_points))
-        resampled = [data_points[i] for i in idx]
+        if mode == "pollster" and len(names) > 1:
+            # resample whole pollsters: their polls are not independent
+            picks = rng.integers(0, len(names), size=len(names))
+            resampled = []
+            for k, pi in enumerate(picks):
+                resampled += [(t, y, f"{names[pi]}#{k}") for t, y, _ in by_pollster[names[pi]]]
+        else:
+            idx = rng.integers(0, len(data_points), size=len(data_points))
+            resampled = [data_points[i] for i in idx]
         # Apply margin of error jitter if specified
         if margin_of_error > 0:
             jitter = rng.normal(0, margin_of_error, size=len(resampled))
-            resampled = [(t, y + jitter[i]) for i, (t, y) in enumerate(resampled)]
+            resampled = [(t, y + jitter[i], pl) for i, (t, y, pl) in enumerate(resampled)]
         boot_results.append(
-            kernel_loess_simple(resampled, bandwidth_days, min_polls, t_values, linear=linear)
+            kernel_loess_simple(resampled, bandwidth_days, min_polls, t_values,
+                                linear=linear, alpha=alpha)
         )
     arr = np.array([[v if v is not None else np.nan for v in row]
                     for row in boot_results])
@@ -317,6 +354,22 @@ def bootstrap_ci(data_points, bandwidth_days, min_polls, t_values,
             lows.append(round(float(np.percentile(valid, ci_low)), 2))
             highs.append(round(float(np.percentile(valid, ci_high)), 2))
     return lows, highs
+
+def log_pollster_mix(polls, bw, label=""):
+    """Diagnostic: who dominates overall and in the latest window."""
+    if not polls:
+        return
+    from collections import Counter
+    tot = Counter(p["pollster"] for p in polls)
+    last = days_since_epoch(polls[-1]["date"])
+    recent = Counter(p["pollster"] for p in polls
+                     if last - days_since_epoch(p["date"]) <= bw)
+    n, nr = len(polls), sum(recent.values())
+    print(f"  Pollster mix {label}: {n} polls, {len(tot)} pollsters")
+    for name, c in tot.most_common(6):
+        r = recent.get(name, 0)
+        print(f"    {name[:28]:28s} all: {c:4d} ({100*c/n:4.1f}%)   latest {bw}d: {r:3d}"
+              + (f" ({100*r/nr:4.1f}%)" if nr else ""))
 
 def days_since_epoch(dt):
     return (dt - datetime(1970, 1, 1)).days
@@ -381,6 +434,11 @@ def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None):
     min_polls = (subgroup_cfg or {}).get("minPollsInWindow", global_min_polls)
     moe       = (subgroup_cfg or {}).get("marginOfError",    global_moe)
     parties   = [p for p in config["parties"] if p["includeInLine"]]
+    _sm       = config["smoothing"]
+    _sg       = subgroup_cfg or {}
+    alpha     = _sg.get("pollsterAlpha", _sm.get("pollsterAlpha", 0.0))
+    boot_mode = _sg.get("bootstrapMode", _sm.get("bootstrapMode", "poll"))
+    log_pollster_mix(polls, bw, subgroup_label or "")
 
     # Parse break dates — splits data into independent smoothed segments
     raw_breaks = config.get("breaks", [])
@@ -397,7 +455,7 @@ def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None):
         segments = []
         boundaries = [float("-inf")] + break_days + [float("inf")]
         for i in range(len(boundaries) - 1):
-            seg = [(t, y) for t, y in pts if boundaries[i] <= t < boundaries[i+1]]
+            seg = [d for d in pts if boundaries[i] <= d[0] < boundaries[i+1]]
             if seg:
                 segments.append((i, seg))
         return segments
@@ -421,7 +479,7 @@ def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None):
     for party in parties:
         name = party["name"]
         all_pts = [
-            (days_since_epoch(p["date"]), p["values"][name])
+            (days_since_epoch(p["date"]), p["values"][name], p["pollster"])
             for p in polls
             if p["values"].get(name) is not None
         ]
@@ -435,19 +493,22 @@ def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None):
             if seg_idx == 0:
                 seg_bw        = bw
                 seg_min_polls = min_polls
+                seg_alpha     = alpha
             else:
                 seg_break = raw_breaks[seg_idx - 1]
                 seg_bw        = seg_break.get("bandwidthDays",    bw)
                 seg_min_polls = seg_break.get("minPollsInWindow", min_polls)
+                seg_alpha     = seg_break.get("pollsterAlpha", alpha)
 
             linear  = bool(config["smoothing"].get("localLinear", False))
             max_gap = config["smoothing"].get("maxGapDays") or None
             smoothed = kernel_loess(pts, seg_bw, seg_min_polls, step_days=1,
-                                    linear=linear, max_gap=max_gap)
+                                    linear=linear, max_gap=max_gap, alpha=seg_alpha)
             t_values = [s[0] for s in smoothed]
 
-            print(f"    Bootstrapping CI for {col_name} (bandwidth {seg_bw}d, MoE ±{moe}pt, {n_boot} iterations)...")
-            lows, highs = bootstrap_ci(pts, seg_bw, seg_min_polls, t_values, n_boot=n_boot, margin_of_error=moe, linear=linear)
+            print(f"    Bootstrapping CI for {col_name} (alpha {seg_alpha}, bandwidth {seg_bw}d, MoE ±{moe}pt, {n_boot} iterations)...")
+            lows, highs = bootstrap_ci(pts, seg_bw, seg_min_polls, t_values, n_boot=n_boot, margin_of_error=moe, linear=linear,
+                                     alpha=seg_alpha, mode=boot_mode)
             lows  = [None if sm[1] is None else lo for sm, lo in zip(smoothed, lows)]
             highs = [None if sm[1] is None else hi for sm, hi in zip(smoothed, highs)]
 
