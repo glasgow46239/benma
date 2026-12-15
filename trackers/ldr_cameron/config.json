@@ -6,14 +6,6 @@
   "smoothing": {
     "bootstrapIterations": 200
   },
-  "breaks": [
-    {
-      "date": "05/05/2010",
-      "label": "2010 election",
-      "bandwidthDays": 80,
-      "minPollsInWindow": 2
-    }
-  ],
   "skipPollsterPatterns": [],
   "subgroups": [
     {

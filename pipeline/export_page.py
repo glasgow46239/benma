@@ -139,6 +139,14 @@ def value_near(segs, target):
 def export_tracker(config_path):
     with open(config_path) as f:
         config = json.load(f)
+    # breaks live in config/smoothing.json (same rule as smooth.load_config)
+    try:
+        with open("config/smoothing.json") as sf:
+            _t = json.load(sf).get("trackers", {}).get(os.path.basename(os.path.dirname(os.path.abspath(config_path))), {})
+        if "breaks" in _t:
+            config["breaks"] = _t["breaks"]
+    except OSError:
+        pass
     page = config.get("page")
     if not page:
         return None

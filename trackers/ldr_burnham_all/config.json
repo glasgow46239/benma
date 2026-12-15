@@ -6,14 +6,6 @@
   "smoothing": {
     "bootstrapIterations": 200
   },
-  "breaks": [
-    {
-      "date": "16/07/2026",
-      "label": "Labour leader",
-      "bandwidthDays": 80,
-      "minPollsInWindow": 1
-    }
-  ],
   "skipPollsterPatterns": [],
   "subgroups": [
     {

@@ -82,8 +82,12 @@ def load_config(path):
     t.update(central.get("trackers", {}).get(tid, {}))
     sm = config.setdefault("smoothing", {})
     for k, v in t.items():
-        if k != "subgroups":
+        if k not in ("subgroups", "breaks"):
             sm.setdefault(k, v)
+    # Election/leader "breaks" (date, label, and optional per-break bandwidthDays,
+    # minPollsInWindow, pollsterAlpha) live in config/smoothing.json and win over any in the tracker config
+    if "breaks" in t:
+        config["breaks"] = t["breaks"]
     for sg in config.get("subgroups", []):
         over = t.get("subgroups", {}).get(sg["value"], {})
         for k in SMOOTH_KEYS:

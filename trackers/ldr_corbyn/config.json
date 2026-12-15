@@ -6,14 +6,6 @@
   "smoothing": {
     "bootstrapIterations": 200
   },
-  "breaks": [
-    {
-      "date": "07/06/2017",
-      "label": "2017 election",
-      "bandwidthDays": 80,
-      "minPollsInWindow": 2
-    }
-  ],
   "skipPollsterPatterns": [],
   "subgroups": [
     {

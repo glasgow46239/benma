@@ -605,7 +605,8 @@ function mergeCentral(cfg, tid) {
   const c = centralSmoothing || {};
   const t = Object.assign({}, c.defaults || {}, (c.trackers || {})[tid] || {});
   const sm = cfg.smoothing = cfg.smoothing || {};
-  for (const k in t) if (k !== "subgroups" && !(k in sm)) sm[k] = t[k];
+  for (const k in t) if (k !== "subgroups" && k !== "breaks" && !(k in sm)) sm[k] = t[k];
+  if (t.breaks) cfg.breaks = t.breaks;   // breaks live in config/smoothing.json
   cfg._sgOver = t.subgroups || {};
   cfg._tid = tid;
 }

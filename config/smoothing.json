@@ -6,6 +6,14 @@
   },
   "trackers": {
     "best_econ_all": {
+      "breaks": [
+        {
+          "date": "04/07/2024",
+          "label": "2024 election",
+          "bandwidthDays": 120,
+          "minPollsInWindow": 2
+        }
+      ],
       "bandwidthDays": 240,
       "minPollsInWindow": 2,
       "marginOfError": 4
@@ -117,6 +125,14 @@
       }
     },
     "ldr_burnham_all": {
+      "breaks": [
+        {
+          "date": "16/07/2026",
+          "label": "Labour leader",
+          "bandwidthDays": 80,
+          "minPollsInWindow": 1
+        }
+      ],
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
       "subgroups": {
@@ -129,6 +145,14 @@
       }
     },
     "ldr_cameron": {
+      "breaks": [
+        {
+          "date": "05/05/2010",
+          "label": "2010 election",
+          "bandwidthDays": 80,
+          "minPollsInWindow": 2
+        }
+      ],
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
       "subgroups": {
@@ -171,6 +195,14 @@
       }
     },
     "ldr_corbyn": {
+      "breaks": [
+        {
+          "date": "07/06/2017",
+          "label": "2017 election",
+          "bandwidthDays": 80,
+          "minPollsInWindow": 2
+        }
+      ],
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
       "subgroups": {
@@ -432,6 +464,14 @@
       }
     },
     "ldr_starmer_all": {
+      "breaks": [
+        {
+          "date": "04/07/2024",
+          "label": "2024 election",
+          "bandwidthDays": 80,
+          "minPollsInWindow": 2
+        }
+      ],
       "bandwidthDays": 100,
       "minPollsInWindow": 4,
       "subgroups": {
@@ -586,6 +626,33 @@
       }
     },
     "vi_westminster_24": {
+      "breaks": [
+        {
+          "date": "07/05/2010",
+          "label": "2010 election",
+          "minPollsInWindow": 2
+        },
+        {
+          "date": "07/05/2015",
+          "label": "2015 election",
+          "minPollsInWindow": 2
+        },
+        {
+          "date": "08/06/2017",
+          "label": "2017 election",
+          "minPollsInWindow": 2
+        },
+        {
+          "date": "12/12/2019",
+          "label": "2019 election",
+          "minPollsInWindow": 2
+        },
+        {
+          "date": "04/07/2024",
+          "label": "2024 election",
+          "minPollsInWindow": 2
+        }
+      ],
       "bandwidthDays": 50,
       "minPollsInWindow": 3,
       "marginOfError": 3,

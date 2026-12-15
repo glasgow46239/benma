@@ -6,33 +6,6 @@
   "smoothing": {
     "bootstrapIterations": 200
   },
-  "breaks": [
-    {
-      "date": "07/05/2010",
-      "label": "2010 election",
-      "minPollsInWindow": 2
-    },
-    {
-      "date": "07/05/2015",
-      "label": "2015 election",
-      "minPollsInWindow": 2
-    },
-    {
-      "date": "08/06/2017",
-      "label": "2017 election",
-      "minPollsInWindow": 2
-    },
-    {
-      "date": "12/12/2019",
-      "label": "2019 election",
-      "minPollsInWindow": 2
-    },
-    {
-      "date": "04/07/2024",
-      "label": "2024 election",
-      "minPollsInWindow": 2
-    }
-  ],
   "skipPollsterPatterns": [],
   "subgroups": [
     {
