@@ -10,7 +10,7 @@
     {
       "date": "16/07/2026",
       "label": "Labour leader",
-      "bandwidthDays": 40,
+      "bandwidthDays": 80,
       "minPollsInWindow": 1
     }
   ],
