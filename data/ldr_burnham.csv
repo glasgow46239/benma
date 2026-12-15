@@ -991,6 +991,28 @@ date,pollster,sample,option,value,base,n_merged
 2026-11-21,More in Common,Southern England,Positive,37.6,,3
 2026-11-21,More in Common,Wales,Negative,39.6,,1
 2026-11-21,More in Common,Wales,Positive,25.6,,1
+2026-11-22,YouGov,18-34,Negative,25.0,172,1
+2026-11-22,YouGov,18-34,Positive,52.0,172,1
+2026-11-22,YouGov,35-49,Negative,34.0,593,1
+2026-11-22,YouGov,35-49,Positive,52.0,593,1
+2026-11-22,YouGov,50-64,Negative,35.0,208,1
+2026-11-22,YouGov,50-64,Positive,54.0,208,1
+2026-11-22,YouGov,ABC1,Negative,37.3,518,2
+2026-11-22,YouGov,ABC1,Positive,51.0,518,2
+2026-11-22,YouGov,C2DE,Negative,36.0,269,1
+2026-11-22,YouGov,C2DE,Positive,47.0,269,1
+2026-11-22,YouGov,England,Negative,34.0,1014,1
+2026-11-22,YouGov,England,Positive,51.0,1014,1
+2026-11-22,YouGov,London,Negative,32.0,403,1
+2026-11-22,YouGov,London,Positive,51.0,403,1
+2026-11-22,YouGov,Midlands,Negative,33.0,192,1
+2026-11-22,YouGov,Midlands,Positive,47.0,192,1
+2026-11-22,YouGov,Northern England,Negative,33.0,185,1
+2026-11-22,YouGov,Northern England,Positive,58.0,185,1
+2026-11-22,YouGov,Overall,Negative,34.0,1068,1
+2026-11-22,YouGov,Overall,Positive,51.0,1068,1
+2026-11-22,YouGov,Southern England,Negative,38.0,234,1
+2026-11-22,YouGov,Southern England,Positive,49.0,234,1
 2026-11-25,Deltapoll,18-34,Negative,32.4,456,2
 2026-11-25,Deltapoll,18-34,Positive,55.0,456,2
 2026-11-25,Deltapoll,35-49,Negative,41.0,694,1
@@ -1155,3 +1177,31 @@ date,pollster,sample,option,value,base,n_merged
 2026-12-10,Opinium,Southern England,Positive,30.6,649,3
 2026-12-10,Opinium,Yorkshire and Humberside,Negative,32.5,169,1
 2026-12-10,Opinium,Yorkshire and Humberside,Positive,35.5,169,1
+2026-12-10,YouGov,18-34,Negative,21.0,219,1
+2026-12-10,YouGov,18-34,Positive,61.0,219,1
+2026-12-10,YouGov,35-49,Negative,39.0,860,1
+2026-12-10,YouGov,35-49,Positive,49.0,860,1
+2026-12-10,YouGov,50-64,Negative,51.0,516,1
+2026-12-10,YouGov,50-64,Positive,40.0,516,1
+2026-12-10,YouGov,65+,Negative,60.0,493,1
+2026-12-10,YouGov,65+,Positive,34.0,493,1
+2026-12-10,YouGov,ABC1,Negative,42.6,1176,2
+2026-12-10,YouGov,ABC1,Positive,48.0,1176,2
+2026-12-10,YouGov,C2DE,Negative,54.0,624,1
+2026-12-10,YouGov,C2DE,Positive,37.0,624,1
+2026-12-10,YouGov,England,Negative,45.0,1806,1
+2026-12-10,YouGov,England,Positive,45.0,1806,1
+2026-12-10,YouGov,London,Negative,41.0,253,1
+2026-12-10,YouGov,London,Positive,47.0,253,1
+2026-12-10,YouGov,Midlands,Negative,49.0,342,1
+2026-12-10,YouGov,Midlands,Positive,40.0,342,1
+2026-12-10,YouGov,Northern England,Negative,42.0,495,1
+2026-12-10,YouGov,Northern England,Positive,48.0,495,1
+2026-12-10,YouGov,Overall,Negative,45.0,2088,1
+2026-12-10,YouGov,Overall,Positive,45.0,2088,1
+2026-12-10,YouGov,Scotland,Negative,45.0,182,1
+2026-12-10,YouGov,Scotland,Positive,40.0,182,1
+2026-12-10,YouGov,Southern England,Negative,47.0,716,1
+2026-12-10,YouGov,Southern England,Positive,43.0,716,1
+2026-12-10,YouGov,Wales,Negative,42.0,100,1
+2026-12-10,YouGov,Wales,Positive,53.0,100,1

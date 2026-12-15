@@ -249,3 +249,31 @@ date,pollster,sample,option,value,base,n_merged
 2026-12-10,Opinium,Southern England,Positive,13.4,649,3
 2026-12-10,Opinium,Yorkshire and Humberside,Negative,32.5,169,1
 2026-12-10,Opinium,Yorkshire and Humberside,Positive,14.2,169,1
+2026-12-10,YouGov,18-34,Negative,17.0,219,1
+2026-12-10,YouGov,18-34,Positive,12.0,219,1
+2026-12-10,YouGov,35-49,Negative,22.0,860,1
+2026-12-10,YouGov,35-49,Positive,12.0,860,1
+2026-12-10,YouGov,50-64,Negative,35.0,516,1
+2026-12-10,YouGov,50-64,Positive,16.0,516,1
+2026-12-10,YouGov,65+,Negative,44.0,493,1
+2026-12-10,YouGov,65+,Positive,20.0,493,1
+2026-12-10,YouGov,ABC1,Negative,28.4,1176,2
+2026-12-10,YouGov,ABC1,Positive,17.2,1176,2
+2026-12-10,YouGov,C2DE,Negative,35.0,624,1
+2026-12-10,YouGov,C2DE,Positive,12.0,624,1
+2026-12-10,YouGov,England,Negative,31.0,1806,1
+2026-12-10,YouGov,England,Positive,15.0,1806,1
+2026-12-10,YouGov,London,Negative,31.0,253,1
+2026-12-10,YouGov,London,Positive,19.0,253,1
+2026-12-10,YouGov,Midlands,Negative,31.0,342,1
+2026-12-10,YouGov,Midlands,Positive,11.0,342,1
+2026-12-10,YouGov,Northern England,Negative,30.0,495,1
+2026-12-10,YouGov,Northern England,Positive,15.0,495,1
+2026-12-10,YouGov,Overall,Negative,30.0,2088,1
+2026-12-10,YouGov,Overall,Positive,15.0,2088,1
+2026-12-10,YouGov,Scotland,Negative,25.0,182,1
+2026-12-10,YouGov,Scotland,Positive,13.0,182,1
+2026-12-10,YouGov,Southern England,Negative,31.0,716,1
+2026-12-10,YouGov,Southern England,Positive,15.0,716,1
+2026-12-10,YouGov,Wales,Negative,28.0,100,1
+2026-12-10,YouGov,Wales,Positive,14.0,100,1
