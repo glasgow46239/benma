@@ -1881,8 +1881,8 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-18,YouGov,65+,Positive,53.0,,1
 2026-08-18,YouGov,Overall,Negative,47.0,,1
 2026-08-18,YouGov,Overall,Positive,31.0,,1
-2026-08-24,Deltapoll [ 4 ],Overall,Negative,35.0,,1
-2026-08-24,Deltapoll [ 4 ],Overall,Positive,48.0,,1
+2026-08-24,Deltapoll,Overall,Negative,35.0,,1
+2026-08-24,Deltapoll,Overall,Positive,48.0,,1
 2026-09-10,Opinium,18-34,Negative,28.0,,1
 2026-09-10,Opinium,18-34,Positive,28.0,,1
 2026-09-10,Opinium,35-49,Negative,36.0,,1
@@ -1981,30 +1981,10 @@ date,pollster,sample,option,value,base,n_merged
 2026-09-17,Opinium,Southern England,Positive,28.0,,1
 2026-09-17,Opinium,Wales,Negative,33.0,,1
 2026-09-17,Opinium,Wales,Positive,18.0,,1
-2026-09-20,,18-34,Negative,33.0,194,1
-2026-09-20,,18-34,Positive,22.0,194,1
-2026-09-20,,35-49,Negative,36.0,743,1
-2026-09-20,,35-49,Positive,27.0,743,1
-2026-09-20,,50-64,Negative,37.0,429,1
-2026-09-20,,50-64,Positive,43.0,429,1
-2026-09-20,,65+,Negative,32.0,415,1
-2026-09-20,,65+,Positive,54.0,415,1
-2026-09-20,,ABC1,Negative,36.0,1016,2
-2026-09-20,,ABC1,Positive,36.9,1016,2
-2026-09-20,,C2DE,Negative,34.7,766,3
-2026-09-20,,C2DE,Positive,36.3,766,3
-2026-09-20,,London,Negative,40.0,216,1
-2026-09-20,,London,Positive,35.0,216,1
-2026-09-20,,Midlands,Negative,30.0,292,1
-2026-09-20,,Midlands,Positive,42.0,292,1
-2026-09-20,,Northern England,Negative,37.0,422,1
-2026-09-20,,Northern England,Positive,32.0,422,1
-2026-09-20,,Overall,Negative,35.0,1782,1
-2026-09-20,,Overall,Positive,36.0,1782,1
-2026-09-20,,Scotland,Negative,42.0,155,1
-2026-09-20,,Scotland,Positive,22.0,155,1
-2026-09-20,,Southern England,Negative,32.0,611,1
-2026-09-20,,Southern England,Positive,41.0,611,1
+2026-09-20,Opinium,ABC1,Negative,36.0,1016,2
+2026-09-20,Opinium,ABC1,Positive,36.9,1016,2
+2026-09-20,Opinium,C2DE,Negative,34.7,766,3
+2026-09-20,Opinium,C2DE,Positive,36.3,766,3
 2026-09-22,Survation,50-64,Negative,33.0,,1
 2026-09-22,Survation,50-64,Positive,41.0,,1
 2026-09-22,Survation,65+,Negative,26.0,,1

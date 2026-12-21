@@ -1334,10 +1334,10 @@ date,pollster,sample,option,value,base,n_merged
 2009-01-29,YouGov,Overall,Con,43.0,,1
 2009-01-29,YouGov,Overall,LDem,16.0,,1
 2009-01-29,YouGov,Overall,Lab,32.0,,1
-2009-01-30,YouGov/Sunday Times,Scotland,Con,19.0,,1
-2009-01-30,YouGov/Sunday Times,Scotland,LDem,13.0,,1
-2009-01-30,YouGov/Sunday Times,Scotland,Lab,39.0,,1
-2009-01-30,YouGov/Sunday Times,Scotland,SNP,25.0,,1
+2009-01-30,YouGov,Scotland,Con,19.0,,1
+2009-01-30,YouGov,Scotland,LDem,13.0,,1
+2009-01-30,YouGov,Scotland,Lab,39.0,,1
+2009-01-30,YouGov,Scotland,SNP,25.0,,1
 2009-02-05,ICM,Overall,Con,40.0,,1
 2009-02-05,ICM,Overall,LDem,22.0,,1
 2009-02-05,ICM,Overall,Lab,28.0,,1
@@ -1368,10 +1368,10 @@ date,pollster,sample,option,value,base,n_merged
 2009-03-13,YouGov,Overall,Con,41.0,,1
 2009-03-13,YouGov,Overall,LDem,17.0,,1
 2009-03-13,YouGov,Overall,Lab,31.0,,1
-2009-03-13,YouGov/Sunday Times,Scotland,Con,21.0,,1
-2009-03-13,YouGov/Sunday Times,Scotland,LDem,13.0,,1
-2009-03-13,YouGov/Sunday Times,Scotland,Lab,42.0,,1
-2009-03-13,YouGov/Sunday Times,Scotland,SNP,23.0,,1
+2009-03-13,YouGov,Scotland,Con,21.0,,1
+2009-03-13,YouGov,Scotland,LDem,13.0,,1
+2009-03-13,YouGov,Scotland,Lab,42.0,,1
+2009-03-13,YouGov,Scotland,SNP,23.0,,1
 2009-03-15,ICM,Overall,Con,42.0,,1
 2009-03-15,ICM,Overall,LDem,20.0,,1
 2009-03-15,ICM,Overall,Lab,30.0,,1
@@ -1408,10 +1408,10 @@ date,pollster,sample,option,value,base,n_merged
 2009-04-19,Ipsos,Overall,Con,41.0,,1
 2009-04-19,Ipsos,Overall,LDem,22.0,,1
 2009-04-19,Ipsos,Overall,Lab,28.0,,1
-2009-04-22,YouGov/SNP,Scotland,Con,22.0,,1
-2009-04-22,YouGov/SNP,Scotland,LDem,14.0,,1
-2009-04-22,YouGov/SNP,Scotland,Lab,37.0,,1
-2009-04-22,YouGov/SNP,Scotland,SNP,25.0,,1
+2009-04-22,YouGov,Scotland,Con,22.0,,1
+2009-04-22,YouGov,Scotland,LDem,14.0,,1
+2009-04-22,YouGov,Scotland,Lab,37.0,,1
+2009-04-22,YouGov,Scotland,SNP,25.0,,1
 2009-04-23,YouGov,Overall,Con,45.0,,1
 2009-04-23,YouGov,Overall,LDem,18.0,,1
 2009-04-23,YouGov,Overall,Lab,27.0,,1
@@ -1421,10 +1421,10 @@ date,pollster,sample,option,value,base,n_merged
 2009-04-26,Savanta,Overall,Con,45.0,,1
 2009-04-26,Savanta,Overall,LDem,17.0,,1
 2009-04-26,Savanta,Overall,Lab,26.0,,1
-2009-04-28,TNS System Three/Sunday Herald[dead link],Scotland,Con,28.0,,1
-2009-04-28,TNS System Three/Sunday Herald[dead link],Scotland,LDem,9.0,,1
-2009-04-28,TNS System Three/Sunday Herald[dead link],Scotland,Lab,44.0,,1
-2009-04-28,TNS System Three/Sunday Herald[dead link],Scotland,SNP,21.0,,1
+2009-04-28,TNS,Scotland,Con,28.0,,1
+2009-04-28,TNS,Scotland,LDem,9.0,,1
+2009-04-28,TNS,Scotland,Lab,44.0,,1
+2009-04-28,TNS,Scotland,SNP,21.0,,1
 2009-05-08,YouGov,Overall,Con,43.0,,1
 2009-05-08,YouGov,Overall,LDem,18.0,,1
 2009-05-08,YouGov,Overall,Lab,27.0,,1
@@ -1485,10 +1485,10 @@ date,pollster,sample,option,value,base,n_merged
 2009-06-04,YouGov,Overall,Con,37.0,,1
 2009-06-04,YouGov,Overall,LDem,19.0,,1
 2009-06-04,YouGov,Overall,Lab,22.0,,1
-2009-06-04,YouGov/Sunday Times,Scotland,Con,21.0,,1
-2009-06-04,YouGov/Sunday Times,Scotland,LDem,15.0,,1
-2009-06-04,YouGov/Sunday Times,Scotland,Lab,32.0,,1
-2009-06-04,YouGov/Sunday Times,Scotland,SNP,26.0,,1
+2009-06-04,YouGov,Scotland,Con,21.0,,1
+2009-06-04,YouGov,Scotland,LDem,15.0,,1
+2009-06-04,YouGov,Scotland,Lab,32.0,,1
+2009-06-04,YouGov,Scotland,SNP,26.0,,1
 2009-06-07,Savanta,Overall,Con,38.0,,1
 2009-06-07,Savanta,Overall,LDem,20.0,,1
 2009-06-07,Savanta,Overall,Lab,22.0,,1
@@ -1522,10 +1522,10 @@ date,pollster,sample,option,value,base,n_merged
 2009-06-28,Savanta,Overall,Con,36.0,,1
 2009-06-28,Savanta,Overall,LDem,19.0,,1
 2009-06-28,Savanta,Overall,Lab,25.0,,1
-2009-06-29,TNS-BMRB/STV[dead link],Scotland,Con,18.0,,1
-2009-06-29,TNS-BMRB/STV[dead link],Scotland,LDem,12.0,,1
-2009-06-29,TNS-BMRB/STV[dead link],Scotland,Lab,39.0,,1
-2009-06-29,TNS-BMRB/STV[dead link],Scotland,SNP,26.0,,1
+2009-06-29,TNS,Scotland,Con,18.0,,1
+2009-06-29,TNS,Scotland,LDem,12.0,,1
+2009-06-29,TNS,Scotland,Lab,39.0,,1
+2009-06-29,TNS,Scotland,SNP,26.0,,1
 2009-07-11,ICM,Overall,Con,41.0,,1
 2009-07-11,ICM,Overall,LDem,20.0,,1
 2009-07-11,ICM,Overall,Lab,27.0,,1
@@ -1565,28 +1565,28 @@ date,pollster,sample,option,value,base,n_merged
 2009-08-23,Ipsos,Overall,Con,43.0,,1
 2009-08-23,Ipsos,Overall,LDem,17.0,,1
 2009-08-23,Ipsos,Overall,Lab,26.0,,1
-2009-08-26,YouGov/Daily Mail,Scotland,Con,24.0,,1
-2009-08-26,YouGov/Daily Mail,Scotland,LDem,17.0,,1
-2009-08-26,YouGov/Daily Mail,Scotland,Lab,38.0,,1
-2009-08-26,YouGov/Daily Mail,Scotland,SNP,22.0,,1
+2009-08-26,YouGov,Scotland,Con,24.0,,1
+2009-08-26,YouGov,Scotland,LDem,17.0,,1
+2009-08-26,YouGov,Scotland,Lab,38.0,,1
+2009-08-26,YouGov,Scotland,SNP,22.0,,1
 2009-08-27,YouGov,Overall,Con,42.0,,1
 2009-08-27,YouGov,Overall,LDem,18.0,,1
 2009-08-27,YouGov,Overall,Lab,26.0,,1
 2009-08-28,YouGov,Overall,Con,42.0,,1
 2009-08-28,YouGov,Overall,LDem,17.0,,1
 2009-08-28,YouGov,Overall,Lab,28.0,,1
-2009-08-28,YouGov/Mail on Sunday,Scotland,Con,24.0,,1
-2009-08-28,YouGov/Mail on Sunday,Scotland,LDem,17.0,,1
-2009-08-28,YouGov/Mail on Sunday,Scotland,Lab,33.0,,1
-2009-08-28,YouGov/Mail on Sunday,Scotland,SNP,23.0,,1
-2009-08-31,Ipsos MORI/Holyrood Magazine,Scotland,Con,22.0,,1
-2009-08-31,Ipsos MORI/Holyrood Magazine,Scotland,LDem,16.0,,1
-2009-08-31,Ipsos MORI/Holyrood Magazine,Scotland,Lab,31.0,,1
-2009-08-31,Ipsos MORI/Holyrood Magazine,Scotland,SNP,25.0,,1
-2009-09-02,YouGov/SNP,Scotland,Con,24.0,,1
-2009-09-02,YouGov/SNP,Scotland,LDem,15.0,,1
-2009-09-02,YouGov/SNP,Scotland,Lab,34.0,,1
-2009-09-02,YouGov/SNP,Scotland,SNP,24.0,,1
+2009-08-28,YouGov,Scotland,Con,24.0,,1
+2009-08-28,YouGov,Scotland,LDem,17.0,,1
+2009-08-28,YouGov,Scotland,Lab,33.0,,1
+2009-08-28,YouGov,Scotland,SNP,23.0,,1
+2009-08-31,Ipsos,Scotland,Con,22.0,,1
+2009-08-31,Ipsos,Scotland,LDem,16.0,,1
+2009-08-31,Ipsos,Scotland,Lab,31.0,,1
+2009-08-31,Ipsos,Scotland,SNP,25.0,,1
+2009-09-02,YouGov,Scotland,Con,24.0,,1
+2009-09-02,YouGov,Scotland,LDem,15.0,,1
+2009-09-02,YouGov,Scotland,Lab,34.0,,1
+2009-09-02,YouGov,Scotland,SNP,24.0,,1
 2009-09-04,Opinium,Overall,Con,37.0,,1
 2009-09-04,Opinium,Overall,LDem,15.0,,1
 2009-09-04,Opinium,Overall,Lab,28.0,,1
@@ -1716,10 +1716,10 @@ date,pollster,sample,option,value,base,n_merged
 2009-10-25,Savanta,Overall,Con,40.0,,1
 2009-10-25,Savanta,Overall,LDem,18.0,,1
 2009-10-25,Savanta,Overall,Lab,27.0,,1
-2009-10-28,YouGov/Greens,Scotland,Con,24.0,,1
-2009-10-28,YouGov/Greens,Scotland,LDem,15.0,,1
-2009-10-28,YouGov/Greens,Scotland,Lab,38.0,,1
-2009-10-28,YouGov/Greens,Scotland,SNP,23.0,,1
+2009-10-28,YouGov,Scotland,Con,24.0,,1
+2009-10-28,YouGov,Scotland,LDem,15.0,,1
+2009-10-28,YouGov,Scotland,Lab,38.0,,1
+2009-10-28,YouGov,Scotland,SNP,23.0,,1
 2009-10-29,ICM,Overall,Con,42.0,,1
 2009-10-29,ICM,Overall,LDem,21.0,,1
 2009-10-29,ICM,Overall,Lab,25.0,,1
@@ -1729,10 +1729,10 @@ date,pollster,sample,option,value,base,n_merged
 2009-10-30,Opinium,Overall,Con,41.0,,1
 2009-10-30,Opinium,Overall,LDem,15.0,,1
 2009-10-30,Opinium,Overall,Lab,30.0,,1
-2009-11-03,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,Con,19.0,,1
-2009-11-03,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,LDem,12.0,,1
-2009-11-03,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,Lab,39.0,,1
-2009-11-03,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,SNP,27.0,,1
+2009-11-03,TNS,Scotland,Con,19.0,,1
+2009-11-03,TNS,Scotland,LDem,12.0,,1
+2009-11-03,TNS,Scotland,Lab,39.0,,1
+2009-11-03,TNS,Scotland,SNP,27.0,,1
 2009-11-05,Angus Reid,Overall,Con,38.0,,1
 2009-11-05,Angus Reid,Overall,LDem,20.0,,1
 2009-11-05,Angus Reid,Overall,Lab,24.0,,1
@@ -1763,17 +1763,17 @@ date,pollster,sample,option,value,base,n_merged
 2009-11-20,Opinium,Overall,Con,38.0,,1
 2009-11-20,Opinium,Overall,LDem,12.0,,1
 2009-11-20,Opinium,Overall,Lab,30.0,,1
-2009-11-20,YouGov/Daily Telegraph,Scotland,Con,21.0,,1
-2009-11-20,YouGov/Daily Telegraph,Scotland,LDem,16.0,,1
-2009-11-20,YouGov/Daily Telegraph,Scotland,Lab,41.0,,1
-2009-11-20,YouGov/Daily Telegraph,Scotland,SNP,21.0,,1
+2009-11-20,YouGov,Scotland,Con,21.0,,1
+2009-11-20,YouGov,Scotland,LDem,16.0,,1
+2009-11-20,YouGov,Scotland,Lab,41.0,,1
+2009-11-20,YouGov,Scotland,SNP,21.0,,1
 2009-11-23,Angus Reid,Overall,Con,39.0,,1
 2009-11-23,Angus Reid,Overall,LDem,21.0,,1
 2009-11-23,Angus Reid,Overall,Lab,22.0,,1
-2009-11-23,Ipsos MORI,Scotland,Con,18.0,,1
-2009-11-23,Ipsos MORI,Scotland,LDem,13.0,,1
-2009-11-23,Ipsos MORI,Scotland,Lab,39.0,,1
-2009-11-23,Ipsos MORI,Scotland,SNP,24.0,,1
+2009-11-23,Ipsos,Scotland,Con,18.0,,1
+2009-11-23,Ipsos,Scotland,LDem,13.0,,1
+2009-11-23,Ipsos,Scotland,Lab,39.0,,1
+2009-11-23,Ipsos,Scotland,SNP,24.0,,1
 2009-11-26,YouGov,Overall,Con,39.0,,1
 2009-11-26,YouGov,Overall,LDem,19.0,,1
 2009-11-26,YouGov,Overall,Lab,29.0,,1
@@ -1849,10 +1849,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-01-10,Populus,Overall,Con,41.0,,1
 2010-01-10,Populus,Overall,LDem,19.0,,1
 2010-01-10,Populus,Overall,Lab,28.0,,1
-2010-01-13,YouGov/SNP,Scotland,Con,21.0,,1
-2010-01-13,YouGov/SNP,Scotland,LDem,14.0,,1
-2010-01-13,YouGov/SNP,Scotland,Lab,39.0,,1
-2010-01-13,YouGov/SNP,Scotland,SNP,23.0,,1
+2010-01-13,YouGov,Scotland,Con,21.0,,1
+2010-01-13,YouGov,Scotland,LDem,14.0,,1
+2010-01-13,YouGov,Scotland,Lab,39.0,,1
+2010-01-13,YouGov,Scotland,SNP,23.0,,1
 2010-01-14,Savanta,Overall,Con,42.0,,1
 2010-01-14,Savanta,Overall,LDem,19.0,,1
 2010-01-14,Savanta,Overall,Lab,29.0,,1
@@ -1895,10 +1895,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-02-04,ICM,Overall,Con,39.0,,1
 2010-02-04,ICM,Overall,LDem,20.0,,1
 2010-02-04,ICM,Overall,Lab,30.0,,1
-2010-02-04,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,Con,19.0,,1
-2010-02-04,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,LDem,13.0,,1
-2010-02-04,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,Lab,46.0,,1
-2010-02-04,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,SNP,23.0,,1
+2010-02-04,TNS,Scotland,Con,19.0,,1
+2010-02-04,TNS,Scotland,LDem,13.0,,1
+2010-02-04,TNS,Scotland,Lab,46.0,,1
+2010-02-04,TNS,Scotland,SNP,23.0,,1
 2010-02-06,Opinium,Overall,Con,38.0,,1
 2010-02-06,Opinium,Overall,LDem,15.0,,1
 2010-02-06,Opinium,Overall,Lab,32.0,,1
@@ -1938,10 +1938,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-02-21,ICM,Overall,Con,37.0,,1
 2010-02-21,ICM,Overall,LDem,20.0,,1
 2010-02-21,ICM,Overall,Lab,30.0,,1
-2010-02-21,Ipsos MORI,Scotland,Con,21.0,,1
-2010-02-21,Ipsos MORI,Scotland,LDem,16.0,,1
-2010-02-21,Ipsos MORI,Scotland,Lab,36.0,,1
-2010-02-21,Ipsos MORI,Scotland,SNP,24.0,,1
+2010-02-21,Ipsos,Scotland,Con,21.0,,1
+2010-02-21,Ipsos,Scotland,LDem,16.0,,1
+2010-02-21,Ipsos,Scotland,Lab,36.0,,1
+2010-02-21,Ipsos,Scotland,SNP,24.0,,1
 2010-02-22,Harris,Overall,Con,39.0,,1
 2010-02-22,Harris,Overall,LDem,22.0,,1
 2010-02-22,Harris,Overall,Lab,30.0,,1
@@ -1969,10 +1969,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-02-26,YouGov,Overall,Con,37.0,,1
 2010-02-26,YouGov,Overall,LDem,17.0,,1
 2010-02-26,YouGov,Overall,Lab,35.0,,1
-2010-02-26,YouGov/Scotland on Sunday,Scotland,Con,24.0,,1
-2010-02-26,YouGov/Scotland on Sunday,Scotland,LDem,17.0,,1
-2010-02-26,YouGov/Scotland on Sunday,Scotland,Lab,41.0,,1
-2010-02-26,YouGov/Scotland on Sunday,Scotland,SNP,19.0,,1
+2010-02-26,YouGov,Scotland,Con,24.0,,1
+2010-02-26,YouGov,Scotland,LDem,17.0,,1
+2010-02-26,YouGov,Scotland,Lab,41.0,,1
+2010-02-26,YouGov,Scotland,SNP,19.0,,1
 2010-02-28,Savanta,Overall,Con,37.0,,1
 2010-02-28,Savanta,Overall,LDem,19.0,,1
 2010-02-28,Savanta,Overall,Lab,32.0,,1
@@ -2084,10 +2084,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-03-26,YouGov,Overall,Con,37.0,,1
 2010-03-26,YouGov,Overall,LDem,19.0,,1
 2010-03-26,YouGov,Overall,Lab,32.0,,1
-2010-03-26,YouGov/Scotland on Sunday,Scotland,Con,21.0,,1
-2010-03-26,YouGov/Scotland on Sunday,Scotland,LDem,15.0,,1
-2010-03-26,YouGov/Scotland on Sunday,Scotland,Lab,38.0,,1
-2010-03-26,YouGov/Scotland on Sunday,Scotland,SNP,23.0,,1
+2010-03-26,YouGov,Scotland,Con,21.0,,1
+2010-03-26,YouGov,Scotland,LDem,15.0,,1
+2010-03-26,YouGov,Scotland,Lab,38.0,,1
+2010-03-26,YouGov,Scotland,SNP,23.0,,1
 2010-03-27,BPIX,Overall,Con,37.0,,1
 2010-03-27,BPIX,Overall,LDem,20.0,,1
 2010-03-27,BPIX,Overall,Lab,30.0,,1
@@ -2220,10 +2220,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-04-16,YouGov,Overall,Con,33.0,,1
 2010-04-16,YouGov,Overall,LDem,30.0,,1
 2010-04-16,YouGov,Overall,Lab,28.0,,1
-2010-04-16,YouGov/Scotland on Sunday,Scotland,Con,21.0,,1
-2010-04-16,YouGov/Scotland on Sunday,Scotland,LDem,17.0,,1
-2010-04-16,YouGov/Scotland on Sunday,Scotland,Lab,42.0,,1
-2010-04-16,YouGov/Scotland on Sunday,Scotland,SNP,20.0,,1
+2010-04-16,YouGov,Scotland,Con,21.0,,1
+2010-04-16,YouGov,Scotland,LDem,17.0,,1
+2010-04-16,YouGov,Scotland,Lab,42.0,,1
+2010-04-16,YouGov,Scotland,SNP,20.0,,1
 2010-04-17,BPIX,Overall,Con,31.0,,1
 2010-04-17,BPIX,Overall,LDem,32.0,,1
 2010-04-17,BPIX,Overall,Lab,28.0,,1
@@ -2242,10 +2242,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-04-18,YouGov,Overall,Con,32.0,,1
 2010-04-18,YouGov,Overall,LDem,33.0,,1
 2010-04-18,YouGov,Overall,Lab,26.0,,1
-2010-04-19,ARPO/Greens[dead link],Scotland,Con,28.0,,1
-2010-04-19,ARPO/Greens[dead link],Scotland,LDem,20.0,,1
-2010-04-19,ARPO/Greens[dead link],Scotland,Lab,38.0,,1
-2010-04-19,ARPO/Greens[dead link],Scotland,SNP,18.0,,1
+2010-04-19,ARPO,Scotland,Con,28.0,,1
+2010-04-19,ARPO,Scotland,LDem,20.0,,1
+2010-04-19,ARPO,Scotland,Lab,38.0,,1
+2010-04-19,ARPO,Scotland,SNP,18.0,,1
 2010-04-19,Angus Reid,Overall,Con,32.0,,1
 2010-04-19,Angus Reid,Overall,LDem,32.0,,1
 2010-04-19,Angus Reid,Overall,Lab,24.0,,1
@@ -2297,10 +2297,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-04-23,YouGov,Overall,Con,34.0,,1
 2010-04-23,YouGov,Overall,LDem,29.0,,1
 2010-04-23,YouGov,Overall,Lab,29.0,,1
-2010-04-23,YouGov/Sky News,Scotland,Con,18.0,,1
-2010-04-23,YouGov/Sky News,Scotland,LDem,20.0,,1
-2010-04-23,YouGov/Sky News,Scotland,Lab,38.0,,1
-2010-04-23,YouGov/Sky News,Scotland,SNP,23.0,,1
+2010-04-23,YouGov,Scotland,Con,18.0,,1
+2010-04-23,YouGov,Scotland,LDem,20.0,,1
+2010-04-23,YouGov,Scotland,Lab,38.0,,1
+2010-04-23,YouGov,Scotland,SNP,23.0,,1
 2010-04-24,BPIX,Overall,Con,34.0,,1
 2010-04-24,BPIX,Overall,LDem,30.0,,1
 2010-04-24,BPIX,Overall,Lab,26.0,,1
@@ -2328,10 +2328,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-04-26,Opinium,Overall,Con,34.0,,1
 2010-04-26,Opinium,Overall,LDem,28.0,,1
 2010-04-26,Opinium,Overall,Lab,25.0,,1
-2010-04-26,Populus/Times Archived 15 July 2011 at the Wayback Machine,Scotland,Con,18.0,,1
-2010-04-26,Populus/Times Archived 15 July 2011 at the Wayback Machine,Scotland,LDem,24.0,,1
-2010-04-26,Populus/Times Archived 15 July 2011 at the Wayback Machine,Scotland,Lab,37.0,,1
-2010-04-26,Populus/Times Archived 15 July 2011 at the Wayback Machine,Scotland,SNP,21.0,,1
+2010-04-26,Populus,Scotland,Con,18.0,,1
+2010-04-26,Populus,Scotland,LDem,24.0,,1
+2010-04-26,Populus,Scotland,Lab,37.0,,1
+2010-04-26,Populus,Scotland,SNP,21.0,,1
 2010-04-26,Savanta,Overall,Con,33.0,,1
 2010-04-26,Savanta,Overall,LDem,29.0,,1
 2010-04-26,Savanta,Overall,Lab,29.0,,1
@@ -2368,10 +2368,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-04-30,YouGov,Overall,Con,34.0,,1
 2010-04-30,YouGov,Overall,LDem,28.0,,1
 2010-04-30,YouGov,Overall,Lab,28.0,,1
-2010-04-30,YouGov/Scotland on Sunday[dead link],Scotland,Con,19.0,,1
-2010-04-30,YouGov/Scotland on Sunday[dead link],Scotland,LDem,19.0,,1
-2010-04-30,YouGov/Scotland on Sunday[dead link],Scotland,Lab,41.0,,1
-2010-04-30,YouGov/Scotland on Sunday[dead link],Scotland,SNP,21.0,,1
+2010-04-30,YouGov,Scotland,Con,19.0,,1
+2010-04-30,YouGov,Scotland,LDem,19.0,,1
+2010-04-30,YouGov,Scotland,Lab,41.0,,1
+2010-04-30,YouGov,Scotland,SNP,21.0,,1
 2010-05-01,BPIX,Overall,Con,34.0,,1
 2010-05-01,BPIX,Overall,LDem,30.0,,1
 2010-05-01,BPIX,Overall,Lab,27.0,,1
@@ -2405,10 +2405,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-05-04,YouGov,Overall,Con,35.0,,1
 2010-05-04,YouGov,Overall,LDem,24.0,,1
 2010-05-04,YouGov,Overall,Lab,30.0,,1
-2010-05-04,YouGov/Scotsman[dead link],Scotland,Con,21.0,,1
-2010-05-04,YouGov/Scotsman[dead link],Scotland,LDem,18.0,,1
-2010-05-04,YouGov/Scotsman[dead link],Scotland,Lab,38.0,,1
-2010-05-04,YouGov/Scotsman[dead link],Scotland,SNP,23.0,,1
+2010-05-04,YouGov,Scotland,Con,21.0,,1
+2010-05-04,YouGov,Scotland,LDem,18.0,,1
+2010-05-04,YouGov,Scotland,Lab,38.0,,1
+2010-05-04,YouGov,Scotland,SNP,23.0,,1
 2010-05-05,Angus Reid,Overall,Con,36.0,,1
 2010-05-05,Angus Reid,Overall,LDem,29.0,,1
 2010-05-05,Angus Reid,Overall,Lab,24.0,,1
@@ -2498,10 +2498,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-05-31,Savanta,Overall,LDem,21.0,,1
 2010-05-31,Savanta,Overall,Lab,33.0,,1
 2010-05-31,Savanta,Overall,UKIP,4.0,,1
-2010-06-01,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,Con,19.0,,1
-2010-06-01,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,LDem,12.0,,1
-2010-06-01,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,Lab,55.0,,1
-2010-06-01,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,SNP,19.0,,1
+2010-06-01,TNS,Scotland,Con,19.0,,1
+2010-06-01,TNS,Scotland,LDem,12.0,,1
+2010-06-01,TNS,Scotland,Lab,55.0,,1
+2010-06-01,TNS,Scotland,SNP,19.0,,1
 2010-06-04,Opinium,Overall,Con,42.0,,1
 2010-06-04,Opinium,Overall,LDem,19.0,,1
 2010-06-04,Opinium,Overall,Lab,28.0,,1
@@ -2697,10 +2697,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-08-02,YouGov,Overall,LDem,12.0,,1
 2010-08-02,YouGov,Overall,Lab,38.0,,1
 2010-08-02,YouGov,Overall,UKIP,2.0,,1
-2010-08-03,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,Con,15.0,,1
-2010-08-03,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,LDem,12.0,,1
-2010-08-03,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,Lab,57.0,,1
-2010-08-03,TNS-BMRB/Herald Archived 18 March 2012 at the Wayback Machine,Scotland,SNP,21.0,,1
+2010-08-03,TNS,Scotland,Con,15.0,,1
+2010-08-03,TNS,Scotland,LDem,12.0,,1
+2010-08-03,TNS,Scotland,Lab,57.0,,1
+2010-08-03,TNS,Scotland,SNP,21.0,,1
 2010-08-03,YouGov,Overall,Con,41.0,,1
 2010-08-03,YouGov,Overall,LDem,13.0,,1
 2010-08-03,YouGov,Overall,Lab,36.0,,1
@@ -2766,14 +2766,14 @@ date,pollster,sample,option,value,base,n_merged
 2010-08-18,YouGov,Overall,LDem,12.0,,1
 2010-08-18,YouGov,Overall,Lab,36.0,,1
 2010-08-18,YouGov,Overall,UKIP,2.0,,1
-2010-08-18,YouGov/SNP Archived 23 February 2011 at the Wayback Machine,Scotland,Con,21.0,,1
-2010-08-18,YouGov/SNP Archived 23 February 2011 at the Wayback Machine,Scotland,LDem,13.0,,1
-2010-08-18,YouGov/SNP Archived 23 February 2011 at the Wayback Machine,Scotland,Lab,44.0,,1
-2010-08-18,YouGov/SNP Archived 23 February 2011 at the Wayback Machine,Scotland,SNP,23.0,,1
-2010-08-19,Ipsos MORI,Scotland,Con,16.0,,1
-2010-08-19,Ipsos MORI,Scotland,LDem,14.0,,1
-2010-08-19,Ipsos MORI,Scotland,Lab,46.0,,1
-2010-08-19,Ipsos MORI,Scotland,SNP,23.0,,1
+2010-08-18,YouGov,Scotland,Con,21.0,,1
+2010-08-18,YouGov,Scotland,LDem,13.0,,1
+2010-08-18,YouGov,Scotland,Lab,44.0,,1
+2010-08-18,YouGov,Scotland,SNP,23.0,,1
+2010-08-19,Ipsos,Scotland,Con,16.0,,1
+2010-08-19,Ipsos,Scotland,LDem,14.0,,1
+2010-08-19,Ipsos,Scotland,Lab,46.0,,1
+2010-08-19,Ipsos,Scotland,SNP,23.0,,1
 2010-08-19,YouGov,Overall,Con,41.0,,1
 2010-08-19,YouGov,Overall,LDem,14.0,,1
 2010-08-19,YouGov,Overall,Lab,37.0,,1
@@ -2802,10 +2802,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-08-27,YouGov,Overall,LDem,13.0,,1
 2010-08-27,YouGov,Overall,Lab,37.0,,1
 2010-08-27,YouGov,Overall,UKIP,3.0,,1
-2010-08-31,TNS-BMRB Archived 18 March 2012 at the Wayback Machine,Scotland,Con,18.0,,1
-2010-08-31,TNS-BMRB Archived 18 March 2012 at the Wayback Machine,Scotland,LDem,13.0,,1
-2010-08-31,TNS-BMRB Archived 18 March 2012 at the Wayback Machine,Scotland,Lab,52.0,,1
-2010-08-31,TNS-BMRB Archived 18 March 2012 at the Wayback Machine,Scotland,SNP,21.0,,1
+2010-08-31,TNS,Scotland,Con,18.0,,1
+2010-08-31,TNS,Scotland,LDem,13.0,,1
+2010-08-31,TNS,Scotland,Lab,52.0,,1
+2010-08-31,TNS,Scotland,SNP,21.0,,1
 2010-08-31,YouGov,Overall,Con,43.0,,1
 2010-08-31,YouGov,Overall,LDem,11.0,,1
 2010-08-31,YouGov,Overall,Lab,38.0,,1
@@ -2821,14 +2821,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-09-03,YouGov,Overall,LDem,12.0,,1
 2010-09-03,YouGov,Overall,Lab,37.0,,1
 2010-09-03,YouGov,Overall,UKIP,3.0,,1
-2010-09-03,YouGov,Scotland,Con,16.0,,1
-2010-09-03,YouGov,Scotland,LDem,11.0,,1
-2010-09-03,YouGov,Scotland,Lab,39.0,,1
-2010-09-03,YouGov,Scotland,SNP,29.0,,1
-2010-09-03,YouGov/Mail on Sunday[dead link],Scotland,Con,24.0,,1
-2010-09-03,YouGov/Mail on Sunday[dead link],Scotland,LDem,12.0,,1
-2010-09-03,YouGov/Mail on Sunday[dead link],Scotland,Lab,48.0,,1
-2010-09-03,YouGov/Mail on Sunday[dead link],Scotland,SNP,19.0,,1
+2010-09-03,YouGov,Scotland,Con,18.7,,2
+2010-09-03,YouGov,Scotland,LDem,11.3,,2
+2010-09-03,YouGov,Scotland,Lab,42.0,,2
+2010-09-03,YouGov,Scotland,SNP,25.7,,2
 2010-09-05,Savanta,Overall,Con,38.0,,1
 2010-09-05,Savanta,Overall,LDem,18.0,,1
 2010-09-05,Savanta,Overall,Lab,34.0,,1
@@ -3015,10 +3011,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-10-21,YouGov,Overall,LDem,10.0,,1
 2010-10-21,YouGov,Overall,Lab,40.0,,1
 2010-10-21,YouGov,Overall,UKIP,3.0,,1
-2010-10-21,YouGov/Scotsman[dead link],Scotland,Con,21.0,,1
-2010-10-21,YouGov/Scotsman[dead link],Scotland,LDem,8.0,,1
-2010-10-21,YouGov/Scotsman[dead link],Scotland,Lab,49.0,,1
-2010-10-21,YouGov/Scotsman[dead link],Scotland,SNP,23.0,,1
+2010-10-21,YouGov,Scotland,Con,21.0,,1
+2010-10-21,YouGov,Scotland,LDem,8.0,,1
+2010-10-21,YouGov,Scotland,Lab,49.0,,1
+2010-10-21,YouGov,Scotland,SNP,23.0,,1
 2010-10-22,BPIX,Overall,Con,35.0,,1
 2010-10-22,BPIX,Overall,LDem,10.0,,1
 2010-10-22,BPIX,Overall,Lab,37.0,,1
@@ -3188,10 +3184,10 @@ date,pollster,sample,option,value,base,n_merged
 2010-11-25,YouGov,Overall,LDem,10.0,,1
 2010-11-25,YouGov,Overall,Lab,39.0,,1
 2010-11-25,YouGov,Overall,UKIP,3.0,,1
-2010-11-26,Ipsos MORI,Scotland,Con,19.0,,1
-2010-11-26,Ipsos MORI,Scotland,LDem,12.0,,1
-2010-11-26,Ipsos MORI,Scotland,Lab,50.0,,1
-2010-11-26,Ipsos MORI,Scotland,SNP,21.0,,1
+2010-11-26,Ipsos,Scotland,Con,19.0,,1
+2010-11-26,Ipsos,Scotland,LDem,12.0,,1
+2010-11-26,Ipsos,Scotland,Lab,50.0,,1
+2010-11-26,Ipsos,Scotland,SNP,21.0,,1
 2010-11-26,Opinium,Overall,Con,37.0,,1
 2010-11-26,Opinium,Overall,LDem,14.0,,1
 2010-11-26,Opinium,Overall,Lab,35.0,,1
@@ -3355,10 +3351,10 @@ date,pollster,sample,option,value,base,n_merged
 2011-01-09,Savanta,Overall,LDem,12.0,,1
 2011-01-09,Savanta,Overall,Lab,42.0,,1
 2011-01-09,Savanta,Overall,UKIP,2.0,,1
-2011-01-10,TNS-BMRB/Herald,Scotland,Con,13.0,,1
-2011-01-10,TNS-BMRB/Herald,Scotland,LDem,7.0,,1
-2011-01-10,TNS-BMRB/Herald,Scotland,Lab,60.0,,1
-2011-01-10,TNS-BMRB/Herald,Scotland,SNP,22.0,,1
+2011-01-10,TNS,Scotland,Con,13.0,,1
+2011-01-10,TNS,Scotland,LDem,7.0,,1
+2011-01-10,TNS,Scotland,Lab,60.0,,1
+2011-01-10,TNS,Scotland,SNP,22.0,,1
 2011-01-10,YouGov,Overall,Con,40.0,,1
 2011-01-10,YouGov,Overall,LDem,8.0,,1
 2011-01-10,YouGov,Overall,Lab,43.0,,1
@@ -3515,10 +3511,10 @@ date,pollster,sample,option,value,base,n_merged
 2011-02-11,YouGov,Overall,LDem,9.0,,1
 2011-02-11,YouGov,Overall,Lab,45.0,,1
 2011-02-11,YouGov,Overall,UKIP,4.0,,1
-2011-02-14,Ipsos MORI,Scotland,Con,19.0,,1
-2011-02-14,Ipsos MORI,Scotland,LDem,11.0,,1
-2011-02-14,Ipsos MORI,Scotland,Lab,44.0,,1
-2011-02-14,Ipsos MORI,Scotland,SNP,25.0,,1
+2011-02-14,Ipsos,Scotland,Con,19.0,,1
+2011-02-14,Ipsos,Scotland,LDem,11.0,,1
+2011-02-14,Ipsos,Scotland,Lab,44.0,,1
+2011-02-14,Ipsos,Scotland,SNP,25.0,,1
 2011-02-14,YouGov,Overall,Con,36.0,,1
 2011-02-14,YouGov,Overall,LDem,10.0,,1
 2011-02-14,YouGov,Overall,Lab,44.0,,1
@@ -3551,10 +3547,10 @@ date,pollster,sample,option,value,base,n_merged
 2011-02-22,YouGov,Overall,LDem,9.0,,1
 2011-02-22,YouGov,Overall,Lab,43.0,,1
 2011-02-22,YouGov,Overall,UKIP,4.0,,1
-2011-02-22,YouGov/Greens[dead link],Scotland,Con,22.0,,1
-2011-02-22,YouGov/Greens[dead link],Scotland,LDem,8.0,,1
-2011-02-22,YouGov/Greens[dead link],Scotland,Lab,50.0,,1
-2011-02-22,YouGov/Greens[dead link],Scotland,SNP,21.0,,1
+2011-02-22,YouGov,Scotland,Con,22.0,,1
+2011-02-22,YouGov,Scotland,LDem,8.0,,1
+2011-02-22,YouGov,Scotland,Lab,50.0,,1
+2011-02-22,YouGov,Scotland,SNP,21.0,,1
 2011-02-23,ICM,Overall,Con,35.0,,1
 2011-02-23,ICM,Overall,LDem,18.0,,1
 2011-02-23,ICM,Overall,Lab,38.0,,1
@@ -3583,10 +3579,10 @@ date,pollster,sample,option,value,base,n_merged
 2011-03-01,YouGov,Overall,LDem,11.0,,1
 2011-03-01,YouGov,Overall,Lab,43.0,,1
 2011-03-01,YouGov,Overall,UKIP,5.0,,1
-2011-03-02,TNS-BMRB/Herald,Scotland,Con,18.0,,1
-2011-03-02,TNS-BMRB/Herald,Scotland,LDem,12.0,,1
-2011-03-02,TNS-BMRB/Herald,Scotland,Lab,54.0,,1
-2011-03-02,TNS-BMRB/Herald,Scotland,SNP,19.0,,1
+2011-03-02,TNS,Scotland,Con,18.0,,1
+2011-03-02,TNS,Scotland,LDem,12.0,,1
+2011-03-02,TNS,Scotland,Lab,54.0,,1
+2011-03-02,TNS,Scotland,SNP,19.0,,1
 2011-03-02,YouGov,Overall,Con,36.0,,1
 2011-03-02,YouGov,Overall,LDem,11.0,,1
 2011-03-02,YouGov,Overall,Lab,41.0,,1
@@ -3627,18 +3623,18 @@ date,pollster,sample,option,value,base,n_merged
 2011-03-13,Ipsos,Overall,LDem,10.0,,1
 2011-03-13,Ipsos,Overall,Lab,41.0,,1
 2011-03-13,Ipsos,Overall,UKIP,3.0,,1
-2011-03-13,Scottish Opinion/Mail on Sunday Archived 17 May 2011 at the Wayback Machine,Scotland,Con,16.0,,1
-2011-03-13,Scottish Opinion/Mail on Sunday Archived 17 May 2011 at the Wayback Machine,Scotland,LDem,5.0,,1
-2011-03-13,Scottish Opinion/Mail on Sunday Archived 17 May 2011 at the Wayback Machine,Scotland,Lab,53.0,,1
-2011-03-13,Scottish Opinion/Mail on Sunday Archived 17 May 2011 at the Wayback Machine,Scotland,SNP,25.0,,1
+2011-03-13,Scottish Opinion,Scotland,Con,16.0,,1
+2011-03-13,Scottish Opinion,Scotland,LDem,5.0,,1
+2011-03-13,Scottish Opinion,Scotland,Lab,53.0,,1
+2011-03-13,Scottish Opinion,Scotland,SNP,25.0,,1
 2011-03-14,YouGov,Overall,Con,35.0,,1
 2011-03-14,YouGov,Overall,LDem,9.0,,1
 2011-03-14,YouGov,Overall,Lab,44.0,,1
 2011-03-14,YouGov,Overall,UKIP,5.0,,1
-2011-03-15,ICM/SNP[dead link],Scotland,Con,18.0,,1
-2011-03-15,ICM/SNP[dead link],Scotland,LDem,11.0,,1
-2011-03-15,ICM/SNP[dead link],Scotland,Lab,48.0,,1
-2011-03-15,ICM/SNP[dead link],Scotland,SNP,23.0,,1
+2011-03-15,ICM,Scotland,Con,18.0,,1
+2011-03-15,ICM,Scotland,LDem,11.0,,1
+2011-03-15,ICM,Scotland,Lab,48.0,,1
+2011-03-15,ICM,Scotland,SNP,23.0,,1
 2011-03-15,YouGov,Overall,Con,35.0,,1
 2011-03-15,YouGov,Overall,LDem,9.0,,1
 2011-03-15,YouGov,Overall,Lab,45.0,,1
@@ -3655,10 +3651,10 @@ date,pollster,sample,option,value,base,n_merged
 2011-03-18,YouGov,Overall,LDem,9.0,,1
 2011-03-18,YouGov,Overall,Lab,43.0,,1
 2011-03-18,YouGov,Overall,UKIP,5.0,,1
-2011-03-18,YouGov[dead link],Scotland,Con,15.0,,1
-2011-03-18,YouGov[dead link],Scotland,LDem,6.0,,1
-2011-03-18,YouGov[dead link],Scotland,Lab,50.0,,1
-2011-03-18,YouGov[dead link],Scotland,SNP,25.0,,1
+2011-03-18,YouGov,Scotland,Con,15.0,,1
+2011-03-18,YouGov,Scotland,LDem,6.0,,1
+2011-03-18,YouGov,Scotland,Lab,50.0,,1
+2011-03-18,YouGov,Scotland,SNP,25.0,,1
 2011-03-21,Angus Reid,Overall,Con,32.0,,1
 2011-03-21,Angus Reid,Overall,LDem,10.0,,1
 2011-03-21,Angus Reid,Overall,Lab,41.0,,1
@@ -3687,22 +3683,18 @@ date,pollster,sample,option,value,base,n_merged
 2011-03-27,Savanta,Overall,LDem,13.0,,1
 2011-03-27,Savanta,Overall,Lab,41.0,,1
 2011-03-27,Savanta,Overall,UKIP,4.0,,1
-2011-03-27,TNS-BMRB/STV Archived 1 April 2011 at the Wayback Machine,Scotland,Con,22.0,,1
-2011-03-27,TNS-BMRB/STV Archived 1 April 2011 at the Wayback Machine,Scotland,LDem,7.0,,1
-2011-03-27,TNS-BMRB/STV Archived 1 April 2011 at the Wayback Machine,Scotland,Lab,47.0,,1
-2011-03-27,TNS-BMRB/STV Archived 1 April 2011 at the Wayback Machine,Scotland,SNP,25.0,,1
+2011-03-27,TNS,Scotland,Con,22.0,,1
+2011-03-27,TNS,Scotland,LDem,7.0,,1
+2011-03-27,TNS,Scotland,Lab,47.0,,1
+2011-03-27,TNS,Scotland,SNP,25.0,,1
 2011-03-28,YouGov,Overall,Con,36.0,,1
 2011-03-28,YouGov,Overall,LDem,9.0,,1
 2011-03-28,YouGov,Overall,Lab,44.0,,1
 2011-03-28,YouGov,Overall,UKIP,4.0,,1
-2011-03-28,YouGov,Scotland,Con,17.0,,1
-2011-03-28,YouGov,Scotland,LDem,6.0,,1
-2011-03-28,YouGov,Scotland,Lab,46.0,,1
-2011-03-28,YouGov,Scotland,SNP,26.0,,1
-2011-03-28,YouGov/The Scotsman (tables)[dead link],Scotland,Con,17.0,,1
-2011-03-28,YouGov/The Scotsman (tables)[dead link],Scotland,LDem,6.0,,1
-2011-03-28,YouGov/The Scotsman (tables)[dead link],Scotland,Lab,46.0,,1
-2011-03-28,YouGov/The Scotsman (tables)[dead link],Scotland,SNP,26.0,,1
+2011-03-28,YouGov,Scotland,Con,17.0,,2
+2011-03-28,YouGov,Scotland,LDem,6.0,,2
+2011-03-28,YouGov,Scotland,Lab,46.0,,2
+2011-03-28,YouGov,Scotland,SNP,26.0,,2
 2011-03-29,YouGov,Overall,Con,36.0,,1
 2011-03-29,YouGov,Overall,LDem,10.0,,1
 2011-03-29,YouGov,Overall,Lab,42.0,,1
@@ -3719,14 +3711,14 @@ date,pollster,sample,option,value,base,n_merged
 2011-04-01,YouGov,Overall,LDem,11.0,,1
 2011-04-01,YouGov,Overall,Lab,42.0,,1
 2011-04-01,YouGov,Overall,UKIP,5.0,,1
+2011-04-04,Panelbase,Scotland,Con,19.0,,1
+2011-04-04,Panelbase,Scotland,LDem,8.0,,1
+2011-04-04,Panelbase,Scotland,Lab,46.0,,1
+2011-04-04,Panelbase,Scotland,SNP,25.0,,1
 2011-04-04,YouGov,Overall,Con,37.0,,1
 2011-04-04,YouGov,Overall,LDem,9.0,,1
 2011-04-04,YouGov,Overall,Lab,42.0,,1
 2011-04-04,YouGov,Overall,UKIP,4.0,,1
-2011-04-04,panelbase/The Sunday Times,Scotland,Con,19.0,,1
-2011-04-04,panelbase/The Sunday Times,Scotland,LDem,8.0,,1
-2011-04-04,panelbase/The Sunday Times,Scotland,Lab,46.0,,1
-2011-04-04,panelbase/The Sunday Times,Scotland,SNP,25.0,,1
 2011-04-05,YouGov,Overall,Con,37.0,,1
 2011-04-05,YouGov,Overall,LDem,9.0,,1
 2011-04-05,YouGov,Overall,Lab,42.0,,1
@@ -3743,10 +3735,10 @@ date,pollster,sample,option,value,base,n_merged
 2011-04-08,YouGov,Overall,LDem,9.0,,1
 2011-04-08,YouGov,Overall,Lab,43.0,,1
 2011-04-08,YouGov,Overall,UKIP,4.0,,1
-2011-04-09,Scottish Opinion/Sunday Mail,Scotland,Con,13.0,,1
-2011-04-09,Scottish Opinion/Sunday Mail,Scotland,LDem,6.0,,1
-2011-04-09,Scottish Opinion/Sunday Mail,Scotland,Lab,44.0,,1
-2011-04-09,Scottish Opinion/Sunday Mail,Scotland,SNP,31.0,,1
+2011-04-09,Scottish Opinion,Scotland,Con,13.0,,1
+2011-04-09,Scottish Opinion,Scotland,LDem,6.0,,1
+2011-04-09,Scottish Opinion,Scotland,Lab,44.0,,1
+2011-04-09,Scottish Opinion,Scotland,SNP,31.0,,1
 2011-04-10,Populus,Overall,Con,36.0,,1
 2011-04-10,Populus,Overall,LDem,11.0,,1
 2011-04-10,Populus,Overall,Lab,40.0,,1
@@ -3779,14 +3771,10 @@ date,pollster,sample,option,value,base,n_merged
 2011-04-15,YouGov,Overall,LDem,9.0,,1
 2011-04-15,YouGov,Overall,Lab,41.0,,1
 2011-04-15,YouGov,Overall,UKIP,5.0,,1
-2011-04-15,YouGov,Scotland,Con,16.0,,1
-2011-04-15,YouGov,Scotland,LDem,9.0,,1
-2011-04-15,YouGov,Scotland,Lab,43.0,,1
-2011-04-15,YouGov,Scotland,SNP,28.0,,1
-2011-04-15,YouGov/Scotland on Sunday[dead link],Scotland,Con,16.0,,1
-2011-04-15,YouGov/Scotland on Sunday[dead link],Scotland,LDem,9.0,,1
-2011-04-15,YouGov/Scotland on Sunday[dead link],Scotland,Lab,43.0,,1
-2011-04-15,YouGov/Scotland on Sunday[dead link],Scotland,SNP,28.0,,1
+2011-04-15,YouGov,Scotland,Con,16.0,,2
+2011-04-15,YouGov,Scotland,LDem,9.0,,2
+2011-04-15,YouGov,Scotland,Lab,43.0,,2
+2011-04-15,YouGov,Scotland,SNP,28.0,,2
 2011-04-17,Ipsos,Overall,Con,40.0,,1
 2011-04-17,Ipsos,Overall,LDem,9.0,,1
 2011-04-17,Ipsos,Overall,Lab,40.0,,1
@@ -3807,14 +3795,10 @@ date,pollster,sample,option,value,base,n_merged
 2011-04-21,YouGov,Overall,LDem,10.0,,1
 2011-04-21,YouGov,Overall,Lab,42.0,,1
 2011-04-21,YouGov,Overall,UKIP,6.0,,1
-2011-04-21,YouGov,Scotland,Con,15.0,,1
-2011-04-21,YouGov,Scotland,LDem,7.0,,1
-2011-04-21,YouGov,Scotland,Lab,43.0,,1
-2011-04-21,YouGov,Scotland,SNP,30.0,,1
-2011-04-21,YouGov/Scotland on Sunday[dead link],Scotland,Con,15.0,,1
-2011-04-21,YouGov/Scotland on Sunday[dead link],Scotland,LDem,7.0,,1
-2011-04-21,YouGov/Scotland on Sunday[dead link],Scotland,Lab,43.0,,1
-2011-04-21,YouGov/Scotland on Sunday[dead link],Scotland,SNP,30.0,,1
+2011-04-21,YouGov,Scotland,Con,15.0,,2
+2011-04-21,YouGov,Scotland,LDem,7.0,,2
+2011-04-21,YouGov,Scotland,Lab,43.0,,2
+2011-04-21,YouGov,Scotland,SNP,30.0,,2
 2011-04-26,YouGov,Overall,Con,36.0,,1
 2011-04-26,YouGov,Overall,LDem,10.0,,1
 2011-04-26,YouGov,Overall,Lab,41.0,,1
@@ -3827,23 +3811,19 @@ date,pollster,sample,option,value,base,n_merged
 2011-04-28,YouGov,Overall,LDem,12.0,,1
 2011-04-28,YouGov,Overall,Lab,41.0,,1
 2011-04-28,YouGov,Overall,UKIP,4.0,,1
-2011-04-29,YouGov,Scotland,Con,17.0,,1
+2011-04-29,YouGov,Scotland,Con,17.0,,2
 2011-04-29,YouGov,Scotland,Grn,2.0,,1
-2011-04-29,YouGov,Scotland,LDem,7.0,,1
-2011-04-29,YouGov,Scotland,Lab,42.0,,1
-2011-04-29,YouGov,Scotland,SNP,28.0,,1
-2011-04-29,YouGov/Scotland on Sunday,Scotland,Con,17.0,,1
-2011-04-29,YouGov/Scotland on Sunday,Scotland,LDem,7.0,,1
-2011-04-29,YouGov/Scotland on Sunday,Scotland,Lab,42.0,,1
-2011-04-29,YouGov/Scotland on Sunday,Scotland,SNP,28.0,,1
+2011-04-29,YouGov,Scotland,LDem,7.0,,2
+2011-04-29,YouGov,Scotland,Lab,42.0,,2
+2011-04-29,YouGov,Scotland,SNP,28.0,,2
 2011-05-01,Savanta,Overall,Con,34.0,,1
 2011-05-01,Savanta,Overall,LDem,15.0,,1
 2011-05-01,Savanta,Overall,Lab,37.0,,1
 2011-05-01,Savanta,Overall,UKIP,3.0,,1
-2011-05-03,TNS-BMRB/STV Archived 6 May 2011 at the Wayback Machine,Scotland,Con,22.0,,1
-2011-05-03,TNS-BMRB/STV Archived 6 May 2011 at the Wayback Machine,Scotland,LDem,11.0,,1
-2011-05-03,TNS-BMRB/STV Archived 6 May 2011 at the Wayback Machine,Scotland,Lab,33.0,,1
-2011-05-03,TNS-BMRB/STV Archived 6 May 2011 at the Wayback Machine,Scotland,SNP,30.0,,1
+2011-05-03,TNS,Scotland,Con,22.0,,1
+2011-05-03,TNS,Scotland,LDem,11.0,,1
+2011-05-03,TNS,Scotland,Lab,33.0,,1
+2011-05-03,TNS,Scotland,SNP,30.0,,1
 2011-05-03,YouGov,Overall,Con,37.0,,1
 2011-05-03,YouGov,Overall,LDem,10.0,,1
 2011-05-03,YouGov,Overall,Lab,42.0,,1
@@ -6276,10 +6256,10 @@ date,pollster,sample,option,value,base,n_merged
 2012-10-18,YouGov,Overall,LDem,10.0,,1
 2012-10-18,YouGov,Overall,Lab,42.0,,1
 2012-10-18,YouGov,Overall,UKIP,9.0,,1
-2012-10-19,Panelbase/Sunday Times Archived 30 October 2014 at the Wayback Machine,Scotland,Con,12.0,,1
-2012-10-19,Panelbase/Sunday Times Archived 30 October 2014 at the Wayback Machine,Scotland,LDem,4.0,,1
-2012-10-19,Panelbase/Sunday Times Archived 30 October 2014 at the Wayback Machine,Scotland,Lab,40.0,,1
-2012-10-19,Panelbase/Sunday Times Archived 30 October 2014 at the Wayback Machine,Scotland,SNP,30.0,,1
+2012-10-19,Panelbase,Scotland,Con,12.0,,1
+2012-10-19,Panelbase,Scotland,LDem,4.0,,1
+2012-10-19,Panelbase,Scotland,Lab,40.0,,1
+2012-10-19,Panelbase,Scotland,SNP,30.0,,1
 2012-10-19,YouGov,Overall,Con,32.0,,1
 2012-10-19,YouGov,Overall,Grn,2.0,,1
 2012-10-19,YouGov,Overall,LDem,9.0,,1
@@ -9449,11 +9429,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-03-24,YouGov,Overall,LDem,10.0,,1
 2014-03-24,YouGov,Overall,Lab,38.0,,1
 2014-03-24,YouGov,Overall,UKIP,10.0,,1
-2014-03-24,YouGov/The Times,Scotland,Con,14.0,,1
-2014-03-24,YouGov/The Times,Scotland,LDem,6.0,,1
-2014-03-24,YouGov/The Times,Scotland,Lab,36.0,,1
-2014-03-24,YouGov/The Times,Scotland,SNP,33.0,,1
-2014-03-24,YouGov/The Times,Scotland,UKIP,4.0,,1
+2014-03-24,YouGov,Scotland,Con,14.0,,1
+2014-03-24,YouGov,Scotland,LDem,6.0,,1
+2014-03-24,YouGov,Scotland,Lab,36.0,,1
+2014-03-24,YouGov,Scotland,SNP,33.0,,1
+2014-03-24,YouGov,Scotland,UKIP,4.0,,1
 2014-03-25,YouGov,Overall,Con,35.0,,1
 2014-03-25,YouGov,Overall,Grn,2.0,,1
 2014-03-25,YouGov,Overall,LDem,10.0,,1
@@ -10064,11 +10044,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-06-16,YouGov,Overall,LDem,10.0,,1
 2014-06-16,YouGov,Overall,Lab,36.0,,1
 2014-06-16,YouGov,Overall,UKIP,14.0,,1
-2014-06-16,YouGov/The Sun,Scotland,Con,16.0,,1
-2014-06-16,YouGov/The Sun,Scotland,LDem,7.0,,1
-2014-06-16,YouGov/The Sun,Scotland,Lab,36.0,,1
-2014-06-16,YouGov/The Sun,Scotland,SNP,31.0,,1
-2014-06-16,YouGov/The Sun,Scotland,UKIP,3.0,,1
+2014-06-16,YouGov,Scotland,Con,16.0,,1
+2014-06-16,YouGov,Scotland,LDem,7.0,,1
+2014-06-16,YouGov,Scotland,Lab,36.0,,1
+2014-06-16,YouGov,Scotland,SNP,31.0,,1
+2014-06-16,YouGov,Scotland,UKIP,3.0,,1
 2014-06-17,Ipsos,Overall,Con,31.0,,1
 2014-06-17,Ipsos,Overall,Grn,8.0,,1
 2014-06-17,Ipsos,Overall,LDem,8.0,,1
@@ -10164,11 +10144,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-06-29,Savanta,Overall,LDem,7.0,,1
 2014-06-29,Savanta,Overall,Lab,32.0,,1
 2014-06-29,Savanta,Overall,UKIP,18.0,,1
-2014-06-29,YouGov/The Times,Scotland,Con,15.0,,1
-2014-06-29,YouGov/The Times,Scotland,LDem,7.0,,1
-2014-06-29,YouGov/The Times,Scotland,Lab,38.0,,1
-2014-06-29,YouGov/The Times,Scotland,SNP,29.0,,1
-2014-06-29,YouGov/The Times,Scotland,UKIP,3.0,,1
+2014-06-29,YouGov,Scotland,Con,15.0,,1
+2014-06-29,YouGov,Scotland,LDem,7.0,,1
+2014-06-29,YouGov,Scotland,Lab,38.0,,1
+2014-06-29,YouGov,Scotland,SNP,29.0,,1
+2014-06-29,YouGov,Scotland,UKIP,3.0,,1
 2014-06-30,YouGov,Overall,Con,35.0,,1
 2014-06-30,YouGov,Overall,Grn,3.0,,1
 2014-06-30,YouGov,Overall,LDem,8.0,,1
@@ -10440,11 +10420,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-08-07,YouGov,Overall,LDem,7.0,,1
 2014-08-07,YouGov,Overall,Lab,38.0,,1
 2014-08-07,YouGov,Overall,UKIP,12.0,,1
-2014-08-07,YouGov/The Sun,Scotland,Con,16.0,,1
-2014-08-07,YouGov/The Sun,Scotland,LDem,7.0,,1
-2014-08-07,YouGov/The Sun,Scotland,Lab,38.0,,1
-2014-08-07,YouGov/The Sun,Scotland,SNP,31.0,,1
-2014-08-07,YouGov/The Sun,Scotland,UKIP,3.0,,1
+2014-08-07,YouGov,Scotland,Con,16.0,,1
+2014-08-07,YouGov,Scotland,LDem,7.0,,1
+2014-08-07,YouGov,Scotland,Lab,38.0,,1
+2014-08-07,YouGov,Scotland,SNP,31.0,,1
+2014-08-07,YouGov,Scotland,UKIP,3.0,,1
 2014-08-08,YouGov,Overall,Con,33.0,,1
 2014-08-08,YouGov,Overall,Grn,4.0,,1
 2014-08-08,YouGov,Overall,LDem,8.0,,1
@@ -10500,11 +10480,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-08-15,YouGov,Overall,LDem,7.0,,1
 2014-08-15,YouGov,Overall,Lab,38.0,,1
 2014-08-15,YouGov,Overall,UKIP,13.0,,1
-2014-08-15,YouGov/The Times,Scotland,Con,15.0,,1
-2014-08-15,YouGov/The Times,Scotland,LDem,5.0,,1
-2014-08-15,YouGov/The Times,Scotland,Lab,37.0,,1
-2014-08-15,YouGov/The Times,Scotland,SNP,32.0,,1
-2014-08-15,YouGov/The Times,Scotland,UKIP,2.0,,1
+2014-08-15,YouGov,Scotland,Con,15.0,,1
+2014-08-15,YouGov,Scotland,LDem,5.0,,1
+2014-08-15,YouGov,Scotland,Lab,37.0,,1
+2014-08-15,YouGov,Scotland,SNP,32.0,,1
+2014-08-15,YouGov,Scotland,UKIP,2.0,,1
 2014-08-17,Populus,Overall,Con,32.0,,1
 2014-08-17,Populus,Overall,Grn,3.0,,1
 2014-08-17,Populus,Overall,LDem,9.0,,1
@@ -10615,11 +10595,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-09-01,YouGov,Overall,LDem,7.0,,1
 2014-09-01,YouGov,Overall,Lab,35.0,,1
 2014-09-01,YouGov,Overall,UKIP,14.0,,1
-2014-09-01,YouGov/The Times/The Sun,Scotland,Con,15.0,,1
-2014-09-01,YouGov/The Times/The Sun,Scotland,LDem,6.0,,1
-2014-09-01,YouGov/The Times/The Sun,Scotland,Lab,36.0,,1
-2014-09-01,YouGov/The Times/The Sun,Scotland,SNP,33.0,,1
-2014-09-01,YouGov/The Times/The Sun,Scotland,UKIP,2.0,,1
+2014-09-01,YouGov,Scotland,Con,15.0,,1
+2014-09-01,YouGov,Scotland,LDem,6.0,,1
+2014-09-01,YouGov,Scotland,Lab,36.0,,1
+2014-09-01,YouGov,Scotland,SNP,33.0,,1
+2014-09-01,YouGov,Scotland,UKIP,2.0,,1
 2014-09-02,YouGov,Overall,Con,32.0,,1
 2014-09-02,YouGov,Overall,Grn,5.0,,1
 2014-09-02,YouGov,Overall,LDem,8.0,,1
@@ -10645,11 +10625,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-09-05,YouGov,Overall,LDem,7.0,,1
 2014-09-05,YouGov,Overall,Lab,35.0,,1
 2014-09-05,YouGov,Overall,UKIP,15.0,,1
-2014-09-05,YouGov/The Sunday Times,Scotland,Con,16.0,,1
-2014-09-05,YouGov/The Sunday Times,Scotland,LDem,7.0,,1
-2014-09-05,YouGov/The Sunday Times,Scotland,Lab,34.0,,1
-2014-09-05,YouGov/The Sunday Times,Scotland,SNP,34.0,,1
-2014-09-05,YouGov/The Sunday Times,Scotland,UKIP,2.0,,1
+2014-09-05,YouGov,Scotland,Con,16.0,,1
+2014-09-05,YouGov,Scotland,LDem,7.0,,1
+2014-09-05,YouGov,Scotland,Lab,34.0,,1
+2014-09-05,YouGov,Scotland,SNP,34.0,,1
+2014-09-05,YouGov,Scotland,UKIP,2.0,,1
 2014-09-07,Lord Ashcroft,Overall,Con,28.0,,1
 2014-09-07,Lord Ashcroft,Overall,Grn,6.0,,1
 2014-09-07,Lord Ashcroft,Overall,LDem,8.0,,1
@@ -10670,11 +10650,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-09-09,Ipsos,Overall,LDem,7.0,,1
 2014-09-09,Ipsos,Overall,Lab,33.0,,1
 2014-09-09,Ipsos,Overall,UKIP,15.0,,1
-2014-09-09,Survation/Daily Record,Scotland,Con,16.0,,1
-2014-09-09,Survation/Daily Record,Scotland,LDem,8.0,,1
-2014-09-09,Survation/Daily Record,Scotland,Lab,30.0,,1
-2014-09-09,Survation/Daily Record,Scotland,SNP,38.0,,1
-2014-09-09,Survation/Daily Record,Scotland,UKIP,3.0,,1
+2014-09-09,Survation,Scotland,Con,16.0,,1
+2014-09-09,Survation,Scotland,LDem,8.0,,1
+2014-09-09,Survation,Scotland,Lab,30.0,,1
+2014-09-09,Survation,Scotland,SNP,38.0,,1
+2014-09-09,Survation,Scotland,UKIP,3.0,,1
 2014-09-09,YouGov,Overall,Con,30.0,,1
 2014-09-09,YouGov,Overall,Grn,5.0,,1
 2014-09-09,YouGov,Overall,LDem,8.0,,1
@@ -10700,11 +10680,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-09-11,YouGov,Overall,LDem,7.0,,1
 2014-09-11,YouGov,Overall,Lab,35.0,,1
 2014-09-11,YouGov,Overall,UKIP,16.0,,1
-2014-09-11,YouGov/The Times/The Sun,Scotland,Con,15.0,,1
-2014-09-11,YouGov/The Times/The Sun,Scotland,LDem,7.0,,1
-2014-09-11,YouGov/The Times/The Sun,Scotland,Lab,36.0,,1
-2014-09-11,YouGov/The Times/The Sun,Scotland,SNP,34.0,,1
-2014-09-11,YouGov/The Times/The Sun,Scotland,UKIP,2.0,,1
+2014-09-11,YouGov,Scotland,Con,15.0,,1
+2014-09-11,YouGov,Scotland,LDem,7.0,,1
+2014-09-11,YouGov,Scotland,Lab,36.0,,1
+2014-09-11,YouGov,Scotland,SNP,34.0,,1
+2014-09-11,YouGov,Scotland,UKIP,2.0,,1
 2014-09-12,Survation,Overall,Con,31.0,,1
 2014-09-12,Survation,Overall,Grn,3.0,,1
 2014-09-12,Survation,Overall,LDem,8.0,,1
@@ -10740,11 +10720,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-09-16,Survation,Overall,LDem,11.0,,1
 2014-09-16,Survation,Overall,Lab,34.0,,1
 2014-09-16,Survation,Overall,UKIP,18.0,,1
-2014-09-16,Survation/Daily Mail,Scotland,Con,14.0,,1
-2014-09-16,Survation/Daily Mail,Scotland,LDem,8.0,,1
-2014-09-16,Survation/Daily Mail,Scotland,Lab,28.0,,1
-2014-09-16,Survation/Daily Mail,Scotland,SNP,37.0,,1
-2014-09-16,Survation/Daily Mail,Scotland,UKIP,4.0,,1
+2014-09-16,Survation,Scotland,Con,14.0,,1
+2014-09-16,Survation,Scotland,LDem,8.0,,1
+2014-09-16,Survation,Scotland,Lab,28.0,,1
+2014-09-16,Survation,Scotland,SNP,37.0,,1
+2014-09-16,Survation,Scotland,UKIP,4.0,,1
 2014-09-16,YouGov,Overall,Con,34.0,,1
 2014-09-16,YouGov,Overall,Grn,6.0,,1
 2014-09-16,YouGov,Overall,LDem,7.0,,1
@@ -10760,11 +10740,11 @@ date,pollster,sample,option,value,base,n_merged
 2014-09-17,YouGov,Overall,LDem,8.0,,1
 2014-09-17,YouGov,Overall,Lab,36.0,,1
 2014-09-17,YouGov,Overall,UKIP,13.0,,1
-2014-09-17,YouGov/The Sun,Scotland,Con,16.0,,1
-2014-09-17,YouGov/The Sun,Scotland,LDem,8.0,,1
-2014-09-17,YouGov/The Sun,Scotland,Lab,33.0,,1
-2014-09-17,YouGov/The Sun,Scotland,SNP,35.0,,1
-2014-09-17,YouGov/The Sun,Scotland,UKIP,2.0,,1
+2014-09-17,YouGov,Scotland,Con,16.0,,1
+2014-09-17,YouGov,Scotland,LDem,8.0,,1
+2014-09-17,YouGov,Scotland,Lab,33.0,,1
+2014-09-17,YouGov,Scotland,SNP,35.0,,1
+2014-09-17,YouGov,Scotland,UKIP,2.0,,1
 2014-09-18,B.E.N.M.A.,London,Con,30.0,,1
 2014-09-18,B.E.N.M.A.,London,Grn,4.0,,1
 2014-09-18,B.E.N.M.A.,London,LDem,8.0,,1
@@ -11092,18 +11072,12 @@ date,pollster,sample,option,value,base,n_merged
 2014-10-28,YouGov,Overall,LDem,8.0,,1
 2014-10-28,YouGov,Overall,Lab,33.0,,1
 2014-10-28,YouGov,Overall,UKIP,17.0,,1
-2014-10-29,Ipsos,Scotland,Con,10.5,,1
-2014-10-29,Ipsos,Scotland,Grn,6.0,,1
-2014-10-29,Ipsos,Scotland,LDem,7.0,,1
-2014-10-29,Ipsos,Scotland,Lab,25.5,,1
-2014-10-29,Ipsos,Scotland,SNP,50.5,,1
-2014-10-29,Ipsos,Scotland,UKIP,3.0,,1
-2014-10-29,Ipsos-MORI,Scotland,Con,10.0,,1
-2014-10-29,Ipsos-MORI,Scotland,Grn,6.0,,1
-2014-10-29,Ipsos-MORI,Scotland,LDem,6.0,,1
-2014-10-29,Ipsos-MORI,Scotland,Lab,23.0,,1
-2014-10-29,Ipsos-MORI,Scotland,SNP,52.0,,1
-2014-10-29,Ipsos-MORI,Scotland,UKIP,2.0,,1
+2014-10-29,Ipsos,Scotland,Con,10.3,,2
+2014-10-29,Ipsos,Scotland,Grn,6.0,,2
+2014-10-29,Ipsos,Scotland,LDem,6.7,,2
+2014-10-29,Ipsos,Scotland,Lab,24.7,,2
+2014-10-29,Ipsos,Scotland,SNP,51.0,,2
+2014-10-29,Ipsos,Scotland,UKIP,2.7,,2
 2014-10-29,YouGov,Overall,Con,31.0,,1
 2014-10-29,YouGov,Overall,Grn,7.0,,1
 2014-10-29,YouGov,Overall,LDem,6.0,,1
@@ -11761,18 +11735,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-01-19,ICM,Overall,LDem,11.0,,1
 2015-01-19,ICM,Overall,Lab,33.0,,1
 2015-01-19,ICM,Overall,UKIP,11.0,,1
-2015-01-19,Ipsos,Scotland,Con,13.0,,1
-2015-01-19,Ipsos,Scotland,Grn,4.0,,1
-2015-01-19,Ipsos,Scotland,LDem,5.5,,1
-2015-01-19,Ipsos,Scotland,Lab,25.0,,1
-2015-01-19,Ipsos,Scotland,SNP,50.5,,1
-2015-01-19,Ipsos,Scotland,UKIP,2.5,,1
-2015-01-19,Ipsos-MORI,Scotland,Con,12.0,,1
-2015-01-19,Ipsos-MORI,Scotland,Grn,4.0,,1
-2015-01-19,Ipsos-MORI,Scotland,LDem,4.0,,1
-2015-01-19,Ipsos-MORI,Scotland,Lab,24.0,,1
-2015-01-19,Ipsos-MORI,Scotland,SNP,52.0,,1
-2015-01-19,Ipsos-MORI,Scotland,UKIP,1.0,,1
+2015-01-19,Ipsos,Scotland,Con,12.7,,2
+2015-01-19,Ipsos,Scotland,Grn,4.0,,2
+2015-01-19,Ipsos,Scotland,LDem,5.0,,2
+2015-01-19,Ipsos,Scotland,Lab,24.7,,2
+2015-01-19,Ipsos,Scotland,SNP,51.0,,2
+2015-01-19,Ipsos,Scotland,UKIP,2.0,,2
 2015-01-19,Kantar,Overall,Con,31.0,,1
 2015-01-19,Kantar,Overall,Grn,7.0,,1
 2015-01-19,Kantar,Overall,LDem,8.0,,1
@@ -11873,11 +11841,11 @@ date,pollster,sample,option,value,base,n_merged
 2015-02-01,Lord Ashcroft,Overall,LDem,8.0,,1
 2015-02-01,Lord Ashcroft,Overall,Lab,31.0,,1
 2015-02-01,Lord Ashcroft,Overall,UKIP,15.0,,1
-2015-02-01,TNS BMRB[permanent dead link],Scotland,Con,14.0,,1
-2015-02-01,TNS BMRB[permanent dead link],Scotland,LDem,8.0,,1
-2015-02-01,TNS BMRB[permanent dead link],Scotland,Lab,28.0,,1
-2015-02-01,TNS BMRB[permanent dead link],Scotland,SNP,43.0,,1
-2015-02-01,TNS BMRB[permanent dead link],Scotland,UKIP,4.0,,1
+2015-02-01,TNS,Scotland,Con,14.0,,1
+2015-02-01,TNS,Scotland,LDem,8.0,,1
+2015-02-01,TNS,Scotland,Lab,28.0,,1
+2015-02-01,TNS,Scotland,SNP,43.0,,1
+2015-02-01,TNS,Scotland,UKIP,4.0,,1
 2015-02-02,Kantar,Overall,Con,27.0,,1
 2015-02-02,Kantar,Overall,Grn,8.0,,1
 2015-02-02,Kantar,Overall,LDem,6.0,,1
@@ -11894,12 +11862,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-02-02,Populus,Overall,LDem,8.0,,1
 2015-02-02,Populus,Overall,Lab,34.0,,1
 2015-02-02,Populus,Overall,UKIP,14.0,,1
-2015-02-02,TNS-BMRB,Scotland,Con,16.0,,1
-2015-02-02,TNS-BMRB,Scotland,Grn,5.0,,1
-2015-02-02,TNS-BMRB,Scotland,LDem,4.0,,1
-2015-02-02,TNS-BMRB,Scotland,Lab,29.0,,1
-2015-02-02,TNS-BMRB,Scotland,SNP,45.0,,1
-2015-02-02,TNS-BMRB,Scotland,UKIP,3.0,,1
+2015-02-02,TNS,Scotland,Con,16.0,,1
+2015-02-02,TNS,Scotland,Grn,5.0,,1
+2015-02-02,TNS,Scotland,LDem,4.0,,1
+2015-02-02,TNS,Scotland,Lab,29.0,,1
+2015-02-02,TNS,Scotland,SNP,45.0,,1
+2015-02-02,TNS,Scotland,UKIP,3.0,,1
 2015-02-02,YouGov,Overall,Con,33.0,,1
 2015-02-02,YouGov,Overall,Grn,6.0,,1
 2015-02-02,YouGov,Overall,LDem,7.0,,1
@@ -12093,12 +12061,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-02-22,Populus,Overall,LDem,9.0,,1
 2015-02-22,Populus,Overall,Lab,32.0,,1
 2015-02-22,Populus,Overall,UKIP,15.0,,1
-2015-02-22,TNS-BMRB,Scotland,Con,14.0,,1
-2015-02-22,TNS-BMRB,Scotland,Grn,4.0,,1
-2015-02-22,TNS-BMRB,Scotland,LDem,3.0,,1
-2015-02-22,TNS-BMRB,Scotland,Lab,30.0,,1
-2015-02-22,TNS-BMRB,Scotland,SNP,46.0,,1
-2015-02-22,TNS-BMRB,Scotland,UKIP,3.0,,1
+2015-02-22,TNS,Scotland,Con,14.0,,1
+2015-02-22,TNS,Scotland,Grn,4.0,,1
+2015-02-22,TNS,Scotland,LDem,3.0,,1
+2015-02-22,TNS,Scotland,Lab,30.0,,1
+2015-02-22,TNS,Scotland,SNP,46.0,,1
+2015-02-22,TNS,Scotland,UKIP,3.0,,1
 2015-02-23,B.E.N.M.A.,London,Con,30.0,,1
 2015-02-23,B.E.N.M.A.,London,Grn,8.0,,1
 2015-02-23,B.E.N.M.A.,London,LDem,8.0,,1
@@ -12506,12 +12474,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-04-08,Savanta,Overall,LDem,12.0,,1
 2015-04-08,Savanta,Overall,Lab,33.0,,1
 2015-04-08,Savanta,Overall,UKIP,12.0,,1
-2015-04-08,TNS-BMRB,Scotland,Con,13.0,,1
-2015-04-08,TNS-BMRB,Scotland,Grn,3.0,,1
-2015-04-08,TNS-BMRB,Scotland,LDem,6.0,,1
-2015-04-08,TNS-BMRB,Scotland,Lab,24.0,,1
-2015-04-08,TNS-BMRB,Scotland,SNP,52.0,,1
-2015-04-08,TNS-BMRB,Scotland,UKIP,1.0,,1
+2015-04-08,TNS,Scotland,Con,13.0,,1
+2015-04-08,TNS,Scotland,Grn,3.0,,1
+2015-04-08,TNS,Scotland,LDem,6.0,,1
+2015-04-08,TNS,Scotland,Lab,24.0,,1
+2015-04-08,TNS,Scotland,SNP,52.0,,1
+2015-04-08,TNS,Scotland,UKIP,1.0,,1
 2015-04-08,YouGov,Overall,Con,34.0,,1
 2015-04-08,YouGov,Overall,Grn,5.0,,1
 2015-04-08,YouGov,Overall,LDem,8.0,,1
@@ -12689,12 +12657,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-04-19,Populus,Overall,LDem,9.0,,1
 2015-04-19,Populus,Overall,Lab,34.0,,1
 2015-04-19,Populus,Overall,UKIP,15.0,,1
-2015-04-19,TNS-BMRB,Scotland,Con,13.0,,1
-2015-04-19,TNS-BMRB,Scotland,Grn,2.0,,1
-2015-04-19,TNS-BMRB,Scotland,LDem,6.0,,1
-2015-04-19,TNS-BMRB,Scotland,Lab,22.0,,1
-2015-04-19,TNS-BMRB,Scotland,SNP,54.0,,1
-2015-04-19,TNS-BMRB,Scotland,UKIP,2.0,,1
+2015-04-19,TNS,Scotland,Con,13.0,,1
+2015-04-19,TNS,Scotland,Grn,2.0,,1
+2015-04-19,TNS,Scotland,LDem,6.0,,1
+2015-04-19,TNS,Scotland,Lab,22.0,,1
+2015-04-19,TNS,Scotland,SNP,54.0,,1
+2015-04-19,TNS,Scotland,UKIP,2.0,,1
 2015-04-19,YouGov,Overall,Con,34.0,,1
 2015-04-19,YouGov,Overall,Grn,5.0,,1
 2015-04-19,YouGov,Overall,LDem,8.0,,1
@@ -12808,18 +12776,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-04-27,BMG Research,Overall,LDem,11.0,,1
 2015-04-27,BMG Research,Overall,Lab,32.0,,1
 2015-04-27,BMG Research,Overall,UKIP,14.0,,1
-2015-04-27,Ipsos,Scotland,Con,17.0,,1
-2015-04-27,Ipsos,Scotland,Grn,2.0,,1
-2015-04-27,Ipsos,Scotland,LDem,5.0,,1
-2015-04-27,Ipsos,Scotland,Lab,20.0,,1
-2015-04-27,Ipsos,Scotland,SNP,54.0,,1
-2015-04-27,Ipsos,Scotland,UKIP,1.0,,1
-2015-04-27,Ipsos-MORI,Scotland,Con,16.0,,1
-2015-04-27,Ipsos-MORI,Scotland,Grn,2.0,,1
-2015-04-27,Ipsos-MORI,Scotland,LDem,5.0,,1
-2015-04-27,Ipsos-MORI,Scotland,Lab,23.0,,1
-2015-04-27,Ipsos-MORI,Scotland,SNP,53.0,,1
-2015-04-27,Ipsos-MORI,Scotland,UKIP,2.0,,1
+2015-04-27,Ipsos,Scotland,Con,16.5,,2
+2015-04-27,Ipsos,Scotland,Grn,2.0,,2
+2015-04-27,Ipsos,Scotland,LDem,5.0,,2
+2015-04-27,Ipsos,Scotland,Lab,21.5,,2
+2015-04-27,Ipsos,Scotland,SNP,53.5,,2
+2015-04-27,Ipsos,Scotland,UKIP,1.5,,2
 2015-04-27,Kantar,Overall,Con,34.0,,1
 2015-04-27,Kantar,Overall,Grn,5.0,,1
 2015-04-27,Kantar,Overall,LDem,7.0,,1
@@ -13203,11 +13165,11 @@ date,pollster,sample,option,value,base,n_merged
 2015-06-01,B.E.N.M.A.,Wales,Lab,37.0,,1
 2015-06-01,B.E.N.M.A.,Wales,PC,12.0,,1
 2015-06-01,B.E.N.M.A.,Wales,UKIP,10.0,,1
-2015-06-08,TNS[permanent dead link],Scotland,Con,14.0,,1
-2015-06-08,TNS[permanent dead link],Scotland,LDem,6.0,,1
-2015-06-08,TNS[permanent dead link],Scotland,Lab,23.0,,1
-2015-06-08,TNS[permanent dead link],Scotland,SNP,50.0,,1
-2015-06-08,TNS[permanent dead link],Scotland,UKIP,3.0,,1
+2015-06-08,TNS,Scotland,Con,14.0,,1
+2015-06-08,TNS,Scotland,LDem,6.0,,1
+2015-06-08,TNS,Scotland,Lab,23.0,,1
+2015-06-08,TNS,Scotland,SNP,50.0,,1
+2015-06-08,TNS,Scotland,UKIP,3.0,,1
 2015-06-13,ICM,Overall,Con,37.0,,1
 2015-06-13,ICM,Overall,Grn,5.0,,1
 2015-06-13,ICM,Overall,LDem,8.0,,1
@@ -13254,11 +13216,11 @@ date,pollster,sample,option,value,base,n_merged
 2015-07-25,Savanta,Overall,LDem,7.0,,1
 2015-07-25,Savanta,Overall,Lab,28.0,,1
 2015-07-25,Savanta,Overall,UKIP,10.0,,1
-2015-08-03,TNS Archived 20 September 2015 at the Wayback Machine,Scotland,Con,13.0,,1
-2015-08-03,TNS Archived 20 September 2015 at the Wayback Machine,Scotland,LDem,7.0,,1
-2015-08-03,TNS Archived 20 September 2015 at the Wayback Machine,Scotland,Lab,22.0,,1
-2015-08-03,TNS Archived 20 September 2015 at the Wayback Machine,Scotland,SNP,53.0,,1
-2015-08-03,TNS Archived 20 September 2015 at the Wayback Machine,Scotland,UKIP,2.0,,1
+2015-08-03,TNS,Scotland,Con,13.0,,1
+2015-08-03,TNS,Scotland,LDem,7.0,,1
+2015-08-03,TNS,Scotland,Lab,22.0,,1
+2015-08-03,TNS,Scotland,SNP,53.0,,1
+2015-08-03,TNS,Scotland,UKIP,2.0,,1
 2015-08-08,ICM,Overall,Con,40.0,,1
 2015-08-08,ICM,Overall,Grn,4.0,,1
 2015-08-08,ICM,Overall,LDem,7.0,,1
@@ -13279,17 +13241,17 @@ date,pollster,sample,option,value,base,n_merged
 2015-08-22,Savanta,Overall,LDem,8.0,,1
 2015-08-22,Savanta,Overall,Lab,28.0,,1
 2015-08-22,Savanta,Overall,UKIP,9.0,,1
-2015-08-30,Ipsos MORI/STV,Scotland,Con,13.0,,1
-2015-08-30,Ipsos MORI/STV,Scotland,LDem,7.0,,1
-2015-08-30,Ipsos MORI/STV,Scotland,Lab,22.0,,1
-2015-08-30,Ipsos MORI/STV,Scotland,SNP,49.0,,1
-2015-08-30,Ipsos MORI/STV,Scotland,UKIP,4.0,,1
-2015-09-01,TNS Archived 12 September 2015 at the Wayback Machine,Scotland,Con,12.0,,1
-2015-09-01,TNS Archived 12 September 2015 at the Wayback Machine,Scotland,Grn,1.0,,1
-2015-09-01,TNS Archived 12 September 2015 at the Wayback Machine,Scotland,LDem,5.0,,1
-2015-09-01,TNS Archived 12 September 2015 at the Wayback Machine,Scotland,Lab,26.0,,1
-2015-09-01,TNS Archived 12 September 2015 at the Wayback Machine,Scotland,SNP,50.0,,1
-2015-09-01,TNS Archived 12 September 2015 at the Wayback Machine,Scotland,UKIP,4.0,,1
+2015-08-30,Ipsos,Scotland,Con,13.0,,1
+2015-08-30,Ipsos,Scotland,LDem,7.0,,1
+2015-08-30,Ipsos,Scotland,Lab,22.0,,1
+2015-08-30,Ipsos,Scotland,SNP,49.0,,1
+2015-08-30,Ipsos,Scotland,UKIP,4.0,,1
+2015-09-01,TNS,Scotland,Con,12.0,,1
+2015-09-01,TNS,Scotland,Grn,1.0,,1
+2015-09-01,TNS,Scotland,LDem,5.0,,1
+2015-09-01,TNS,Scotland,Lab,26.0,,1
+2015-09-01,TNS,Scotland,SNP,50.0,,1
+2015-09-01,TNS,Scotland,UKIP,4.0,,1
 2015-09-03,Survation,Overall,Con,38.0,,1
 2015-09-03,Survation,Overall,Grn,4.0,,1
 2015-09-03,Survation,Overall,LDem,6.0,,1
@@ -13346,12 +13308,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-09-29,YouGov,Overall,LDem,7.0,,1
 2015-09-29,YouGov,Overall,Lab,31.0,,1
 2015-09-29,YouGov,Overall,UKIP,17.0,,1
-2015-09-30,TNS Archived 12 October 2015 at the Wayback Machine,Scotland,Con,12.0,,1
-2015-09-30,TNS Archived 12 October 2015 at the Wayback Machine,Scotland,Grn,3.0,,1
-2015-09-30,TNS Archived 12 October 2015 at the Wayback Machine,Scotland,LDem,4.0,,1
-2015-09-30,TNS Archived 12 October 2015 at the Wayback Machine,Scotland,Lab,25.0,,1
-2015-09-30,TNS Archived 12 October 2015 at the Wayback Machine,Scotland,SNP,51.0,,1
-2015-09-30,TNS Archived 12 October 2015 at the Wayback Machine,Scotland,UKIP,4.0,,1
+2015-09-30,TNS,Scotland,Con,12.0,,1
+2015-09-30,TNS,Scotland,Grn,3.0,,1
+2015-09-30,TNS,Scotland,LDem,4.0,,1
+2015-09-30,TNS,Scotland,Lab,25.0,,1
+2015-09-30,TNS,Scotland,SNP,51.0,,1
+2015-09-30,TNS,Scotland,UKIP,4.0,,1
 2015-10-10,ICM,Overall,Con,38.0,,1
 2015-10-10,ICM,Overall,Grn,3.0,,1
 2015-10-10,ICM,Overall,LDem,7.0,,1
@@ -13362,12 +13324,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-10-10,Savanta,Overall,LDem,7.0,,1
 2015-10-10,Savanta,Overall,Lab,29.0,,1
 2015-10-10,Savanta,Overall,UKIP,13.0,,1
-2015-10-13,YouGov/The Times,Scotland,Con,20.0,,1
-2015-10-13,YouGov/The Times,Scotland,Grn,3.0,,1
-2015-10-13,YouGov/The Times,Scotland,LDem,5.0,,1
-2015-10-13,YouGov/The Times,Scotland,Lab,22.0,,1
-2015-10-13,YouGov/The Times,Scotland,SNP,44.0,,1
-2015-10-13,YouGov/The Times,Scotland,UKIP,3.0,,1
+2015-10-13,YouGov,Scotland,Con,20.0,,1
+2015-10-13,YouGov,Scotland,Grn,3.0,,1
+2015-10-13,YouGov,Scotland,LDem,5.0,,1
+2015-10-13,YouGov,Scotland,Lab,22.0,,1
+2015-10-13,YouGov,Scotland,SNP,44.0,,1
+2015-10-13,YouGov,Scotland,UKIP,3.0,,1
 2015-10-14,Opinium,Overall,Con,37.0,,1
 2015-10-14,Opinium,Overall,Grn,4.0,,1
 2015-10-14,Opinium,Overall,LDem,5.0,,1
@@ -13446,12 +13408,12 @@ date,pollster,sample,option,value,base,n_merged
 2015-11-15,Ipsos,Overall,LDem,7.0,,1
 2015-11-15,Ipsos,Overall,Lab,34.0,,1
 2015-11-15,Ipsos,Overall,UKIP,7.0,,1
-2015-11-16,Ipsos MORI/STV,Scotland,Con,17.0,,1
-2015-11-16,Ipsos MORI/STV,Scotland,Grn,1.0,,1
-2015-11-16,Ipsos MORI/STV,Scotland,LDem,6.0,,1
-2015-11-16,Ipsos MORI/STV,Scotland,Lab,21.0,,1
-2015-11-16,Ipsos MORI/STV,Scotland,SNP,45.0,,1
-2015-11-16,Ipsos MORI/STV,Scotland,UKIP,5.0,,1
+2015-11-16,Ipsos,Scotland,Con,17.0,,1
+2015-11-16,Ipsos,Scotland,Grn,1.0,,1
+2015-11-16,Ipsos,Scotland,LDem,6.0,,1
+2015-11-16,Ipsos,Scotland,Lab,21.0,,1
+2015-11-16,Ipsos,Scotland,SNP,45.0,,1
+2015-11-16,Ipsos,Scotland,UKIP,5.0,,1
 2015-11-16,Survation,Overall,Con,37.0,,1
 2015-11-16,Survation,Overall,Grn,3.0,,1
 2015-11-16,Survation,Overall,LDem,6.0,,1
@@ -13538,18 +13500,18 @@ date,pollster,sample,option,value,base,n_merged
 2016-01-11,Panelbase,Overall,LDem,6.0,,1
 2016-01-11,Panelbase,Overall,Lab,31.0,,1
 2016-01-11,Panelbase,Overall,UKIP,14.0,,1
-2016-01-12,Survation/Daily Record,Scotland,Con,17.0,,1
-2016-01-12,Survation/Daily Record,Scotland,Grn,6.0,,1
-2016-01-12,Survation/Daily Record,Scotland,LDem,7.0,,1
-2016-01-12,Survation/Daily Record,Scotland,Lab,22.0,,1
-2016-01-12,Survation/Daily Record,Scotland,SNP,41.0,,1
-2016-01-12,Survation/Daily Record,Scotland,UKIP,5.0,,1
-2016-01-14,Panelbase/Sunday Times Archived 19 May 2016 at the Wayback Machine,Scotland,Con,18.0,,1
-2016-01-14,Panelbase/Sunday Times Archived 19 May 2016 at the Wayback Machine,Scotland,Grn,2.0,,1
-2016-01-14,Panelbase/Sunday Times Archived 19 May 2016 at the Wayback Machine,Scotland,LDem,6.0,,1
-2016-01-14,Panelbase/Sunday Times Archived 19 May 2016 at the Wayback Machine,Scotland,Lab,21.0,,1
-2016-01-14,Panelbase/Sunday Times Archived 19 May 2016 at the Wayback Machine,Scotland,SNP,47.0,,1
-2016-01-14,Panelbase/Sunday Times Archived 19 May 2016 at the Wayback Machine,Scotland,UKIP,3.0,,1
+2016-01-12,Survation,Scotland,Con,17.0,,1
+2016-01-12,Survation,Scotland,Grn,6.0,,1
+2016-01-12,Survation,Scotland,LDem,7.0,,1
+2016-01-12,Survation,Scotland,Lab,22.0,,1
+2016-01-12,Survation,Scotland,SNP,41.0,,1
+2016-01-12,Survation,Scotland,UKIP,5.0,,1
+2016-01-14,Panelbase,Scotland,Con,18.0,,1
+2016-01-14,Panelbase,Scotland,Grn,2.0,,1
+2016-01-14,Panelbase,Scotland,LDem,6.0,,1
+2016-01-14,Panelbase,Scotland,Lab,21.0,,1
+2016-01-14,Panelbase,Scotland,SNP,47.0,,1
+2016-01-14,Panelbase,Scotland,UKIP,3.0,,1
 2016-01-14,Savanta,Overall,Con,40.0,,1
 2016-01-14,Savanta,Overall,Grn,3.0,,1
 2016-01-14,Savanta,Overall,LDem,7.0,,1
@@ -13590,18 +13552,18 @@ date,pollster,sample,option,value,base,n_merged
 2016-02-03,YouGov,Overall,LDem,6.0,,1
 2016-02-03,YouGov,Overall,Lab,29.0,,1
 2016-02-03,YouGov,Overall,UKIP,18.0,,1
-2016-02-04,YouGov/The Times,Scotland,Con,21.0,,1
-2016-02-04,YouGov/The Times,Scotland,Grn,3.0,,1
-2016-02-04,YouGov/The Times,Scotland,LDem,4.0,,1
-2016-02-04,YouGov/The Times,Scotland,Lab,22.0,,1
-2016-02-04,YouGov/The Times,Scotland,SNP,41.0,,1
-2016-02-04,YouGov/The Times,Scotland,UKIP,4.0,,1
-2016-02-07,Ipsos MORI/STV,Scotland,Con,16.0,,1
-2016-02-07,Ipsos MORI/STV,Scotland,Grn,1.0,,1
-2016-02-07,Ipsos MORI/STV,Scotland,LDem,7.0,,1
-2016-02-07,Ipsos MORI/STV,Scotland,Lab,21.0,,1
-2016-02-07,Ipsos MORI/STV,Scotland,SNP,48.0,,1
-2016-02-07,Ipsos MORI/STV,Scotland,UKIP,4.0,,1
+2016-02-04,YouGov,Scotland,Con,21.0,,1
+2016-02-04,YouGov,Scotland,Grn,3.0,,1
+2016-02-04,YouGov,Scotland,LDem,4.0,,1
+2016-02-04,YouGov,Scotland,Lab,22.0,,1
+2016-02-04,YouGov,Scotland,SNP,41.0,,1
+2016-02-04,YouGov,Scotland,UKIP,4.0,,1
+2016-02-07,Ipsos,Scotland,Con,16.0,,1
+2016-02-07,Ipsos,Scotland,Grn,1.0,,1
+2016-02-07,Ipsos,Scotland,LDem,7.0,,1
+2016-02-07,Ipsos,Scotland,Lab,21.0,,1
+2016-02-07,Ipsos,Scotland,SNP,48.0,,1
+2016-02-07,Ipsos,Scotland,UKIP,4.0,,1
 2016-02-11,Savanta,Overall,Con,41.0,,1
 2016-02-11,Savanta,Overall,Grn,3.0,,1
 2016-02-11,Savanta,Overall,LDem,9.0,,1
@@ -13622,12 +13584,12 @@ date,pollster,sample,option,value,base,n_merged
 2016-02-14,Ipsos,Overall,LDem,6.0,,1
 2016-02-14,Ipsos,Overall,Lab,33.0,,1
 2016-02-14,Ipsos,Overall,UKIP,12.0,,1
-2016-02-16,Survation/Daily Record,Scotland,Con,16.0,,1
-2016-02-16,Survation/Daily Record,Scotland,Grn,7.0,,1
-2016-02-16,Survation/Daily Record,Scotland,LDem,5.0,,1
-2016-02-16,Survation/Daily Record,Scotland,Lab,20.0,,1
-2016-02-16,Survation/Daily Record,Scotland,SNP,44.0,,1
-2016-02-16,Survation/Daily Record,Scotland,UKIP,5.0,,1
+2016-02-16,Survation,Scotland,Con,16.0,,1
+2016-02-16,Survation,Scotland,Grn,7.0,,1
+2016-02-16,Survation,Scotland,LDem,5.0,,1
+2016-02-16,Survation,Scotland,Lab,20.0,,1
+2016-02-16,Survation,Scotland,SNP,44.0,,1
+2016-02-16,Survation,Scotland,UKIP,5.0,,1
 2016-02-20,BMG Research,Overall,Con,38.0,,1
 2016-02-20,BMG Research,Overall,Grn,5.0,,1
 2016-02-20,BMG Research,Overall,LDem,5.0,,1
@@ -13643,28 +13605,28 @@ date,pollster,sample,option,value,base,n_merged
 2016-02-22,YouGov,Overall,LDem,6.0,,1
 2016-02-22,YouGov,Overall,Lab,30.0,,1
 2016-02-22,YouGov,Overall,UKIP,16.0,,1
-2016-02-24,TNS Archived 7 July 2017 at the Wayback Machine,Scotland,Con,14.0,,1
-2016-02-24,TNS Archived 7 July 2017 at the Wayback Machine,Scotland,LDem,3.0,,1
-2016-02-24,TNS Archived 7 July 2017 at the Wayback Machine,Scotland,Lab,23.0,,1
-2016-02-24,TNS Archived 7 July 2017 at the Wayback Machine,Scotland,SNP,54.0,,1
-2016-02-24,TNS Archived 7 July 2017 at the Wayback Machine,Scotland,UKIP,4.0,,1
-2016-02-29,Survation/Daily Mail,Scotland,Con,15.0,,1
-2016-02-29,Survation/Daily Mail,Scotland,Grn,7.0,,1
-2016-02-29,Survation/Daily Mail,Scotland,LDem,6.0,,1
-2016-02-29,Survation/Daily Mail,Scotland,Lab,21.0,,1
-2016-02-29,Survation/Daily Mail,Scotland,SNP,42.0,,1
-2016-02-29,Survation/Daily Mail,Scotland,UKIP,5.0,,1
+2016-02-24,TNS,Scotland,Con,14.0,,1
+2016-02-24,TNS,Scotland,LDem,3.0,,1
+2016-02-24,TNS,Scotland,Lab,23.0,,1
+2016-02-24,TNS,Scotland,SNP,54.0,,1
+2016-02-24,TNS,Scotland,UKIP,4.0,,1
+2016-02-29,Survation,Scotland,Con,15.0,,1
+2016-02-29,Survation,Scotland,Grn,7.0,,1
+2016-02-29,Survation,Scotland,LDem,6.0,,1
+2016-02-29,Survation,Scotland,Lab,21.0,,1
+2016-02-29,Survation,Scotland,SNP,42.0,,1
+2016-02-29,Survation,Scotland,UKIP,5.0,,1
 2016-03-09,Savanta,Overall,Con,38.0,,1
 2016-03-09,Savanta,Overall,Grn,4.0,,1
 2016-03-09,Savanta,Overall,LDem,7.0,,1
 2016-03-09,Savanta,Overall,Lab,29.0,,1
 2016-03-09,Savanta,Overall,UKIP,16.0,,1
-2016-03-09,YouGov/The Times,Scotland,Con,20.0,,1
-2016-03-09,YouGov/The Times,Scotland,Grn,5.0,,1
-2016-03-09,YouGov/The Times,Scotland,LDem,4.0,,1
-2016-03-09,YouGov/The Times,Scotland,Lab,19.0,,1
-2016-03-09,YouGov/The Times,Scotland,SNP,42.0,,1
-2016-03-09,YouGov/The Times,Scotland,UKIP,5.0,,1
+2016-03-09,YouGov,Scotland,Con,20.0,,1
+2016-03-09,YouGov,Scotland,Grn,5.0,,1
+2016-03-09,YouGov,Scotland,LDem,4.0,,1
+2016-03-09,YouGov,Scotland,Lab,19.0,,1
+2016-03-09,YouGov,Scotland,SNP,42.0,,1
+2016-03-09,YouGov,Scotland,UKIP,5.0,,1
 2016-03-12,ICM,Overall,Con,36.0,,1
 2016-03-12,ICM,Overall,Grn,3.0,,1
 2016-03-12,ICM,Overall,LDem,8.0,,1
@@ -13675,12 +13637,12 @@ date,pollster,sample,option,value,base,n_merged
 2016-03-16,YouGov,Overall,LDem,6.0,,1
 2016-03-16,YouGov,Overall,Lab,34.0,,1
 2016-03-16,YouGov,Overall,UKIP,16.0,,1
-2016-03-17,Survation/Daily Record,Scotland,Con,19.0,,1
-2016-03-17,Survation/Daily Record,Scotland,Grn,6.0,,1
-2016-03-17,Survation/Daily Record,Scotland,LDem,5.0,,1
-2016-03-17,Survation/Daily Record,Scotland,Lab,20.0,,1
-2016-03-17,Survation/Daily Record,Scotland,SNP,41.0,,1
-2016-03-17,Survation/Daily Record,Scotland,UKIP,6.0,,1
+2016-03-17,Survation,Scotland,Con,19.0,,1
+2016-03-17,Survation,Scotland,Grn,6.0,,1
+2016-03-17,Survation,Scotland,LDem,5.0,,1
+2016-03-17,Survation,Scotland,Lab,20.0,,1
+2016-03-17,Survation,Scotland,SNP,41.0,,1
+2016-03-17,Survation,Scotland,UKIP,6.0,,1
 2016-03-17,YouGov,London,Con,29.0,,1
 2016-03-17,YouGov,London,Grn,2.0,,1
 2016-03-17,YouGov,London,LDem,8.0,,1
@@ -13727,39 +13689,39 @@ date,pollster,sample,option,value,base,n_merged
 2016-03-30,Opinium,Overall,LDem,5.0,,1
 2016-03-30,Opinium,Overall,Lab,32.0,,1
 2016-03-30,Opinium,Overall,UKIP,17.0,,1
-2016-04-03,Survation/Unison Scotland,Scotland,Con,17.0,,1
-2016-04-03,Survation/Unison Scotland,Scotland,Grn,5.0,,1
-2016-04-03,Survation/Unison Scotland,Scotland,LDem,6.0,,1
-2016-04-03,Survation/Unison Scotland,Scotland,Lab,21.0,,1
-2016-04-03,Survation/Unison Scotland,Scotland,SNP,43.0,,1
-2016-04-03,Survation/Unison Scotland,Scotland,UKIP,6.0,,1
+2016-04-03,Survation,Scotland,Con,17.0,,1
+2016-04-03,Survation,Scotland,Grn,5.0,,1
+2016-04-03,Survation,Scotland,LDem,6.0,,1
+2016-04-03,Survation,Scotland,Lab,21.0,,1
+2016-04-03,Survation,Scotland,SNP,43.0,,1
+2016-04-03,Survation,Scotland,UKIP,6.0,,1
 2016-04-11,YouGov,Overall,Con,31.0,,1
 2016-04-11,YouGov,Overall,Grn,3.0,,1
 2016-04-11,YouGov,Overall,LDem,8.0,,1
 2016-04-11,YouGov,Overall,Lab,34.0,,1
 2016-04-11,YouGov,Overall,UKIP,17.0,,1
+2016-04-11,YouGov,Scotland,Con,19.0,,1
+2016-04-11,YouGov,Scotland,Grn,3.0,,1
+2016-04-11,YouGov,Scotland,LDem,4.0,,1
+2016-04-11,YouGov,Scotland,Lab,21.0,,1
+2016-04-11,YouGov,Scotland,SNP,44.0,,1
+2016-04-11,YouGov,Scotland,UKIP,5.0,,1
 2016-04-11,YouGov,Wales,Con,22.0,,1
 2016-04-11,YouGov,Wales,LDem,6.0,,1
 2016-04-11,YouGov,Wales,Lab,38.0,,1
 2016-04-11,YouGov,Wales,PC,13.0,,1
 2016-04-11,YouGov,Wales,UKIP,18.0,,1
-2016-04-11,YouGov/The Times,Scotland,Con,19.0,,1
-2016-04-11,YouGov/The Times,Scotland,Grn,3.0,,1
-2016-04-11,YouGov/The Times,Scotland,LDem,4.0,,1
-2016-04-11,YouGov/The Times,Scotland,Lab,21.0,,1
-2016-04-11,YouGov/The Times,Scotland,SNP,44.0,,1
-2016-04-11,YouGov/The Times,Scotland,UKIP,5.0,,1
 2016-04-13,Savanta,Overall,Con,35.0,,1
 2016-04-13,Savanta,Overall,Grn,4.0,,1
 2016-04-13,Savanta,Overall,LDem,8.0,,1
 2016-04-13,Savanta,Overall,Lab,30.0,,1
 2016-04-13,Savanta,Overall,UKIP,16.0,,1
-2016-04-15,BMG Research/Herald,Scotland,Con,19.0,,1
-2016-04-15,BMG Research/Herald,Scotland,Grn,4.0,,1
-2016-04-15,BMG Research/Herald,Scotland,LDem,4.0,,1
-2016-04-15,BMG Research/Herald,Scotland,Lab,21.0,,1
-2016-04-15,BMG Research/Herald,Scotland,SNP,46.0,,1
-2016-04-15,BMG Research/Herald,Scotland,UKIP,5.0,,1
+2016-04-15,BMG Research,Scotland,Con,19.0,,1
+2016-04-15,BMG Research,Scotland,Grn,4.0,,1
+2016-04-15,BMG Research,Scotland,LDem,4.0,,1
+2016-04-15,BMG Research,Scotland,Lab,21.0,,1
+2016-04-15,BMG Research,Scotland,SNP,46.0,,1
+2016-04-15,BMG Research,Scotland,UKIP,5.0,,1
 2016-04-16,ICM,Overall,Con,37.0,,1
 2016-04-16,ICM,Overall,Grn,3.5,,1
 2016-04-16,ICM,Overall,LDem,7.0,,1
@@ -13770,12 +13732,12 @@ date,pollster,sample,option,value,base,n_merged
 2016-04-17,Ipsos,Overall,LDem,6.0,,1
 2016-04-17,Ipsos,Overall,Lab,35.0,,1
 2016-04-17,Ipsos,Overall,UKIP,11.0,,1
-2016-04-20,Survation/Daily Record,Scotland,Con,19.0,,1
-2016-04-20,Survation/Daily Record,Scotland,Grn,5.0,,1
-2016-04-20,Survation/Daily Record,Scotland,LDem,6.0,,1
-2016-04-20,Survation/Daily Record,Scotland,Lab,19.0,,1
-2016-04-20,Survation/Daily Record,Scotland,SNP,42.0,,1
-2016-04-20,Survation/Daily Record,Scotland,UKIP,7.0,,1
+2016-04-20,Survation,Scotland,Con,19.0,,1
+2016-04-20,Survation,Scotland,Grn,5.0,,1
+2016-04-20,Survation,Scotland,LDem,6.0,,1
+2016-04-20,Survation,Scotland,Lab,19.0,,1
+2016-04-20,Survation,Scotland,SNP,42.0,,1
+2016-04-20,Survation,Scotland,UKIP,7.0,,1
 2016-04-22,YouGov,Wales,Con,23.0,,1
 2016-04-22,YouGov,Wales,LDem,7.0,,1
 2016-04-22,YouGov,Wales,Lab,37.0,,1
@@ -13786,17 +13748,17 @@ date,pollster,sample,option,value,base,n_merged
 2016-04-24,BMG Research,Overall,LDem,6.0,,1
 2016-04-24,BMG Research,Overall,Lab,32.0,,1
 2016-04-24,BMG Research,Overall,UKIP,18.0,,1
-2016-04-24,TNS Archived 1 October 2017 at the Wayback Machine,Scotland,Con,19.0,,1
-2016-04-24,TNS Archived 1 October 2017 at the Wayback Machine,Scotland,LDem,4.0,,1
-2016-04-24,TNS Archived 1 October 2017 at the Wayback Machine,Scotland,Lab,24.0,,1
-2016-04-24,TNS Archived 1 October 2017 at the Wayback Machine,Scotland,SNP,44.0,,1
-2016-04-24,TNS Archived 1 October 2017 at the Wayback Machine,Scotland,UKIP,5.0,,1
-2016-04-25,Ipsos MORI/STV[permanent dead link],Scotland,Con,20.0,,1
-2016-04-25,Ipsos MORI/STV[permanent dead link],Scotland,Grn,1.0,,1
-2016-04-25,Ipsos MORI/STV[permanent dead link],Scotland,LDem,6.0,,1
-2016-04-25,Ipsos MORI/STV[permanent dead link],Scotland,Lab,19.0,,1
-2016-04-25,Ipsos MORI/STV[permanent dead link],Scotland,SNP,44.0,,1
-2016-04-25,Ipsos MORI/STV[permanent dead link],Scotland,UKIP,6.0,,1
+2016-04-24,TNS,Scotland,Con,19.0,,1
+2016-04-24,TNS,Scotland,LDem,4.0,,1
+2016-04-24,TNS,Scotland,Lab,24.0,,1
+2016-04-24,TNS,Scotland,SNP,44.0,,1
+2016-04-24,TNS,Scotland,UKIP,5.0,,1
+2016-04-25,Ipsos,Scotland,Con,20.0,,1
+2016-04-25,Ipsos,Scotland,Grn,1.0,,1
+2016-04-25,Ipsos,Scotland,LDem,6.0,,1
+2016-04-25,Ipsos,Scotland,Lab,19.0,,1
+2016-04-25,Ipsos,Scotland,SNP,44.0,,1
+2016-04-25,Ipsos,Scotland,UKIP,6.0,,1
 2016-04-25,YouGov,Overall,Con,30.0,,1
 2016-04-25,YouGov,Overall,Grn,3.0,,1
 2016-04-25,YouGov,Overall,LDem,6.0,,1
@@ -13822,29 +13784,29 @@ date,pollster,sample,option,value,base,n_merged
 2016-04-27,Opinium,Overall,LDem,5.0,,1
 2016-04-27,Opinium,Overall,Lab,30.0,,1
 2016-04-27,Opinium,Overall,UKIP,15.0,,1
-2016-04-28,Panelbase/Sunday Times,Scotland,Con,20.0,,1
-2016-04-28,Panelbase/Sunday Times,Scotland,Grn,3.0,,1
-2016-04-28,Panelbase/Sunday Times,Scotland,LDem,3.0,,1
-2016-04-28,Panelbase/Sunday Times,Scotland,Lab,24.0,,1
-2016-04-28,Panelbase/Sunday Times,Scotland,SNP,43.0,,1
-2016-04-28,Panelbase/Sunday Times,Scotland,UKIP,4.0,,1
-2016-05-02,Survation/Daily Record,Scotland,Con,21.0,,1
-2016-05-02,Survation/Daily Record,Scotland,Grn,2.0,,1
-2016-05-02,Survation/Daily Record,Scotland,LDem,5.0,,1
-2016-05-02,Survation/Daily Record,Scotland,Lab,21.0,,1
-2016-05-02,Survation/Daily Record,Scotland,SNP,43.0,,1
-2016-05-02,Survation/Daily Record,Scotland,UKIP,4.0,,1
+2016-04-28,Panelbase,Scotland,Con,20.0,,1
+2016-04-28,Panelbase,Scotland,Grn,3.0,,1
+2016-04-28,Panelbase,Scotland,LDem,3.0,,1
+2016-04-28,Panelbase,Scotland,Lab,24.0,,1
+2016-04-28,Panelbase,Scotland,SNP,43.0,,1
+2016-04-28,Panelbase,Scotland,UKIP,4.0,,1
+2016-05-02,Survation,Scotland,Con,21.0,,1
+2016-05-02,Survation,Scotland,Grn,2.0,,1
+2016-05-02,Survation,Scotland,LDem,5.0,,1
+2016-05-02,Survation,Scotland,Lab,21.0,,1
+2016-05-02,Survation,Scotland,SNP,43.0,,1
+2016-05-02,Survation,Scotland,UKIP,4.0,,1
+2016-05-04,YouGov,Scotland,Con,21.0,,1
+2016-05-04,YouGov,Scotland,Grn,5.0,,1
+2016-05-04,YouGov,Scotland,LDem,5.0,,1
+2016-05-04,YouGov,Scotland,Lab,21.0,,1
+2016-05-04,YouGov,Scotland,SNP,41.0,,1
+2016-05-04,YouGov,Scotland,UKIP,5.0,,1
 2016-05-04,YouGov,Wales,Con,25.0,,1
 2016-05-04,YouGov,Wales,LDem,7.0,,1
 2016-05-04,YouGov,Wales,Lab,36.0,,1
 2016-05-04,YouGov,Wales,PC,12.0,,1
 2016-05-04,YouGov,Wales,UKIP,17.0,,1
-2016-05-04,YouGov/The Times,Scotland,Con,21.0,,1
-2016-05-04,YouGov/The Times,Scotland,Grn,5.0,,1
-2016-05-04,YouGov/The Times,Scotland,LDem,5.0,,1
-2016-05-04,YouGov/The Times,Scotland,Lab,21.0,,1
-2016-05-04,YouGov/The Times,Scotland,SNP,41.0,,1
-2016-05-04,YouGov/The Times,Scotland,UKIP,5.0,,1
 2016-05-05,B.E.N.M.A. (LE N.E.V.),London,Con,27.0,,1
 2016-05-05,B.E.N.M.A. (LE N.E.V.),London,LDem,15.0,,1
 2016-05-05,B.E.N.M.A. (LE N.E.V.),London,Lab,46.0,,1
@@ -14139,18 +14101,12 @@ date,pollster,sample,option,value,base,n_merged
 2016-09-28,YouGov,Overall,LDem,8.0,,1
 2016-09-28,YouGov,Overall,Lab,30.0,,1
 2016-09-28,YouGov,Overall,UKIP,13.0,,1
-2016-10-04,BMG,Scotland,Con,20.0,,1
-2016-10-04,BMG,Scotland,Grn,3.0,,1
-2016-10-04,BMG,Scotland,LDem,8.0,,1
-2016-10-04,BMG,Scotland,Lab,17.0,,1
-2016-10-04,BMG,Scotland,SNP,49.0,,1
-2016-10-04,BMG,Scotland,UKIP,2.0,,1
-2016-10-04,BMG Research,Scotland,Con,20.0,,1
-2016-10-04,BMG Research,Scotland,Grn,3.0,,1
-2016-10-04,BMG Research,Scotland,LDem,8.0,,1
-2016-10-04,BMG Research,Scotland,Lab,17.0,,1
-2016-10-04,BMG Research,Scotland,SNP,49.0,,1
-2016-10-04,BMG Research,Scotland,UKIP,2.0,,1
+2016-10-04,BMG Research,Scotland,Con,20.0,,2
+2016-10-04,BMG Research,Scotland,Grn,3.0,,2
+2016-10-04,BMG Research,Scotland,LDem,8.0,,2
+2016-10-04,BMG Research,Scotland,Lab,17.0,,2
+2016-10-04,BMG Research,Scotland,SNP,49.0,,2
+2016-10-04,BMG Research,Scotland,UKIP,2.0,,2
 2016-10-08,ICM,Overall,Con,43.0,,1
 2016-10-08,ICM,Overall,Grn,6.0,,1
 2016-10-08,ICM,Overall,LDem,8.0,,1
@@ -14910,17 +14866,12 @@ date,pollster,sample,option,value,base,n_merged
 2017-05-17,ORB,Overall,LDem,7.0,,1
 2017-05-17,ORB,Overall,Lab,34.0,,1
 2017-05-17,ORB,Overall,UKIP,7.0,,1
-2017-05-18,BMG,Scotland,Con,30.0,,1
-2017-05-18,BMG,Scotland,Grn,2.0,,1
-2017-05-18,BMG,Scotland,LDem,6.0,,1
-2017-05-18,BMG,Scotland,Lab,19.0,,1
-2017-05-18,BMG,Scotland,SNP,43.0,,1
-2017-05-18,BMG,Scotland,UKIP,3.0,,1
-2017-05-18,BMG Research,Scotland,Con,30.0,,1
-2017-05-18,BMG Research,Scotland,LDem,5.0,,1
-2017-05-18,BMG Research,Scotland,Lab,18.0,,1
-2017-05-18,BMG Research,Scotland,SNP,43.0,,1
-2017-05-18,BMG Research,Scotland,UKIP,4.0,,1
+2017-05-18,BMG Research,Scotland,Con,30.0,,2
+2017-05-18,BMG Research,Scotland,Grn,2.0,,1
+2017-05-18,BMG Research,Scotland,LDem,5.5,,2
+2017-05-18,BMG Research,Scotland,Lab,18.5,,2
+2017-05-18,BMG Research,Scotland,SNP,43.0,,2
+2017-05-18,BMG Research,Scotland,UKIP,3.5,,2
 2017-05-18,YouGov,Overall,Con,44.0,,1
 2017-05-18,YouGov,Overall,Grn,2.0,,1
 2017-05-18,YouGov,Overall,LDem,9.0,,1
@@ -15017,16 +14968,11 @@ date,pollster,sample,option,value,base,n_merged
 2017-05-27,ICM,Overall,LDem,8.0,,1
 2017-05-27,ICM,Overall,Lab,33.0,,1
 2017-05-27,ICM,Overall,UKIP,5.0,,1
-2017-05-27,Ipsos,Scotland,Con,25.0,,1
-2017-05-27,Ipsos,Scotland,LDem,5.0,,1
-2017-05-27,Ipsos,Scotland,Lab,25.0,,1
-2017-05-27,Ipsos,Scotland,SNP,43.0,,1
-2017-05-27,Ipsos,Scotland,UKIP,2.0,,1
-2017-05-27,Ipsos-MORI,Scotland,Con,25.0,,1
-2017-05-27,Ipsos-MORI,Scotland,LDem,5.0,,1
-2017-05-27,Ipsos-MORI,Scotland,Lab,25.0,,1
-2017-05-27,Ipsos-MORI,Scotland,SNP,43.0,,1
-2017-05-27,Ipsos-MORI,Scotland,UKIP,2.0,,1
+2017-05-27,Ipsos,Scotland,Con,25.0,,2
+2017-05-27,Ipsos,Scotland,LDem,5.0,,2
+2017-05-27,Ipsos,Scotland,Lab,25.0,,2
+2017-05-27,Ipsos,Scotland,SNP,43.0,,2
+2017-05-27,Ipsos,Scotland,UKIP,2.0,,2
 2017-05-27,Kantar,Overall,Con,43.0,,1
 2017-05-27,Kantar,Overall,Grn,3.0,,1
 2017-05-27,Kantar,Overall,LDem,11.0,,1
@@ -15729,17 +15675,12 @@ date,pollster,sample,option,value,base,n_merged
 2018-03-07,Survation,Overall,LDem,9.0,,1
 2018-03-07,Survation,Overall,Lab,44.0,,1
 2018-03-07,Survation,Overall,UKIP,3.0,,1
-2018-03-11,Ipsos,Scotland,Con,25.0,,1
-2018-03-11,Ipsos,Scotland,Grn,4.0,,1
-2018-03-11,Ipsos,Scotland,LDem,6.0,,1
-2018-03-11,Ipsos,Scotland,Lab,26.0,,1
-2018-03-11,Ipsos,Scotland,SNP,39.0,,1
-2018-03-11,Ipsos-MORI,Scotland,Con,25.0,,1
-2018-03-11,Ipsos-MORI,Scotland,Grn,4.0,,1
-2018-03-11,Ipsos-MORI,Scotland,LDem,6.0,,1
-2018-03-11,Ipsos-MORI,Scotland,Lab,26.0,,1
-2018-03-11,Ipsos-MORI,Scotland,SNP,39.0,,1
-2018-03-11,Ipsos-MORI,Scotland,UKIP,0.0,,1
+2018-03-11,Ipsos,Scotland,Con,25.0,,2
+2018-03-11,Ipsos,Scotland,Grn,4.0,,2
+2018-03-11,Ipsos,Scotland,LDem,6.0,,2
+2018-03-11,Ipsos,Scotland,Lab,26.0,,2
+2018-03-11,Ipsos,Scotland,SNP,39.0,,2
+2018-03-11,Ipsos,Scotland,UKIP,0.0,,1
 2018-03-14,Opinium,Overall,Con,42.0,,1
 2018-03-14,Opinium,Overall,Grn,3.0,,1
 2018-03-14,Opinium,Overall,LDem,6.0,,1
@@ -18016,17 +17957,12 @@ date,pollster,sample,option,value,base,n_merged
 2019-11-23,YouGov,Wales,Lab,38.0,,1
 2019-11-23,YouGov,Wales,PC,11.0,,1
 2019-11-23,YouGov,Wales,Ref,9.0,,1
-2019-11-25,Ipsos,Scotland,Con,26.0,,1
-2019-11-25,Ipsos,Scotland,Grn,2.0,,1
-2019-11-25,Ipsos,Scotland,LDem,11.0,,1
-2019-11-25,Ipsos,Scotland,Lab,16.0,,1
-2019-11-25,Ipsos,Scotland,SNP,44.0,,1
-2019-11-25,Ipsos-MORI,Scotland,Con,26.0,,1
-2019-11-25,Ipsos-MORI,Scotland,Grn,2.0,,1
-2019-11-25,Ipsos-MORI,Scotland,LDem,11.0,,1
-2019-11-25,Ipsos-MORI,Scotland,Lab,16.0,,1
-2019-11-25,Ipsos-MORI,Scotland,Ref,1.0,,1
-2019-11-25,Ipsos-MORI,Scotland,SNP,44.0,,1
+2019-11-25,Ipsos,Scotland,Con,26.0,,2
+2019-11-25,Ipsos,Scotland,Grn,2.0,,2
+2019-11-25,Ipsos,Scotland,LDem,11.0,,2
+2019-11-25,Ipsos,Scotland,Lab,16.0,,2
+2019-11-25,Ipsos,Scotland,Ref,1.0,,1
+2019-11-25,Ipsos,Scotland,SNP,44.0,,2
 2019-11-25,Savanta,Overall,Con,41.0,,1
 2019-11-25,Savanta,Overall,Grn,2.0,,1
 2019-11-25,Savanta,Overall,LDem,13.0,,1
@@ -19830,10 +19766,10 @@ date,pollster,sample,option,value,base,n_merged
 2020-08-08,YouGov,Scotland,Lab,16.0,,1
 2020-08-08,YouGov,Scotland,Ref,2.0,,1
 2020-08-08,YouGov,Scotland,SNP,54.0,,1
-2020-08-09,Savanta ComRes,Scotland,Con,24.0,,1
-2020-08-09,Savanta ComRes,Scotland,LDem,6.0,,1
-2020-08-09,Savanta ComRes,Scotland,Lab,19.0,,1
-2020-08-09,Savanta ComRes,Scotland,SNP,48.0,,1
+2020-08-09,Savanta,Scotland,Con,24.0,,1
+2020-08-09,Savanta,Scotland,LDem,6.0,,1
+2020-08-09,Savanta,Scotland,Lab,19.0,,1
+2020-08-09,Savanta,Scotland,SNP,48.0,,1
 2020-08-10,YouGov,Scotland,Con,20.0,,1
 2020-08-10,YouGov,Scotland,Grn,2.0,,1
 2020-08-10,YouGov,Scotland,LDem,5.0,,1
@@ -20553,11 +20489,11 @@ date,pollster,sample,option,value,base,n_merged
 2020-10-09,Opinium,Overall,LDem,6.0,,1
 2020-10-09,Opinium,Overall,Lab,40.0,,1
 2020-10-09,Opinium,Overall,SNP,6.0,,1
-2020-10-09,Savanta ComRes,Scotland,Con,21.0,,1
-2020-10-09,Savanta ComRes,Scotland,Grn,1.0,,1
-2020-10-09,Savanta ComRes,Scotland,LDem,7.0,,1
-2020-10-09,Savanta ComRes,Scotland,Lab,17.0,,1
-2020-10-09,Savanta ComRes,Scotland,SNP,52.0,,1
+2020-10-09,Savanta,Scotland,Con,21.0,,1
+2020-10-09,Savanta,Scotland,Grn,1.0,,1
+2020-10-09,Savanta,Scotland,LDem,7.0,,1
+2020-10-09,Savanta,Scotland,Lab,17.0,,1
+2020-10-09,Savanta,Scotland,SNP,52.0,,1
 2020-10-11,Savanta,Overall,Con,39.0,,1
 2020-10-11,Savanta,Overall,Grn,4.0,,1
 2020-10-11,Savanta,Overall,LDem,7.0,,1
@@ -21332,10 +21268,10 @@ date,pollster,sample,option,value,base,n_merged
 2020-12-12,Savanta,Overall,LDem,8.0,,1
 2020-12-12,Savanta,Overall,Lab,37.0,,1
 2020-12-12,Savanta,Overall,SNP,5.0,,1
-2020-12-13,Savanta ComRes,Scotland,Con,21.0,,1
-2020-12-13,Savanta ComRes,Scotland,LDem,5.0,,1
-2020-12-13,Savanta ComRes,Scotland,Lab,18.0,,1
-2020-12-13,Savanta ComRes,Scotland,SNP,53.0,,1
+2020-12-13,Savanta,Scotland,Con,21.0,,1
+2020-12-13,Savanta,Scotland,LDem,5.0,,1
+2020-12-13,Savanta,Scotland,Lab,18.0,,1
+2020-12-13,Savanta,Scotland,SNP,53.0,,1
 2020-12-15,YouGov,Overall,Con,39.0,,1
 2020-12-15,YouGov,Overall,Grn,6.0,,1
 2020-12-15,YouGov,Overall,LDem,6.0,,1
@@ -21580,10 +21516,10 @@ date,pollster,sample,option,value,base,n_merged
 2021-01-06,Opinium,Overall,Lab,40.0,,1
 2021-01-06,Opinium,Overall,PC,1.0,,1
 2021-01-06,Opinium,Overall,SNP,5.0,,1
-2021-01-10,Savanta ComRes,Scotland,Con,20.0,,1
-2021-01-10,Savanta ComRes,Scotland,LDem,5.0,,1
-2021-01-10,Savanta ComRes,Scotland,Lab,21.0,,1
-2021-01-10,Savanta ComRes,Scotland,SNP,51.0,,1
+2021-01-10,Savanta,Scotland,Con,20.0,,1
+2021-01-10,Savanta,Scotland,LDem,5.0,,1
+2021-01-10,Savanta,Scotland,Lab,21.0,,1
+2021-01-10,Savanta,Scotland,SNP,51.0,,1
 2021-01-11,Redfield & Wilton,Overall,Con,41.0,,1
 2021-01-11,Redfield & Wilton,Overall,Grn,5.0,,1
 2021-01-11,Redfield & Wilton,Overall,LDem,8.0,,1
@@ -21944,10 +21880,10 @@ date,pollster,sample,option,value,base,n_merged
 2021-02-06,Savanta,Overall,LDem,8.0,,1
 2021-02-06,Savanta,Overall,Lab,37.0,,1
 2021-02-06,Savanta,Overall,SNP,4.0,,1
-2021-02-06,Savanta ComRes,Scotland,Con,24.0,,1
-2021-02-06,Savanta ComRes,Scotland,LDem,4.0,,1
-2021-02-06,Savanta ComRes,Scotland,Lab,18.0,,1
-2021-02-06,Savanta ComRes,Scotland,SNP,51.0,,1
+2021-02-06,Savanta,Scotland,Con,24.0,,1
+2021-02-06,Savanta,Scotland,LDem,4.0,,1
+2021-02-06,Savanta,Scotland,Lab,18.0,,1
+2021-02-06,Savanta,Scotland,SNP,51.0,,1
 2021-02-08,Redfield & Wilton,Overall,Con,43.0,,1
 2021-02-08,Redfield & Wilton,Overall,Grn,4.0,,1
 2021-02-08,Redfield & Wilton,Overall,LDem,7.0,,1
@@ -22416,10 +22352,6 @@ date,pollster,sample,option,value,base,n_merged
 2021-03-16,Opinium,Scotland,LDem,5.0,,1
 2021-03-16,Opinium,Scotland,Lab,19.0,,1
 2021-03-16,Opinium,Scotland,SNP,50.0,,1
-2021-03-17,BMG,Scotland,Con,21.0,,1
-2021-03-17,BMG,Scotland,LDem,7.0,,1
-2021-03-17,BMG,Scotland,Lab,23.0,,1
-2021-03-17,BMG,Scotland,SNP,46.0,,1
 2021-03-17,BMG Research,Overall,Con,39.0,,1
 2021-03-17,BMG Research,Overall,Grn,6.0,,1
 2021-03-17,BMG Research,Overall,LDem,9.0,,1
@@ -22427,6 +22359,10 @@ date,pollster,sample,option,value,base,n_merged
 2021-03-17,BMG Research,Overall,PC,1.0,,1
 2021-03-17,BMG Research,Overall,Ref,3.0,,1
 2021-03-17,BMG Research,Overall,SNP,4.0,,1
+2021-03-17,BMG Research,Scotland,Con,21.0,,1
+2021-03-17,BMG Research,Scotland,LDem,7.0,,1
+2021-03-17,BMG Research,Scotland,Lab,23.0,,1
+2021-03-17,BMG Research,Scotland,SNP,46.0,,1
 2021-03-17,YouGov,Wales,Con,35.0,,1
 2021-03-17,YouGov,Wales,Grn,3.0,,1
 2021-03-17,YouGov,Wales,LDem,4.0,,1
@@ -22445,16 +22381,11 @@ date,pollster,sample,option,value,base,n_merged
 2021-03-18,YouGov,Overall,PC,1.0,,1
 2021-03-18,YouGov,Overall,Ref,3.0,,1
 2021-03-18,YouGov,Overall,SNP,5.0,,1
-2021-03-19,BMG,Scotland,Con,21.0,,1
-2021-03-19,BMG,Scotland,Grn,3.0,,1
-2021-03-19,BMG,Scotland,LDem,7.0,,1
-2021-03-19,BMG,Scotland,Lab,19.0,,1
-2021-03-19,BMG,Scotland,SNP,47.0,,1
-2021-03-19,BMG Research,Scotland,Con,21.0,,1
-2021-03-19,BMG Research,Scotland,Grn,3.0,,1
-2021-03-19,BMG Research,Scotland,LDem,7.0,,1
-2021-03-19,BMG Research,Scotland,Lab,19.0,,1
-2021-03-19,BMG Research,Scotland,SNP,47.0,,1
+2021-03-19,BMG Research,Scotland,Con,21.0,,2
+2021-03-19,BMG Research,Scotland,Grn,3.0,,2
+2021-03-19,BMG Research,Scotland,LDem,7.0,,2
+2021-03-19,BMG Research,Scotland,Lab,19.0,,2
+2021-03-19,BMG Research,Scotland,SNP,47.0,,2
 2021-03-19,YouGov,18-34,Con,24.0,,1
 2021-03-19,YouGov,18-34,Grn,11.0,,1
 2021-03-19,YouGov,18-34,LDem,8.0,,1
@@ -22707,10 +22638,10 @@ date,pollster,sample,option,value,base,n_merged
 2021-04-03,Savanta,Overall,LDem,8.0,,1
 2021-04-03,Savanta,Overall,Lab,35.0,,1
 2021-04-03,Savanta,Overall,SNP,4.0,,1
-2021-04-04,Savanta ComRes,Scotland,Con,23.0,,1
-2021-04-04,Savanta ComRes,Scotland,LDem,5.0,,1
-2021-04-04,Savanta ComRes,Scotland,Lab,20.0,,1
-2021-04-04,Savanta ComRes,Scotland,SNP,47.0,,1
+2021-04-04,Savanta,Scotland,Con,23.0,,1
+2021-04-04,Savanta,Scotland,LDem,5.0,,1
+2021-04-04,Savanta,Scotland,Lab,20.0,,1
+2021-04-04,Savanta,Scotland,SNP,47.0,,1
 2021-04-05,Redfield & Wilton,Overall,Con,44.0,,1
 2021-04-05,Redfield & Wilton,Overall,Grn,5.0,,1
 2021-04-05,Redfield & Wilton,Overall,LDem,9.0,,1
@@ -22993,10 +22924,10 @@ date,pollster,sample,option,value,base,n_merged
 2021-04-23,Panelbase,Scotland,LDem,6.0,,1
 2021-04-23,Panelbase,Scotland,Lab,24.0,,1
 2021-04-23,Panelbase,Scotland,SNP,43.0,,1
-2021-04-25,Savanta ComRes,Scotland,Con,23.0,,1
-2021-04-25,Savanta ComRes,Scotland,LDem,6.0,,1
-2021-04-25,Savanta ComRes,Scotland,Lab,25.0,,1
-2021-04-25,Savanta ComRes,Scotland,SNP,43.0,,1
+2021-04-25,Savanta,Scotland,Con,23.0,,1
+2021-04-25,Savanta,Scotland,LDem,6.0,,1
+2021-04-25,Savanta,Scotland,Lab,25.0,,1
+2021-04-25,Savanta,Scotland,SNP,43.0,,1
 2021-04-26,Norstat,Scotland,Con,22.0,,1
 2021-04-26,Norstat,Scotland,Grn,4.0,,1
 2021-04-26,Norstat,Scotland,LDem,8.0,,1
@@ -23025,10 +22956,10 @@ date,pollster,sample,option,value,base,n_merged
 2021-04-27,YouGov,Overall,PC,1.0,,1
 2021-04-27,YouGov,Overall,Ref,3.0,,1
 2021-04-27,YouGov,Overall,SNP,4.0,,1
-2021-04-28,BMG,Scotland,Con,19.0,,1
-2021-04-28,BMG,Scotland,LDem,7.0,,1
-2021-04-28,BMG,Scotland,Lab,22.0,,1
-2021-04-28,BMG,Scotland,SNP,46.0,,1
+2021-04-28,BMG Research,Scotland,Con,19.0,,1
+2021-04-28,BMG Research,Scotland,LDem,7.0,,1
+2021-04-28,BMG Research,Scotland,Lab,22.0,,1
+2021-04-28,BMG Research,Scotland,SNP,46.0,,1
 2021-04-28,Survation,Overall,Con,39.0,,1
 2021-04-28,Survation,Overall,Grn,6.0,,1
 2021-04-28,Survation,Overall,LDem,9.0,,1
@@ -23107,16 +23038,11 @@ date,pollster,sample,option,value,base,n_merged
 2021-04-29,Panelbase,Scotland,LDem,6.0,,1
 2021-04-29,Panelbase,Scotland,Lab,21.0,,1
 2021-04-29,Panelbase,Scotland,SNP,46.0,,1
-2021-04-30,BMG,Scotland,Con,20.0,,1
-2021-04-30,BMG,Scotland,Grn,3.0,,1
-2021-04-30,BMG,Scotland,LDem,7.0,,1
-2021-04-30,BMG,Scotland,Lab,20.0,,1
-2021-04-30,BMG,Scotland,SNP,48.0,,1
-2021-04-30,BMG Research,Scotland,Con,20.0,,1
-2021-04-30,BMG Research,Scotland,Grn,3.0,,1
-2021-04-30,BMG Research,Scotland,LDem,7.0,,1
-2021-04-30,BMG Research,Scotland,Lab,20.0,,1
-2021-04-30,BMG Research,Scotland,SNP,48.0,,1
+2021-04-30,BMG Research,Scotland,Con,20.0,,2
+2021-04-30,BMG Research,Scotland,Grn,3.0,,2
+2021-04-30,BMG Research,Scotland,LDem,7.0,,2
+2021-04-30,BMG Research,Scotland,Lab,20.0,,2
+2021-04-30,BMG Research,Scotland,SNP,48.0,,2
 2021-04-30,Opinium,Scotland,Con,22.0,,1
 2021-04-30,Opinium,Scotland,LDem,6.0,,1
 2021-04-30,Opinium,Scotland,Lab,20.0,,1
@@ -26375,10 +26301,10 @@ date,pollster,sample,option,value,base,n_merged
 2022-01-15,Survation,Overall,Lab,43.0,,1
 2022-01-15,Survation,Overall,Ref,2.0,,1
 2022-01-15,Survation,Overall,SNP,4.0,,1
-2022-01-16,Savanta ComRes,Scotland,Con,19.0,,1
-2022-01-16,Savanta ComRes,Scotland,LDem,8.0,,1
-2022-01-16,Savanta ComRes,Scotland,Lab,22.0,,1
-2022-01-16,Savanta ComRes,Scotland,SNP,45.0,,1
+2022-01-16,Savanta,Scotland,Con,19.0,,1
+2022-01-16,Savanta,Scotland,LDem,8.0,,1
+2022-01-16,Savanta,Scotland,Lab,22.0,,1
+2022-01-16,Savanta,Scotland,SNP,45.0,,1
 2022-01-17,Redfield & Wilton,Overall,Con,30.0,,1
 2022-01-17,Redfield & Wilton,Overall,Grn,7.0,,1
 2022-01-17,Redfield & Wilton,Overall,LDem,9.0,,1
@@ -27377,11 +27303,11 @@ date,pollster,sample,option,value,base,n_merged
 2022-03-30,YouGov,Wales,Lab,42.0,,1
 2022-03-30,YouGov,Wales,PC,18.0,,1
 2022-03-30,YouGov,Wales,Ref,8.0,,1
-2022-03-31,BMG,Scotland,Con,19.0,,1
-2022-03-31,BMG,Scotland,Grn,4.0,,1
-2022-03-31,BMG,Scotland,LDem,6.0,,1
-2022-03-31,BMG,Scotland,Lab,26.0,,1
-2022-03-31,BMG,Scotland,SNP,42.0,,1
+2022-03-31,BMG Research,Scotland,Con,19.0,,1
+2022-03-31,BMG Research,Scotland,Grn,4.0,,1
+2022-03-31,BMG Research,Scotland,LDem,6.0,,1
+2022-03-31,BMG Research,Scotland,Lab,26.0,,1
+2022-03-31,BMG Research,Scotland,SNP,42.0,,1
 2022-04-03,Redfield & Wilton,Overall,Con,36.0,,1
 2022-04-03,Redfield & Wilton,Overall,Grn,4.0,,1
 2022-04-03,Redfield & Wilton,Overall,LDem,9.0,,1
@@ -28055,16 +27981,11 @@ date,pollster,sample,option,value,base,n_merged
 2022-05-28,Savanta,Overall,Grn,3.0,,1
 2022-05-28,Savanta,Overall,LDem,11.0,,1
 2022-05-28,Savanta,Overall,Lab,42.0,,1
-2022-05-29,Ipsos,Scotland,Con,19.0,,1
-2022-05-29,Ipsos,Scotland,Grn,3.0,,1
-2022-05-29,Ipsos,Scotland,LDem,10.0,,1
-2022-05-29,Ipsos,Scotland,Lab,23.0,,1
-2022-05-29,Ipsos,Scotland,SNP,44.0,,1
-2022-05-29,Ipsos-MORI,Scotland,Con,19.0,,1
-2022-05-29,Ipsos-MORI,Scotland,Grn,3.0,,1
-2022-05-29,Ipsos-MORI,Scotland,LDem,10.0,,1
-2022-05-29,Ipsos-MORI,Scotland,Lab,23.0,,1
-2022-05-29,Ipsos-MORI,Scotland,SNP,44.0,,1
+2022-05-29,Ipsos,Scotland,Con,19.0,,2
+2022-05-29,Ipsos,Scotland,Grn,3.0,,2
+2022-05-29,Ipsos,Scotland,LDem,10.0,,2
+2022-05-29,Ipsos,Scotland,Lab,23.0,,2
+2022-05-29,Ipsos,Scotland,SNP,44.0,,2
 2022-05-29,Redfield & Wilton,Overall,Con,36.0,,1
 2022-05-29,Redfield & Wilton,Overall,Grn,5.0,,1
 2022-05-29,Redfield & Wilton,Overall,LDem,10.0,,1
@@ -28397,14 +28318,10 @@ date,pollster,sample,option,value,base,n_merged
 2022-06-27,Survation,Overall,Grn,2.0,,1
 2022-06-27,Survation,Overall,LDem,11.0,,1
 2022-06-27,Survation,Overall,Lab,43.0,,1
-2022-06-28,Savanta,Scotland,Con,18.0,,1
-2022-06-28,Savanta,Scotland,LDem,8.0,,1
-2022-06-28,Savanta,Scotland,Lab,25.0,,1
-2022-06-28,Savanta,Scotland,SNP,46.0,,1
-2022-06-28,Savanta ComRes,Scotland,Con,18.0,,1
-2022-06-28,Savanta ComRes,Scotland,LDem,7.5,,1
-2022-06-28,Savanta ComRes,Scotland,Lab,25.0,,1
-2022-06-28,Savanta ComRes,Scotland,SNP,45.0,,1
+2022-06-28,Savanta,Scotland,Con,18.0,,2
+2022-06-28,Savanta,Scotland,LDem,7.7,,2
+2022-06-28,Savanta,Scotland,Lab,25.0,,2
+2022-06-28,Savanta,Scotland,SNP,45.3,,2
 2022-06-28,YouGov,Overall,Con,33.0,,1
 2022-06-28,YouGov,Overall,Grn,6.0,,1
 2022-06-28,YouGov,Overall,LDem,13.0,,1
@@ -29698,15 +29615,11 @@ date,pollster,sample,option,value,base,n_merged
 2022-10-02,Redfield & Wilton,Overall,Grn,5.0,,1
 2022-10-02,Redfield & Wilton,Overall,LDem,10.0,,1
 2022-10-02,Redfield & Wilton,Overall,Lab,52.0,,1
-2022-10-04,Savanta,Scotland,Con,15.0,,1
-2022-10-04,Savanta,Scotland,LDem,8.0,,1
-2022-10-04,Savanta,Scotland,Lab,30.0,,1
-2022-10-04,Savanta,Scotland,SNP,46.0,,1
-2022-10-04,Savanta ComRes,Scotland,Con,14.0,,1
-2022-10-04,Savanta ComRes,Scotland,Grn,3.0,,1
-2022-10-04,Savanta ComRes,Scotland,LDem,8.0,,1
-2022-10-04,Savanta ComRes,Scotland,Lab,31.0,,1
-2022-10-04,Savanta ComRes,Scotland,SNP,46.0,,1
+2022-10-04,Savanta,Scotland,Con,14.5,,2
+2022-10-04,Savanta,Scotland,Grn,3.0,,1
+2022-10-04,Savanta,Scotland,LDem,8.0,,2
+2022-10-04,Savanta,Scotland,Lab,30.5,,2
+2022-10-04,Savanta,Scotland,SNP,46.0,,2
 2022-10-04,Survation,Wales,Con,24.0,,1
 2022-10-04,Survation,Wales,LDem,6.0,,1
 2022-10-04,Survation,Wales,Lab,51.0,,1
@@ -30553,16 +30466,11 @@ date,pollster,sample,option,value,base,n_merged
 2022-12-04,Redfield & Wilton,Overall,LDem,10.0,,1
 2022-12-04,Redfield & Wilton,Overall,Lab,48.0,,1
 2022-12-04,Redfield & Wilton,Overall,Ref,5.0,,1
-2022-12-05,Ipsos,Scotland,Con,13.5,,1
-2022-12-05,Ipsos,Scotland,Grn,3.0,,1
-2022-12-05,Ipsos,Scotland,LDem,6.5,,1
-2022-12-05,Ipsos,Scotland,Lab,25.0,,1
-2022-12-05,Ipsos,Scotland,SNP,49.5,,1
-2022-12-05,Ipsos-MORI,Scotland,Con,13.0,,1
-2022-12-05,Ipsos-MORI,Scotland,Grn,3.0,,1
-2022-12-05,Ipsos-MORI,Scotland,LDem,6.0,,1
-2022-12-05,Ipsos-MORI,Scotland,Lab,25.0,,1
-2022-12-05,Ipsos-MORI,Scotland,SNP,51.0,,1
+2022-12-05,Ipsos,Scotland,Con,13.3,,2
+2022-12-05,Ipsos,Scotland,Grn,3.0,,2
+2022-12-05,Ipsos,Scotland,LDem,6.3,,2
+2022-12-05,Ipsos,Scotland,Lab,25.0,,2
+2022-12-05,Ipsos,Scotland,SNP,50.0,,2
 2022-12-06,YouGov,Overall,Con,24.0,,1
 2022-12-06,YouGov,Overall,Grn,5.0,,1
 2022-12-06,YouGov,Overall,LDem,9.0,,1
@@ -30778,14 +30686,10 @@ date,pollster,sample,option,value,base,n_merged
 2022-12-21,People Polling,Overall,LDem,8.0,,1
 2022-12-21,People Polling,Overall,Lab,46.0,,1
 2022-12-21,People Polling,Overall,Ref,8.0,,1
-2022-12-21,Savanta,Scotland,Con,19.0,,1
-2022-12-21,Savanta,Scotland,LDem,7.0,,1
-2022-12-21,Savanta,Scotland,Lab,29.0,,1
-2022-12-21,Savanta,Scotland,SNP,43.0,,1
-2022-12-21,Savanta ComRes,Scotland,Con,19.0,,1
-2022-12-21,Savanta ComRes,Scotland,LDem,6.0,,1
-2022-12-21,Savanta ComRes,Scotland,Lab,30.0,,1
-2022-12-21,Savanta ComRes,Scotland,SNP,43.0,,1
+2022-12-21,Savanta,Scotland,Con,19.0,,2
+2022-12-21,Savanta,Scotland,LDem,6.5,,2
+2022-12-21,Savanta,Scotland,Lab,29.5,,2
+2022-12-21,Savanta,Scotland,SNP,43.0,,2
 2022-12-21,Techne,Overall,Con,28.0,,1
 2022-12-21,Techne,Overall,Grn,5.0,,1
 2022-12-21,Techne,Overall,LDem,8.0,,1
@@ -31534,10 +31438,10 @@ date,pollster,sample,option,value,base,n_merged
 2023-02-16,Survation,Scotland,LDem,6.0,,1
 2023-02-16,Survation,Scotland,Lab,30.0,,1
 2023-02-16,Survation,Scotland,SNP,43.0,,1
-2023-02-17,Savanta ComRes,Scotland,Con,17.0,,1
-2023-02-17,Savanta ComRes,Scotland,LDem,6.0,,1
-2023-02-17,Savanta ComRes,Scotland,Lab,31.0,,1
-2023-02-17,Savanta ComRes,Scotland,SNP,43.0,,1
+2023-02-17,Savanta,Scotland,Con,17.0,,1
+2023-02-17,Savanta,Scotland,LDem,6.0,,1
+2023-02-17,Savanta,Scotland,Lab,31.0,,1
+2023-02-17,Savanta,Scotland,SNP,43.0,,1
 2023-02-17,Survation,Scotland,Con,17.0,,1
 2023-02-17,Survation,Scotland,LDem,7.0,,1
 2023-02-17,Survation,Scotland,Lab,31.0,,1
@@ -32161,14 +32065,10 @@ date,pollster,sample,option,value,base,n_merged
 2023-03-30,YouGov,Wales,Lab,50.0,,1
 2023-03-30,YouGov,Wales,PC,10.0,,1
 2023-03-30,YouGov,Wales,Ref,12.0,,1
-2023-03-31,Savanta,Scotland,Con,19.0,,1
-2023-03-31,Savanta,Scotland,LDem,6.0,,1
-2023-03-31,Savanta,Scotland,Lab,33.0,,1
-2023-03-31,Savanta,Scotland,SNP,39.0,,1
-2023-03-31,Savanta ComRes,Scotland,Con,19.5,,1
-2023-03-31,Savanta ComRes,Scotland,LDem,6.0,,1
-2023-03-31,Savanta ComRes,Scotland,Lab,33.0,,1
-2023-03-31,Savanta ComRes,Scotland,SNP,38.5,,1
+2023-03-31,Savanta,Scotland,Con,19.3,,2
+2023-03-31,Savanta,Scotland,LDem,6.0,,2
+2023-03-31,Savanta,Scotland,Lab,33.0,,2
+2023-03-31,Savanta,Scotland,SNP,38.7,,2
 2023-04-01,Deltapoll,Overall,Con,27.0,,1
 2023-04-01,Deltapoll,Overall,Grn,4.0,,1
 2023-04-01,Deltapoll,Overall,LDem,9.0,,1
@@ -32830,16 +32730,11 @@ date,pollster,sample,option,value,base,n_merged
 2023-05-20,Savanta,Overall,LDem,9.0,,1
 2023-05-20,Savanta,Overall,Lab,46.0,,1
 2023-05-20,Savanta,Overall,Ref,5.0,,1
-2023-05-21,Ipsos,Scotland,Con,16.5,,1
-2023-05-21,Ipsos,Scotland,Grn,4.0,,1
-2023-05-21,Ipsos,Scotland,LDem,6.0,,1
-2023-05-21,Ipsos,Scotland,Lab,29.5,,1
-2023-05-21,Ipsos,Scotland,SNP,41.0,,1
-2023-05-21,Ipsos-MORI,Scotland,Con,16.0,,1
-2023-05-21,Ipsos-MORI,Scotland,Grn,3.0,,1
-2023-05-21,Ipsos-MORI,Scotland,LDem,6.0,,1
-2023-05-21,Ipsos-MORI,Scotland,Lab,29.0,,1
-2023-05-21,Ipsos-MORI,Scotland,SNP,41.0,,1
+2023-05-21,Ipsos,Scotland,Con,16.3,,2
+2023-05-21,Ipsos,Scotland,Grn,3.7,,2
+2023-05-21,Ipsos,Scotland,LDem,6.0,,2
+2023-05-21,Ipsos,Scotland,Lab,29.3,,2
+2023-05-21,Ipsos,Scotland,SNP,41.0,,2
 2023-05-21,Redfield & Wilton,Overall,Con,30.0,,1
 2023-05-21,Redfield & Wilton,Overall,Grn,4.0,,1
 2023-05-21,Redfield & Wilton,Overall,LDem,13.0,,1
@@ -33119,14 +33014,10 @@ date,pollster,sample,option,value,base,n_merged
 2023-06-13,YouGov,Scotland,LDem,5.0,,1
 2023-06-13,YouGov,Scotland,Lab,22.0,,1
 2023-06-13,YouGov,Scotland,SNP,27.0,,1
-2023-06-14,Savanta,Scotland,Con,17.0,,1
-2023-06-14,Savanta,Scotland,LDem,7.0,,1
-2023-06-14,Savanta,Scotland,Lab,34.0,,1
-2023-06-14,Savanta,Scotland,SNP,38.0,,1
-2023-06-14,Savanta ComRes,Scotland,Con,16.5,,1
-2023-06-14,Savanta ComRes,Scotland,LDem,7.0,,1
-2023-06-14,Savanta ComRes,Scotland,Lab,34.0,,1
-2023-06-14,Savanta ComRes,Scotland,SNP,39.0,,1
+2023-06-14,Savanta,Scotland,Con,16.7,,2
+2023-06-14,Savanta,Scotland,LDem,7.0,,2
+2023-06-14,Savanta,Scotland,Lab,34.0,,2
+2023-06-14,Savanta,Scotland,SNP,38.7,,2
 2023-06-14,Techne,Overall,Con,28.0,,1
 2023-06-14,Techne,Overall,Grn,5.0,,1
 2023-06-14,Techne,Overall,LDem,11.0,,1
@@ -34757,14 +34648,10 @@ date,pollster,sample,option,value,base,n_merged
 2023-10-09,Redfield & Wilton,Overall,LDem,13.0,,1
 2023-10-09,Redfield & Wilton,Overall,Lab,43.0,,1
 2023-10-09,Redfield & Wilton,Overall,Ref,8.0,,1
-2023-10-11,Savanta,Scotland,Con,19.0,,1
-2023-10-11,Savanta,Scotland,LDem,5.5,,1
-2023-10-11,Savanta,Scotland,Lab,35.0,,1
-2023-10-11,Savanta,Scotland,SNP,35.5,,1
-2023-10-11,Savanta ComRes,Scotland,Con,19.0,,1
-2023-10-11,Savanta ComRes,Scotland,LDem,6.0,,1
-2023-10-11,Savanta ComRes,Scotland,Lab,35.0,,1
-2023-10-11,Savanta ComRes,Scotland,SNP,35.0,,1
+2023-10-11,Savanta,Scotland,Con,19.0,,2
+2023-10-11,Savanta,Scotland,LDem,5.7,,2
+2023-10-11,Savanta,Scotland,Lab,35.0,,2
+2023-10-11,Savanta,Scotland,SNP,35.3,,2
 2023-10-11,YouGov,Overall,Con,24.0,,1
 2023-10-11,YouGov,Overall,Grn,6.0,,1
 2023-10-11,YouGov,Overall,LDem,9.0,,1
@@ -35450,16 +35337,11 @@ date,pollster,sample,option,value,base,n_merged
 2023-11-25,Savanta,Overall,LDem,12.0,,1
 2023-11-25,Savanta,Overall,Lab,44.0,,1
 2023-11-25,Savanta,Overall,Ref,7.0,,1
-2023-11-26,Ipsos,Scotland,Con,15.5,,1
-2023-11-26,Ipsos,Scotland,Grn,4.0,,1
-2023-11-26,Ipsos,Scotland,LDem,6.5,,1
-2023-11-26,Ipsos,Scotland,Lab,29.5,,1
-2023-11-26,Ipsos,Scotland,SNP,39.5,,1
-2023-11-26,Ipsos-MORI,Scotland,Con,15.0,,1
-2023-11-26,Ipsos-MORI,Scotland,Grn,3.0,,1
-2023-11-26,Ipsos-MORI,Scotland,LDem,6.0,,1
-2023-11-26,Ipsos-MORI,Scotland,Lab,30.0,,1
-2023-11-26,Ipsos-MORI,Scotland,SNP,40.0,,1
+2023-11-26,Ipsos,Scotland,Con,15.3,,2
+2023-11-26,Ipsos,Scotland,Grn,3.7,,2
+2023-11-26,Ipsos,Scotland,LDem,6.3,,2
+2023-11-26,Ipsos,Scotland,Lab,29.7,,2
+2023-11-26,Ipsos,Scotland,SNP,39.7,,2
 2023-11-26,Redfield & Wilton,Overall,Con,25.0,,1
 2023-11-26,Redfield & Wilton,Overall,Grn,6.0,,1
 2023-11-26,Redfield & Wilton,Overall,LDem,11.0,,1
@@ -36235,16 +36117,11 @@ date,pollster,sample,option,value,base,n_merged
 2024-01-29,Redfield & Wilton,Overall,LDem,11.0,,1
 2024-01-29,Redfield & Wilton,Overall,Lab,45.0,,1
 2024-01-29,Redfield & Wilton,Overall,Ref,12.0,,1
-2024-01-31,Ipsos,Scotland,Con,15.0,,1
-2024-01-31,Ipsos,Scotland,Grn,5.0,,1
-2024-01-31,Ipsos,Scotland,LDem,6.0,,1
-2024-01-31,Ipsos,Scotland,Lab,32.0,,1
-2024-01-31,Ipsos,Scotland,SNP,38.0,,1
-2024-01-31,Ipsos-MORI,Scotland,Con,14.0,,1
-2024-01-31,Ipsos-MORI,Scotland,Grn,4.0,,1
-2024-01-31,Ipsos-MORI,Scotland,LDem,6.0,,1
-2024-01-31,Ipsos-MORI,Scotland,Lab,32.0,,1
-2024-01-31,Ipsos-MORI,Scotland,SNP,39.0,,1
+2024-01-31,Ipsos,Scotland,Con,14.5,,2
+2024-01-31,Ipsos,Scotland,Grn,4.5,,2
+2024-01-31,Ipsos,Scotland,LDem,6.0,,2
+2024-01-31,Ipsos,Scotland,Lab,32.0,,2
+2024-01-31,Ipsos,Scotland,SNP,38.5,,2
 2024-01-31,Survation,Overall,Con,27.0,,1
 2024-01-31,Survation,Overall,Grn,3.0,,1
 2024-01-31,Survation,Overall,LDem,11.0,,1
@@ -37821,10 +37698,10 @@ date,pollster,sample,option,value,base,n_merged
 2024-05-08,Ipsos,Overall,LDem,11.0,,1
 2024-05-08,Ipsos,Overall,Lab,41.0,,1
 2024-05-08,Ipsos,Overall,Ref,9.0,,1
-2024-05-08,Savanta ComRes,Scotland,Con,17.0,,1
-2024-05-08,Savanta ComRes,Scotland,LDem,7.0,,1
-2024-05-08,Savanta ComRes,Scotland,Lab,37.0,,1
-2024-05-08,Savanta ComRes,Scotland,SNP,33.0,,1
+2024-05-08,Savanta,Scotland,Con,17.0,,1
+2024-05-08,Savanta,Scotland,LDem,7.0,,1
+2024-05-08,Savanta,Scotland,Lab,37.0,,1
+2024-05-08,Savanta,Scotland,SNP,33.0,,1
 2024-05-08,Techne,Overall,Con,21.0,,1
 2024-05-08,Techne,Overall,Grn,6.0,,1
 2024-05-08,Techne,Overall,LDem,11.0,,1
@@ -38243,10 +38120,10 @@ date,pollster,sample,option,value,base,n_merged
 2024-05-28,BMG Research,Overall,LDem,9.0,,1
 2024-05-28,BMG Research,Overall,Lab,43.0,,1
 2024-05-28,BMG Research,Overall,Ref,11.0,,1
-2024-05-28,Savanta ComRes,Scotland,Con,17.0,,1
-2024-05-28,Savanta ComRes,Scotland,LDem,7.0,,1
-2024-05-28,Savanta ComRes,Scotland,Lab,37.0,,1
-2024-05-28,Savanta ComRes,Scotland,SNP,33.0,,1
+2024-05-28,Savanta,Scotland,Con,17.0,,1
+2024-05-28,Savanta,Scotland,LDem,7.0,,1
+2024-05-28,Savanta,Scotland,Lab,37.0,,1
+2024-05-28,Savanta,Scotland,SNP,33.0,,1
 2024-05-28,YouGov,18-34,Con,4.0,,1
 2024-05-28,YouGov,18-34,Grn,20.0,,1
 2024-05-28,YouGov,18-34,LDem,5.0,,1
@@ -38664,18 +38541,12 @@ date,pollster,sample,option,value,base,n_merged
 2024-06-09,B.E.N.M.A.,Midlands,LDem,7.0,,1
 2024-06-09,B.E.N.M.A.,Midlands,Lab,37.0,,1
 2024-06-09,B.E.N.M.A.,Midlands,Ref,22.0,,1
-2024-06-09,Ipsos,Scotland,Con,13.0,,1
-2024-06-09,Ipsos,Scotland,Grn,3.0,,1
-2024-06-09,Ipsos,Scotland,LDem,5.0,,1
-2024-06-09,Ipsos,Scotland,Lab,36.0,,1
-2024-06-09,Ipsos,Scotland,Ref,4.0,,1
-2024-06-09,Ipsos,Scotland,SNP,36.0,,1
-2024-06-09,Ipsos-MORI,Scotland,Con,13.0,,1
-2024-06-09,Ipsos-MORI,Scotland,Grn,3.0,,1
-2024-06-09,Ipsos-MORI,Scotland,LDem,5.0,,1
-2024-06-09,Ipsos-MORI,Scotland,Lab,36.0,,1
-2024-06-09,Ipsos-MORI,Scotland,Ref,4.0,,1
-2024-06-09,Ipsos-MORI,Scotland,SNP,36.0,,1
+2024-06-09,Ipsos,Scotland,Con,13.0,,2
+2024-06-09,Ipsos,Scotland,Grn,3.0,,2
+2024-06-09,Ipsos,Scotland,LDem,5.0,,2
+2024-06-09,Ipsos,Scotland,Lab,36.0,,2
+2024-06-09,Ipsos,Scotland,Ref,4.0,,2
+2024-06-09,Ipsos,Scotland,SNP,36.0,,2
 2024-06-09,JL Partners,Overall,Con,24.0,,1
 2024-06-09,JL Partners,Overall,Grn,5.0,,1
 2024-06-09,JL Partners,Overall,LDem,11.0,,1
@@ -38935,11 +38806,11 @@ date,pollster,sample,option,value,base,n_merged
 2024-06-15,Survation,Wales,Lab,42.0,,1
 2024-06-15,Survation,Wales,PC,12.0,,1
 2024-06-15,Survation,Wales,Ref,13.0,,1
-2024-06-15,YouGov (MRP),Overall,Con,22.0,,1
-2024-06-15,YouGov (MRP),Overall,Grn,7.0,,1
-2024-06-15,YouGov (MRP),Overall,LDem,12.0,,1
-2024-06-15,YouGov (MRP),Overall,Lab,39.0,,1
-2024-06-15,YouGov (MRP),Overall,Ref,15.0,,1
+2024-06-15,YouGov,Overall,Con,22.0,,1
+2024-06-15,YouGov,Overall,Grn,7.0,,1
+2024-06-15,YouGov,Overall,LDem,12.0,,1
+2024-06-15,YouGov,Overall,Lab,39.0,,1
+2024-06-15,YouGov,Overall,Ref,15.0,,1
 2024-06-16,Redfield & Wilton,Overall,Con,18.0,,1
 2024-06-16,Redfield & Wilton,Overall,Grn,5.0,,1
 2024-06-16,Redfield & Wilton,Overall,LDem,12.0,,1
@@ -38975,12 +38846,12 @@ date,pollster,sample,option,value,base,n_merged
 2024-06-18,People Polling,Overall,LDem,12.0,,1
 2024-06-18,People Polling,Overall,Lab,35.0,,1
 2024-06-18,People Polling,Overall,Ref,24.0,,1
-2024-06-18,Savanta ComRes,Scotland,Con,13.0,,1
-2024-06-18,Savanta ComRes,Scotland,Grn,6.0,,1
-2024-06-18,Savanta ComRes,Scotland,LDem,7.0,,1
-2024-06-18,Savanta ComRes,Scotland,Lab,36.0,,1
-2024-06-18,Savanta ComRes,Scotland,Ref,11.0,,1
-2024-06-18,Savanta ComRes,Scotland,SNP,32.0,,1
+2024-06-18,Savanta,Scotland,Con,13.0,,1
+2024-06-18,Savanta,Scotland,Grn,6.0,,1
+2024-06-18,Savanta,Scotland,LDem,7.0,,1
+2024-06-18,Savanta,Scotland,Lab,36.0,,1
+2024-06-18,Savanta,Scotland,Ref,11.0,,1
+2024-06-18,Savanta,Scotland,SNP,32.0,,1
 2024-06-18,Survation,Overall,Con,20.0,,1
 2024-06-18,Survation,Overall,Grn,6.0,,1
 2024-06-18,Survation,Overall,LDem,12.0,,1
@@ -39212,29 +39083,29 @@ date,pollster,sample,option,value,base,n_merged
 2024-06-24,Savanta,Overall,LDem,10.0,,1
 2024-06-24,Savanta,Overall,Lab,42.0,,1
 2024-06-24,Savanta,Overall,Ref,14.0,,1
-2024-06-24,Survation (MRP),Overall,Con,23.0,,1
-2024-06-24,Survation (MRP),Overall,Grn,5.0,,1
-2024-06-24,Survation (MRP),Overall,LDem,11.0,,1
-2024-06-24,Survation (MRP),Overall,Lab,42.0,,1
-2024-06-24,Survation (MRP),Overall,Ref,11.0,,1
-2024-06-24,Survation (MRP),Scotland,Con,14.0,,1
-2024-06-24,Survation (MRP),Scotland,Grn,3.0,,1
-2024-06-24,Survation (MRP),Scotland,LDem,8.0,,1
-2024-06-24,Survation (MRP),Scotland,Lab,37.0,,1
-2024-06-24,Survation (MRP),Scotland,Ref,4.0,,1
-2024-06-24,Survation (MRP),Scotland,SNP,30.0,,1
-2024-06-24,Survation (MRP),Wales,Con,18.0,,1
-2024-06-24,Survation (MRP),Wales,Grn,3.0,,1
-2024-06-24,Survation (MRP),Wales,LDem,5.0,,1
-2024-06-24,Survation (MRP),Wales,Lab,43.0,,1
-2024-06-24,Survation (MRP),Wales,PC,14.0,,1
-2024-06-24,Survation (MRP),Wales,Ref,13.0,,1
-2024-06-25,Savanta ComRes,Scotland,Con,13.0,,1
-2024-06-25,Savanta ComRes,Scotland,Grn,4.0,,1
-2024-06-25,Savanta ComRes,Scotland,LDem,8.0,,1
-2024-06-25,Savanta ComRes,Scotland,Lab,35.0,,1
-2024-06-25,Savanta ComRes,Scotland,Ref,8.0,,1
-2024-06-25,Savanta ComRes,Scotland,SNP,31.0,,1
+2024-06-24,Survation,Overall,Con,23.0,,1
+2024-06-24,Survation,Overall,Grn,5.0,,1
+2024-06-24,Survation,Overall,LDem,11.0,,1
+2024-06-24,Survation,Overall,Lab,42.0,,1
+2024-06-24,Survation,Overall,Ref,11.0,,1
+2024-06-24,Survation,Scotland,Con,14.0,,1
+2024-06-24,Survation,Scotland,Grn,3.0,,1
+2024-06-24,Survation,Scotland,LDem,8.0,,1
+2024-06-24,Survation,Scotland,Lab,37.0,,1
+2024-06-24,Survation,Scotland,Ref,4.0,,1
+2024-06-24,Survation,Scotland,SNP,30.0,,1
+2024-06-24,Survation,Wales,Con,18.0,,1
+2024-06-24,Survation,Wales,Grn,3.0,,1
+2024-06-24,Survation,Wales,LDem,5.0,,1
+2024-06-24,Survation,Wales,Lab,43.0,,1
+2024-06-24,Survation,Wales,PC,14.0,,1
+2024-06-24,Survation,Wales,Ref,13.0,,1
+2024-06-25,Savanta,Scotland,Con,13.0,,1
+2024-06-25,Savanta,Scotland,Grn,4.0,,1
+2024-06-25,Savanta,Scotland,LDem,8.0,,1
+2024-06-25,Savanta,Scotland,Lab,35.0,,1
+2024-06-25,Savanta,Scotland,Ref,8.0,,1
+2024-06-25,Savanta,Scotland,SNP,31.0,,1
 2024-06-25,Survation,Overall,Con,18.0,,1
 2024-06-25,Survation,Overall,Grn,5.0,,1
 2024-06-25,Survation,Overall,LDem,12.0,,1
@@ -39495,12 +39366,12 @@ date,pollster,sample,option,value,base,n_merged
 2024-07-02,Savanta,Overall,LDem,10.0,,1
 2024-07-02,Savanta,Overall,Lab,39.0,,1
 2024-07-02,Savanta,Overall,Ref,17.0,,1
-2024-07-02,Savanta ComRes,Scotland,Con,15.0,,1
-2024-07-02,Savanta ComRes,Scotland,Grn,3.0,,1
-2024-07-02,Savanta ComRes,Scotland,LDem,9.0,,1
-2024-07-02,Savanta ComRes,Scotland,Lab,31.0,,1
-2024-07-02,Savanta ComRes,Scotland,Ref,6.0,,1
-2024-07-02,Savanta ComRes,Scotland,SNP,34.0,,1
+2024-07-02,Savanta,Scotland,Con,15.0,,1
+2024-07-02,Savanta,Scotland,Grn,3.0,,1
+2024-07-02,Savanta,Scotland,LDem,9.0,,1
+2024-07-02,Savanta,Scotland,Lab,31.0,,1
+2024-07-02,Savanta,Scotland,Ref,6.0,,1
+2024-07-02,Savanta,Scotland,SNP,34.0,,1
 2024-07-02,Survation,Overall,Con,18.0,,1
 2024-07-02,Survation,Overall,Grn,7.0,,1
 2024-07-02,Survation,Overall,LDem,11.0,,1
@@ -40398,18 +40269,12 @@ date,pollster,sample,option,value,base,n_merged
 2024-12-23,Deltapoll,Southern England,LDem,20.0,,1
 2024-12-23,Deltapoll,Southern England,Lab,23.0,,1
 2024-12-23,Deltapoll,Southern England,Ref,20.0,,1
-2024-12-24,Find Out Now,Scotland,Con,14.0,,1
-2024-12-24,Find Out Now,Scotland,Grn,6.0,,1
-2024-12-24,Find Out Now,Scotland,LDem,9.0,,1
-2024-12-24,Find Out Now,Scotland,Lab,20.0,,1
-2024-12-24,Find Out Now,Scotland,Ref,15.0,,1
-2024-12-24,Find Out Now,Scotland,SNP,34.0,,1
-2024-12-24,FindOutNow,Scotland,Con,14.0,,1
-2024-12-24,FindOutNow,Scotland,Grn,6.0,,1
-2024-12-24,FindOutNow,Scotland,LDem,9.0,,1
-2024-12-24,FindOutNow,Scotland,Lab,20.0,,1
-2024-12-24,FindOutNow,Scotland,Ref,15.0,,1
-2024-12-24,FindOutNow,Scotland,SNP,34.0,,1
+2024-12-24,Find Out Now,Scotland,Con,14.0,,2
+2024-12-24,Find Out Now,Scotland,Grn,6.0,,2
+2024-12-24,Find Out Now,Scotland,LDem,9.0,,2
+2024-12-24,Find Out Now,Scotland,Lab,20.0,,2
+2024-12-24,Find Out Now,Scotland,Ref,15.0,,2
+2024-12-24,Find Out Now,Scotland,SNP,34.0,,2
 2024-12-30,B.E.N.M.A.,London,Con,22.0,,1
 2024-12-30,B.E.N.M.A.,London,Grn,9.0,,1
 2024-12-30,B.E.N.M.A.,London,LDem,11.0,,1
@@ -40577,18 +40442,12 @@ date,pollster,sample,option,value,base,n_merged
 2025-01-19,YouGov,Overall,LDem,14.0,,1
 2025-01-19,YouGov,Overall,Lab,26.0,,1
 2025-01-19,YouGov,Overall,Ref,24.0,,1
-2025-01-20,Find Out Now,Scotland,Con,12.0,,1
-2025-01-20,Find Out Now,Scotland,Grn,7.0,,1
-2025-01-20,Find Out Now,Scotland,LDem,10.0,,1
-2025-01-20,Find Out Now,Scotland,Lab,18.0,,1
-2025-01-20,Find Out Now,Scotland,Ref,17.0,,1
-2025-01-20,Find Out Now,Scotland,SNP,31.0,,1
-2025-01-20,FindOutNow,Scotland,Con,12.0,,1
-2025-01-20,FindOutNow,Scotland,Grn,7.0,,1
-2025-01-20,FindOutNow,Scotland,LDem,10.0,,1
-2025-01-20,FindOutNow,Scotland,Lab,18.0,,1
-2025-01-20,FindOutNow,Scotland,Ref,17.0,,1
-2025-01-20,FindOutNow,Scotland,SNP,31.0,,1
+2025-01-20,Find Out Now,Scotland,Con,12.0,,2
+2025-01-20,Find Out Now,Scotland,Grn,7.0,,2
+2025-01-20,Find Out Now,Scotland,LDem,10.0,,2
+2025-01-20,Find Out Now,Scotland,Lab,18.0,,2
+2025-01-20,Find Out Now,Scotland,Ref,17.0,,2
+2025-01-20,Find Out Now,Scotland,SNP,31.0,,2
 2025-01-20,YouGov,18-34,Con,7.0,,1
 2025-01-20,YouGov,18-34,Grn,19.0,,1
 2025-01-20,YouGov,18-34,LDem,14.0,,1
@@ -43115,18 +42974,12 @@ date,pollster,sample,option,value,base,n_merged
 2025-06-17,Find Out Now,Overall,LDem,13.0,,1
 2025-06-17,Find Out Now,Overall,Lab,22.0,,1
 2025-06-17,Find Out Now,Overall,Ref,31.0,,1
-2025-06-18,Ipsos,Scotland,Con,10.0,,1
-2025-06-18,Ipsos,Scotland,Grn,10.0,,1
-2025-06-18,Ipsos,Scotland,LDem,9.0,,1
-2025-06-18,Ipsos,Scotland,Lab,22.0,,1
-2025-06-18,Ipsos,Scotland,Ref,16.0,,1
-2025-06-18,Ipsos,Scotland,SNP,31.0,,1
-2025-06-18,Ipsos-MORI,Scotland,Con,10.0,,1
-2025-06-18,Ipsos-MORI,Scotland,Grn,10.0,,1
-2025-06-18,Ipsos-MORI,Scotland,LDem,9.0,,1
-2025-06-18,Ipsos-MORI,Scotland,Lab,22.0,,1
-2025-06-18,Ipsos-MORI,Scotland,Ref,16.0,,1
-2025-06-18,Ipsos-MORI,Scotland,SNP,31.0,,1
+2025-06-18,Ipsos,Scotland,Con,10.0,,2
+2025-06-18,Ipsos,Scotland,Grn,10.0,,2
+2025-06-18,Ipsos,Scotland,LDem,9.0,,2
+2025-06-18,Ipsos,Scotland,Lab,22.0,,2
+2025-06-18,Ipsos,Scotland,Ref,16.0,,2
+2025-06-18,Ipsos,Scotland,SNP,31.0,,2
 2025-06-18,YouGov,Overall,Con,18.0,,1
 2025-06-18,YouGov,Overall,Grn,11.0,,1
 2025-06-18,YouGov,Overall,LDem,15.0,,1
@@ -44683,18 +44536,12 @@ date,pollster,sample,option,value,base,n_merged
 2025-09-20,More in Common,Wales,Oth,0.0,,2
 2025-09-20,More in Common,Wales,PC,9.8,,2
 2025-09-20,More in Common,Wales,Ref,32.7,,2
-2025-09-21,Find Out Now,Scotland,Con,10.0,,1
-2025-09-21,Find Out Now,Scotland,Grn,6.0,,1
-2025-09-21,Find Out Now,Scotland,LDem,9.0,,1
-2025-09-21,Find Out Now,Scotland,Lab,15.0,,1
-2025-09-21,Find Out Now,Scotland,Ref,23.0,,1
-2025-09-21,Find Out Now,Scotland,SNP,30.0,,1
-2025-09-21,FindOutNow,Scotland,Con,10.0,,1
-2025-09-21,FindOutNow,Scotland,Grn,6.0,,1
-2025-09-21,FindOutNow,Scotland,LDem,9.0,,1
-2025-09-21,FindOutNow,Scotland,Lab,15.0,,1
-2025-09-21,FindOutNow,Scotland,Ref,23.0,,1
-2025-09-21,FindOutNow,Scotland,SNP,30.0,,1
+2025-09-21,Find Out Now,Scotland,Con,10.0,,2
+2025-09-21,Find Out Now,Scotland,Grn,6.0,,2
+2025-09-21,Find Out Now,Scotland,LDem,9.0,,2
+2025-09-21,Find Out Now,Scotland,Lab,15.0,,2
+2025-09-21,Find Out Now,Scotland,Ref,23.0,,2
+2025-09-21,Find Out Now,Scotland,SNP,30.0,,2
 2025-09-22,YouGov,18-34,Con,5.0,,1
 2025-09-22,YouGov,18-34,Grn,27.0,,1
 2025-09-22,YouGov,18-34,LDem,21.0,,1
@@ -46516,12 +46363,12 @@ date,pollster,sample,option,value,base,n_merged
 2025-12-03,Find Out Now,Overall,LDem,11.0,,1
 2025-12-03,Find Out Now,Overall,Lab,14.0,,1
 2025-12-03,Find Out Now,Overall,Ref,31.0,,1
-2025-12-03,Ipsos-MORI,Scotland,Con,11.0,,1
-2025-12-03,Ipsos-MORI,Scotland,Grn,11.0,,1
-2025-12-03,Ipsos-MORI,Scotland,LDem,8.0,,1
-2025-12-03,Ipsos-MORI,Scotland,Lab,17.0,,1
-2025-12-03,Ipsos-MORI,Scotland,Ref,20.0,,1
-2025-12-03,Ipsos-MORI,Scotland,SNP,33.0,,1
+2025-12-03,Ipsos,Scotland,Con,11.0,,1
+2025-12-03,Ipsos,Scotland,Grn,11.0,,1
+2025-12-03,Ipsos,Scotland,LDem,8.0,,1
+2025-12-03,Ipsos,Scotland,Lab,17.0,,1
+2025-12-03,Ipsos,Scotland,Ref,20.0,,1
+2025-12-03,Ipsos,Scotland,SNP,33.0,,1
 2025-12-06,More in Common,18-34,Con,19.4,,2
 2025-12-06,More in Common,18-34,Grn,24.0,,2
 2025-12-06,More in Common,18-34,LDem,9.4,,2
@@ -46726,12 +46573,12 @@ date,pollster,sample,option,value,base,n_merged
 2025-12-17,Find Out Now,Overall,LDem,11.0,,1
 2025-12-17,Find Out Now,Overall,Lab,14.0,,1
 2025-12-17,Find Out Now,Overall,Ref,33.0,,1
-2025-12-19,FindOutNow,Scotland,Con,10.0,,1
-2025-12-19,FindOutNow,Scotland,Grn,10.0,,1
-2025-12-19,FindOutNow,Scotland,LDem,8.0,,1
-2025-12-19,FindOutNow,Scotland,Lab,13.0,,1
-2025-12-19,FindOutNow,Scotland,Ref,24.0,,1
-2025-12-19,FindOutNow,Scotland,SNP,32.0,,1
+2025-12-19,Find Out Now,Scotland,Con,10.0,,1
+2025-12-19,Find Out Now,Scotland,Grn,10.0,,1
+2025-12-19,Find Out Now,Scotland,LDem,8.0,,1
+2025-12-19,Find Out Now,Scotland,Lab,13.0,,1
+2025-12-19,Find Out Now,Scotland,Ref,24.0,,1
+2025-12-19,Find Out Now,Scotland,SNP,32.0,,1
 2025-12-21,More in Common,18-34,Con,22.1,,2
 2025-12-21,More in Common,18-34,Grn,18.9,,2
 2025-12-21,More in Common,18-34,LDem,10.1,,2
@@ -48336,18 +48183,12 @@ date,pollster,sample,option,value,base,n_merged
 2026-02-18,YouGov,Scotland,Lab,14.0,,1
 2026-02-18,YouGov,Scotland,Ref,21.0,,1
 2026-02-18,YouGov,Scotland,SNP,32.0,,1
-2026-02-19,Find Out Now,Scotland,Con,8.0,,1
-2026-02-19,Find Out Now,Scotland,Grn,10.0,,1
-2026-02-19,Find Out Now,Scotland,LDem,10.0,,1
-2026-02-19,Find Out Now,Scotland,Lab,14.0,,1
-2026-02-19,Find Out Now,Scotland,Ref,23.0,,1
-2026-02-19,Find Out Now,Scotland,SNP,31.0,,1
-2026-02-19,FindOutNow,Scotland,Con,8.0,,1
-2026-02-19,FindOutNow,Scotland,Grn,10.0,,1
-2026-02-19,FindOutNow,Scotland,LDem,10.0,,1
-2026-02-19,FindOutNow,Scotland,Lab,14.0,,1
-2026-02-19,FindOutNow,Scotland,Ref,23.0,,1
-2026-02-19,FindOutNow,Scotland,SNP,31.0,,1
+2026-02-19,Find Out Now,Scotland,Con,8.0,,2
+2026-02-19,Find Out Now,Scotland,Grn,10.0,,2
+2026-02-19,Find Out Now,Scotland,LDem,10.0,,2
+2026-02-19,Find Out Now,Scotland,Lab,14.0,,2
+2026-02-19,Find Out Now,Scotland,Ref,23.0,,2
+2026-02-19,Find Out Now,Scotland,SNP,31.0,,2
 2026-02-22,YouGov,Overall,Con,18.0,,1
 2026-02-22,YouGov,Overall,Grn,17.0,,1
 2026-02-22,YouGov,Overall,LDem,14.0,,1
@@ -48415,18 +48256,12 @@ date,pollster,sample,option,value,base,n_merged
 2026-02-25,Find Out Now,Overall,LDem,12.0,,1
 2026-02-25,Find Out Now,Overall,Lab,15.0,,1
 2026-02-25,Find Out Now,Overall,Ref,26.0,,1
-2026-02-26,Ipsos,Scotland,Con,10.0,,1
-2026-02-26,Ipsos,Scotland,Grn,8.0,,1
-2026-02-26,Ipsos,Scotland,LDem,10.0,,1
-2026-02-26,Ipsos,Scotland,Lab,21.0,,1
-2026-02-26,Ipsos,Scotland,Ref,17.0,,1
-2026-02-26,Ipsos,Scotland,SNP,33.0,,1
-2026-02-26,Ipsos-MORI,Scotland,Con,10.0,,1
-2026-02-26,Ipsos-MORI,Scotland,Grn,8.0,,1
-2026-02-26,Ipsos-MORI,Scotland,LDem,10.0,,1
-2026-02-26,Ipsos-MORI,Scotland,Lab,21.0,,1
-2026-02-26,Ipsos-MORI,Scotland,Ref,17.0,,1
-2026-02-26,Ipsos-MORI,Scotland,SNP,33.0,,1
+2026-02-26,Ipsos,Scotland,Con,10.0,,2
+2026-02-26,Ipsos,Scotland,Grn,8.0,,2
+2026-02-26,Ipsos,Scotland,LDem,10.0,,2
+2026-02-26,Ipsos,Scotland,Lab,21.0,,2
+2026-02-26,Ipsos,Scotland,Ref,17.0,,2
+2026-02-26,Ipsos,Scotland,SNP,33.0,,2
 2026-02-27,Opinium,Overall,Con,18.0,,1
 2026-02-27,Opinium,Overall,Grn,13.0,,1
 2026-02-27,Opinium,Overall,LDem,12.0,,1
@@ -49093,18 +48928,12 @@ date,pollster,sample,option,value,base,n_merged
 2026-03-30,YouGov,Wales,Lab,19.0,,1
 2026-03-30,YouGov,Wales,PC,29.0,,1
 2026-03-30,YouGov,Wales,Ref,24.0,,1
-2026-03-31,Ipsos,Scotland,Con,11.0,,1
-2026-03-31,Ipsos,Scotland,Grn,9.0,,1
-2026-03-31,Ipsos,Scotland,LDem,8.0,,1
-2026-03-31,Ipsos,Scotland,Lab,15.0,,1
-2026-03-31,Ipsos,Scotland,Ref,18.0,,1
-2026-03-31,Ipsos,Scotland,SNP,37.0,,1
-2026-03-31,Ipsos-MORI,Scotland,Con,11.0,,1
-2026-03-31,Ipsos-MORI,Scotland,Grn,9.0,,1
-2026-03-31,Ipsos-MORI,Scotland,LDem,8.0,,1
-2026-03-31,Ipsos-MORI,Scotland,Lab,15.0,,1
-2026-03-31,Ipsos-MORI,Scotland,Ref,18.0,,1
-2026-03-31,Ipsos-MORI,Scotland,SNP,37.0,,1
+2026-03-31,Ipsos,Scotland,Con,11.0,,2
+2026-03-31,Ipsos,Scotland,Grn,9.0,,2
+2026-03-31,Ipsos,Scotland,LDem,8.0,,2
+2026-03-31,Ipsos,Scotland,Lab,15.0,,2
+2026-03-31,Ipsos,Scotland,Ref,18.0,,2
+2026-03-31,Ipsos,Scotland,SNP,37.0,,2
 2026-04-01,Find Out Now,18-34,Con,8.0,,1
 2026-04-01,Find Out Now,18-34,Grn,42.0,,1
 2026-04-01,Find Out Now,18-34,LDem,9.0,,1
@@ -49509,11 +49338,11 @@ date,pollster,sample,option,value,base,n_merged
 2026-04-27,B.E.N.M.A.,Wales,Lab,14.0,,1
 2026-04-27,B.E.N.M.A.,Wales,PC,31.0,,1
 2026-04-27,B.E.N.M.A.,Wales,Ref,27.0,,1
-2026-04-27,Lord Ashcroft Polls,Overall,Con,20.0,,1
-2026-04-27,Lord Ashcroft Polls,Overall,Grn,20.0,,1
-2026-04-27,Lord Ashcroft Polls,Overall,LDem,11.0,,1
-2026-04-27,Lord Ashcroft Polls,Overall,Lab,18.0,,1
-2026-04-27,Lord Ashcroft Polls,Overall,Ref,21.0,,1
+2026-04-27,Lord Ashcroft,Overall,Con,20.0,,1
+2026-04-27,Lord Ashcroft,Overall,Grn,20.0,,1
+2026-04-27,Lord Ashcroft,Overall,LDem,11.0,,1
+2026-04-27,Lord Ashcroft,Overall,Lab,18.0,,1
+2026-04-27,Lord Ashcroft,Overall,Ref,21.0,,1
 2026-04-27,More in Common,Overall,Con,21.0,,1
 2026-04-27,More in Common,Overall,Grn,13.0,,1
 2026-04-27,More in Common,Overall,LDem,11.0,,1
@@ -49860,11 +49689,11 @@ date,pollster,sample,option,value,base,n_merged
 2026-05-25,More in Common,Overall,LDem,12.0,,1
 2026-05-25,More in Common,Overall,Lab,20.0,,1
 2026-05-25,More in Common,Overall,Ref,30.0,,1
-2026-05-26,Lord Ashcroft Polls,Overall,Con,21.0,,1
-2026-05-26,Lord Ashcroft Polls,Overall,Grn,18.0,,1
-2026-05-26,Lord Ashcroft Polls,Overall,LDem,11.0,,1
-2026-05-26,Lord Ashcroft Polls,Overall,Lab,19.0,,1
-2026-05-26,Lord Ashcroft Polls,Overall,Ref,21.0,,1
+2026-05-26,Lord Ashcroft,Overall,Con,21.0,,1
+2026-05-26,Lord Ashcroft,Overall,Grn,18.0,,1
+2026-05-26,Lord Ashcroft,Overall,LDem,11.0,,1
+2026-05-26,Lord Ashcroft,Overall,Lab,19.0,,1
+2026-05-26,Lord Ashcroft,Overall,Ref,21.0,,1
 2026-05-26,YouGov,18-34,Con,8.0,,1
 2026-05-26,YouGov,18-34,Grn,37.0,,1
 2026-05-26,YouGov,18-34,LDem,16.0,,1
@@ -51802,16 +51631,16 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-15,B.E.N.M.A.,London,Oth,2.0,,1
 2026-08-15,B.E.N.M.A.,London,Ref,13.0,,1
 2026-08-15,B.E.N.M.A.,London,Rtr,1.0,,1
-2026-08-17,Deltapoll [ 9 ],Overall,Con,21.0,,1
-2026-08-17,Deltapoll [ 9 ],Overall,Grn,8.0,,1
-2026-08-17,Deltapoll [ 9 ],Overall,LDem,8.0,,1
-2026-08-17,Deltapoll [ 9 ],Overall,Lab,29.0,,1
-2026-08-17,Deltapoll [ 9 ],Overall,Ref,27.0,,1
-2026-08-17,More in Common [ 10 ],Overall,Con,22.0,,1
-2026-08-17,More in Common [ 10 ],Overall,Grn,9.0,,1
-2026-08-17,More in Common [ 10 ],Overall,LDem,11.0,,1
-2026-08-17,More in Common [ 10 ],Overall,Lab,27.0,,1
-2026-08-17,More in Common [ 10 ],Overall,Ref,25.0,,1
+2026-08-17,Deltapoll,Overall,Con,21.0,,1
+2026-08-17,Deltapoll,Overall,Grn,8.0,,1
+2026-08-17,Deltapoll,Overall,LDem,8.0,,1
+2026-08-17,Deltapoll,Overall,Lab,29.0,,1
+2026-08-17,Deltapoll,Overall,Ref,27.0,,1
+2026-08-17,More in Common,Overall,Con,22.0,,1
+2026-08-17,More in Common,Overall,Grn,9.0,,1
+2026-08-17,More in Common,Overall,LDem,11.0,,1
+2026-08-17,More in Common,Overall,Lab,27.0,,1
+2026-08-17,More in Common,Overall,Ref,25.0,,1
 2026-08-17,YouGov,London,Con,19.0,,1
 2026-08-17,YouGov,London,Grn,20.0,,1
 2026-08-17,YouGov,London,LDem,11.0,,1
@@ -51881,6 +51710,11 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-18,Survation,Northern England,Ref,27.0,,1
 2026-08-18,Survation,Northern England,Rtr,1.0,,1
 2026-08-18,Survation,Northern Ireland,Oth,95.0,,1
+2026-08-18,Survation,Overall,Con,18.0,,1
+2026-08-18,Survation,Overall,Grn,10.0,,1
+2026-08-18,Survation,Overall,LDem,10.0,,1
+2026-08-18,Survation,Overall,Lab,26.0,,1
+2026-08-18,Survation,Overall,Ref,26.0,,1
 2026-08-18,Survation,Scotland,Con,9.0,,1
 2026-08-18,Survation,Scotland,Grn,7.0,,1
 2026-08-18,Survation,Scotland,LDem,7.0,,1
@@ -51902,11 +51736,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-18,Survation,Wales,PC,21.7,,1
 2026-08-18,Survation,Wales,Ref,21.7,,1
 2026-08-18,Survation,Wales,Rtr,1.0,,1
-2026-08-18,Survation [ 7 ],Overall,Con,18.0,,1
-2026-08-18,Survation [ 7 ],Overall,Grn,10.0,,1
-2026-08-18,Survation [ 7 ],Overall,LDem,10.0,,1
-2026-08-18,Survation [ 7 ],Overall,Lab,26.0,,1
-2026-08-18,Survation [ 7 ],Overall,Ref,26.0,,1
 2026-08-19,Find Out Now,18-34,Con,5.0,,1
 2026-08-19,Find Out Now,18-34,Grn,28.0,,1
 2026-08-19,Find Out Now,18-34,LDem,10.0,,1
@@ -51942,6 +51771,11 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-19,Find Out Now,Northern England,LDem,8.0,,1
 2026-08-19,Find Out Now,Northern England,Lab,30.0,,1
 2026-08-19,Find Out Now,Northern England,Ref,25.7,,1
+2026-08-19,Find Out Now,Overall,Con,18.0,,1
+2026-08-19,Find Out Now,Overall,Grn,14.0,,1
+2026-08-19,Find Out Now,Overall,LDem,11.0,,1
+2026-08-19,Find Out Now,Overall,Lab,23.0,,1
+2026-08-19,Find Out Now,Overall,Ref,23.0,,1
 2026-08-19,Find Out Now,Scotland,Con,14.0,,1
 2026-08-19,Find Out Now,Scotland,Grn,9.0,,1
 2026-08-19,Find Out Now,Scotland,LDem,7.0,,1
@@ -51959,11 +51793,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-19,Find Out Now,Wales,Lab,14.0,,1
 2026-08-19,Find Out Now,Wales,PC,26.0,,1
 2026-08-19,Find Out Now,Wales,Ref,28.0,,1
-2026-08-19,Find Out Now [ 6 ],Overall,Con,18.0,,1
-2026-08-19,Find Out Now [ 6 ],Overall,Grn,14.0,,1
-2026-08-19,Find Out Now [ 6 ],Overall,LDem,11.0,,1
-2026-08-19,Find Out Now [ 6 ],Overall,Lab,23.0,,1
-2026-08-19,Find Out Now [ 6 ],Overall,Ref,23.0,,1
 2026-08-20,B.E.N.M.A.,Scotland,Con,11.0,,1
 2026-08-20,B.E.N.M.A.,Scotland,Grn,5.0,,1
 2026-08-20,B.E.N.M.A.,Scotland,LDem,8.0,,1
@@ -51978,16 +51807,16 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-20,B.E.N.M.A.,Wales,PC,25.0,,1
 2026-08-20,B.E.N.M.A.,Wales,Ref,21.0,,1
 2026-08-20,B.E.N.M.A.,Wales,Rtr,1.0,,1
-2026-08-23,More in Common [ 5 ],Overall,Con,22.0,,1
-2026-08-23,More in Common [ 5 ],Overall,Grn,9.0,,1
-2026-08-23,More in Common [ 5 ],Overall,LDem,10.0,,1
-2026-08-23,More in Common [ 5 ],Overall,Lab,27.0,,1
-2026-08-23,More in Common [ 5 ],Overall,Ref,23.0,,1
-2026-08-24,Deltapoll [ 4 ],Overall,Con,20.0,,1
-2026-08-24,Deltapoll [ 4 ],Overall,Grn,8.0,,1
-2026-08-24,Deltapoll [ 4 ],Overall,LDem,8.0,,1
-2026-08-24,Deltapoll [ 4 ],Overall,Lab,30.0,,1
-2026-08-24,Deltapoll [ 4 ],Overall,Ref,27.0,,1
+2026-08-23,More in Common,Overall,Con,22.0,,1
+2026-08-23,More in Common,Overall,Grn,9.0,,1
+2026-08-23,More in Common,Overall,LDem,10.0,,1
+2026-08-23,More in Common,Overall,Lab,27.0,,1
+2026-08-23,More in Common,Overall,Ref,23.0,,1
+2026-08-24,Deltapoll,Overall,Con,20.0,,1
+2026-08-24,Deltapoll,Overall,Grn,8.0,,1
+2026-08-24,Deltapoll,Overall,LDem,8.0,,1
+2026-08-24,Deltapoll,Overall,Lab,30.0,,1
+2026-08-24,Deltapoll,Overall,Ref,27.0,,1
 2026-08-24,Survation,Scotland,Con,11.0,,1
 2026-08-24,Survation,Scotland,Grn,5.0,,1
 2026-08-24,Survation,Scotland,LDem,8.0,,1
@@ -52000,11 +51829,11 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-24,YouGov,London,LDem,14.0,,1
 2026-08-24,YouGov,London,Lab,31.0,,1
 2026-08-24,YouGov,London,Ref,14.0,,1
-2026-08-24,YouGov [ 3 ],Overall,Con,20.0,,1
-2026-08-24,YouGov [ 3 ],Overall,Grn,13.0,,1
-2026-08-24,YouGov [ 3 ],Overall,LDem,13.0,,1
-2026-08-24,YouGov [ 3 ],Overall,Lab,22.0,,1
-2026-08-24,YouGov [ 3 ],Overall,Ref,23.0,,1
+2026-08-24,YouGov,Overall,Con,20.0,,1
+2026-08-24,YouGov,Overall,Grn,13.0,,1
+2026-08-24,YouGov,Overall,LDem,13.0,,1
+2026-08-24,YouGov,Overall,Lab,22.0,,1
+2026-08-24,YouGov,Overall,Ref,23.0,,1
 2026-08-26,Find Out Now,18-34,Con,10.0,,1
 2026-08-26,Find Out Now,18-34,Grn,32.0,,1
 2026-08-26,Find Out Now,18-34,LDem,13.0,,1
@@ -52697,21 +52526,16 @@ date,pollster,sample,option,value,base,n_merged
 2026-09-18,Opinium,Overall,LDem,10.0,,1
 2026-09-18,Opinium,Overall,Lab,27.0,,1
 2026-09-18,Opinium,Overall,Ref,24.0,,1
-2026-09-18,YouGov (MRP),Overall,Con,21.0,,1
-2026-09-18,YouGov (MRP),Overall,Grn,12.0,,1
-2026-09-18,YouGov (MRP),Overall,LDem,12.0,,1
-2026-09-18,YouGov (MRP),Overall,Lab,24.0,,1
-2026-09-18,YouGov (MRP),Overall,Ref,22.0,,1
-2026-09-21,More in Common,Overall,Con,23.0,,1
-2026-09-21,More in Common,Overall,Grn,8.0,,1
-2026-09-21,More in Common,Overall,LDem,11.0,,1
-2026-09-21,More in Common,Overall,Lab,26.0,,1
-2026-09-21,More in Common,Overall,Ref,22.0,,1
-2026-09-21,More in Common (MRP),Overall,Con,22.0,,1
-2026-09-21,More in Common (MRP),Overall,Grn,8.0,,1
-2026-09-21,More in Common (MRP),Overall,LDem,11.0,,1
-2026-09-21,More in Common (MRP),Overall,Lab,26.0,,1
-2026-09-21,More in Common (MRP),Overall,Ref,24.0,,1
+2026-09-18,YouGov,Overall,Con,21.0,,1
+2026-09-18,YouGov,Overall,Grn,12.0,,1
+2026-09-18,YouGov,Overall,LDem,12.0,,1
+2026-09-18,YouGov,Overall,Lab,24.0,,1
+2026-09-18,YouGov,Overall,Ref,22.0,,1
+2026-09-21,More in Common,Overall,Con,22.5,,2
+2026-09-21,More in Common,Overall,Grn,8.0,,2
+2026-09-21,More in Common,Overall,LDem,11.0,,2
+2026-09-21,More in Common,Overall,Lab,26.0,,2
+2026-09-21,More in Common,Overall,Ref,23.0,,2
 2026-09-21,YouGov,Overall,Con,21.0,,1
 2026-09-21,YouGov,Overall,Grn,14.0,,1
 2026-09-21,YouGov,Overall,LDem,12.0,,1
@@ -52821,11 +52645,11 @@ date,pollster,sample,option,value,base,n_merged
 2026-09-25,Opinium,Overall,LDem,10.0,,1
 2026-09-25,Opinium,Overall,Lab,28.0,,1
 2026-09-25,Opinium,Overall,Ref,24.0,,1
-2026-09-28,Lord Ashcroft Polls,Overall,Con,22.0,,1
-2026-09-28,Lord Ashcroft Polls,Overall,Grn,14.0,,1
-2026-09-28,Lord Ashcroft Polls,Overall,LDem,9.0,,1
-2026-09-28,Lord Ashcroft Polls,Overall,Lab,28.0,,1
-2026-09-28,Lord Ashcroft Polls,Overall,Ref,19.0,,1
+2026-09-28,Lord Ashcroft,Overall,Con,22.0,,1
+2026-09-28,Lord Ashcroft,Overall,Grn,14.0,,1
+2026-09-28,Lord Ashcroft,Overall,LDem,9.0,,1
+2026-09-28,Lord Ashcroft,Overall,Lab,28.0,,1
+2026-09-28,Lord Ashcroft,Overall,Ref,19.0,,1
 2026-09-28,YouGov,Overall,Con,19.0,,1
 2026-09-28,YouGov,Overall,Grn,11.0,,1
 2026-09-28,YouGov,Overall,LDem,12.0,,1
@@ -53074,11 +52898,11 @@ date,pollster,sample,option,value,base,n_merged
 2026-10-01,Opinium,Wales,Oth,7.0,,1
 2026-10-01,Opinium,Wales,PC,26.0,,1
 2026-10-01,Opinium,Wales,Ref,25.0,,1
-2026-10-02,Find Out Now/Electoral Calculus (MRP),Overall,Con,18.0,,1
-2026-10-02,Find Out Now/Electoral Calculus (MRP),Overall,Grn,9.0,,1
-2026-10-02,Find Out Now/Electoral Calculus (MRP),Overall,LDem,10.0,,1
-2026-10-02,Find Out Now/Electoral Calculus (MRP),Overall,Lab,28.0,,1
-2026-10-02,Find Out Now/Electoral Calculus (MRP),Overall,Ref,21.0,,1
+2026-10-02,Find Out Now,Overall,Con,18.0,,1
+2026-10-02,Find Out Now,Overall,Grn,9.0,,1
+2026-10-02,Find Out Now,Overall,LDem,10.0,,1
+2026-10-02,Find Out Now,Overall,Lab,28.0,,1
+2026-10-02,Find Out Now,Overall,Ref,21.0,,1
 2026-10-02,Opinium,Overall,Con,17.0,,1
 2026-10-02,Opinium,Overall,Grn,11.0,,1
 2026-10-02,Opinium,Overall,LDem,9.0,,1
@@ -53419,34 +53243,34 @@ date,pollster,sample,option,value,base,n_merged
 2026-10-09,Opinium,Overall,LDem,9.0,,1
 2026-10-09,Opinium,Overall,Lab,29.0,,1
 2026-10-09,Opinium,Overall,Ref,23.0,,1
-2026-10-10,Freshwater,18-34,Con,16.0,,1
-2026-10-10,Freshwater,18-34,Grn,21.0,,1
-2026-10-10,Freshwater,18-34,LDem,7.0,,1
-2026-10-10,Freshwater,18-34,Lab,36.0,,1
-2026-10-10,Freshwater,18-34,PC,4.0,,1
-2026-10-10,Freshwater,18-34,Ref,14.0,,1
-2026-10-10,Freshwater,18-34,SNP,4.0,,1
-2026-10-10,Freshwater,35-49,Con,14.0,,1
-2026-10-10,Freshwater,35-49,Grn,11.0,,1
-2026-10-10,Freshwater,35-49,LDem,8.0,,1
-2026-10-10,Freshwater,35-49,Lab,30.0,,1
-2026-10-10,Freshwater,35-49,PC,7.0,,1
-2026-10-10,Freshwater,35-49,Ref,28.0,,1
-2026-10-10,Freshwater,35-49,SNP,2.0,,1
-2026-10-10,Freshwater,65+,Con,30.0,,1
-2026-10-10,Freshwater,65+,Grn,4.0,,1
-2026-10-10,Freshwater,65+,LDem,12.0,,1
-2026-10-10,Freshwater,65+,Lab,26.0,,1
-2026-10-10,Freshwater,65+,PC,4.0,,1
-2026-10-10,Freshwater,65+,Ref,23.0,,1
-2026-10-10,Freshwater,65+,SNP,1.0,,1
-2026-10-10,Freshwater,Overall,Con,22.0,,1
-2026-10-10,Freshwater,Overall,Grn,9.0,,1
-2026-10-10,Freshwater,Overall,LDem,10.0,,1
-2026-10-10,Freshwater,Overall,Lab,29.0,,1
-2026-10-10,Freshwater,Overall,PC,5.0,,1
-2026-10-10,Freshwater,Overall,Ref,23.0,,1
-2026-10-10,Freshwater,Overall,SNP,2.0,,1
+2026-10-10,Freshwater Strategy,18-34,Con,16.0,,1
+2026-10-10,Freshwater Strategy,18-34,Grn,21.0,,1
+2026-10-10,Freshwater Strategy,18-34,LDem,7.0,,1
+2026-10-10,Freshwater Strategy,18-34,Lab,36.0,,1
+2026-10-10,Freshwater Strategy,18-34,PC,4.0,,1
+2026-10-10,Freshwater Strategy,18-34,Ref,14.0,,1
+2026-10-10,Freshwater Strategy,18-34,SNP,4.0,,1
+2026-10-10,Freshwater Strategy,35-49,Con,14.0,,1
+2026-10-10,Freshwater Strategy,35-49,Grn,11.0,,1
+2026-10-10,Freshwater Strategy,35-49,LDem,8.0,,1
+2026-10-10,Freshwater Strategy,35-49,Lab,30.0,,1
+2026-10-10,Freshwater Strategy,35-49,PC,7.0,,1
+2026-10-10,Freshwater Strategy,35-49,Ref,28.0,,1
+2026-10-10,Freshwater Strategy,35-49,SNP,2.0,,1
+2026-10-10,Freshwater Strategy,65+,Con,30.0,,1
+2026-10-10,Freshwater Strategy,65+,Grn,4.0,,1
+2026-10-10,Freshwater Strategy,65+,LDem,12.0,,1
+2026-10-10,Freshwater Strategy,65+,Lab,26.0,,1
+2026-10-10,Freshwater Strategy,65+,PC,4.0,,1
+2026-10-10,Freshwater Strategy,65+,Ref,23.0,,1
+2026-10-10,Freshwater Strategy,65+,SNP,1.0,,1
+2026-10-10,Freshwater Strategy,Overall,Con,22.0,,1
+2026-10-10,Freshwater Strategy,Overall,Grn,9.0,,1
+2026-10-10,Freshwater Strategy,Overall,LDem,10.0,,1
+2026-10-10,Freshwater Strategy,Overall,Lab,29.0,,1
+2026-10-10,Freshwater Strategy,Overall,PC,5.0,,1
+2026-10-10,Freshwater Strategy,Overall,Ref,23.0,,1
+2026-10-10,Freshwater Strategy,Overall,SNP,2.0,,1
 2026-10-10,More in Common,18-34,Con,15.5,,1
 2026-10-10,More in Common,18-34,Grn,17.0,,1
 2026-10-10,More in Common,18-34,LDem,7.5,,1
