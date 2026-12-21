@@ -16,7 +16,11 @@
       ],
       "bandwidthDays": 240,
       "minPollsInWindow": 2,
-      "marginOfError": 4
+      "marginOfError": 4,
+      "pollsterAlpha": 0.5,
+      "houseWindowDays": 120,
+      "houseShrink": 4,
+      "maxGapDays": 90
     },
     "ldr_badenoch_all": {
       "bandwidthDays": 120,
@@ -722,6 +726,14 @@
           "marginOfError": 5
         }
       }
+    },
+    "best_econ_parties": {
+      "bandwidthDays": 90,
+      "minPollsInWindow": 2,
+      "marginOfError": 4,
+      "pollsterAlpha": 0.5,
+      "houseWindowDays": 120,
+      "houseShrink": 4
     }
   }
 }

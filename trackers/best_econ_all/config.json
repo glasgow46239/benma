@@ -1,6 +1,6 @@
 {
   "pipeline": "smooth",
-  "trackerName": "Best party",
+  "trackerName": "Best party on the economy: Labour v Conservative",
   "dataUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRUV0qTNO_TaH0vyqyhqCgdo76BxF8W3oMfhLbgTucogF15cuT_EjGhzvCCynZ9FGe2EjrS5sXLE8ga/pub?gid=163597144&single=true&output=csv",
   "subgroupColumn": 11,
   "smoothing": {
@@ -203,48 +203,6 @@
       "color": "#CF4545",
       "includeInLine": true,
       "includeInBar": true
-    },
-    {
-      "name": "LDem",
-      "col": 4,
-      "color": "#FAA61A",
-      "includeInLine": true,
-      "includeInBar": true
-    },
-    {
-      "name": "Ukip",
-      "col": 5,
-      "color": "#6D3177",
-      "includeInLine": true,
-      "includeInBar": false
-    },
-    {
-      "name": "Grn",
-      "col": 6,
-      "color": "#62B65A",
-      "includeInLine": true,
-      "includeInBar": true
-    },
-    {
-      "name": "SNP",
-      "col": 7,
-      "color": "#FCE044",
-      "includeInLine": true,
-      "includeInBar": false
-    },
-    {
-      "name": "PC",
-      "col": 8,
-      "color": "#2F7865",
-      "includeInLine": true,
-      "includeInBar": false
-    },
-    {
-      "name": "Reform",
-      "col": 10,
-      "color": "#15B6C2",
-      "includeInLine": true,
-      "includeInBar": true
     }
   ],
   "referenceElection": {
@@ -252,10 +210,7 @@
     "date": "04/07/2024",
     "results": {
       "Con": 24,
-      "Lab": 35,
-      "LDem": 13,
-      "Grn": 7,
-      "Reform": 15
+      "Lab": 35
     }
   },
   "output": {
@@ -320,6 +275,14 @@
   },
   "dataSource": {
     "type": "long_csv",
-    "path": "data/best_econ_all.csv"
+    "path": "data/best_econ_con_v_lab.csv"
+  },
+  "page": {
+    "type": "vi",
+    "cards": [
+      "Lab",
+      "Con"
+    ],
+    "changeDays": 60
   }
 }
