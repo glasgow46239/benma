@@ -113,25 +113,47 @@ date,pollster,sample,option,value,base,n_merged
 2026-12-05,Freshwater Strategy,50-64,Nigel Farage,38.8,,1
 2026-12-05,Freshwater Strategy,Overall,Andy Burnham,56.3,,1
 2026-12-05,Freshwater Strategy,Overall,Nigel Farage,33.1,,1
-2026-12-10,Opinium,18-34,Andy Burnham,48.8,546,1
-2026-12-10,Opinium,18-34,Nigel Farage,23.2,546,1
-2026-12-10,Opinium,35-49,Andy Burnham,41.1,485,1
-2026-12-10,Opinium,35-49,Nigel Farage,20.7,485,1
-2026-12-10,Opinium,50-64,Andy Burnham,45.6,495,1
-2026-12-10,Opinium,50-64,Nigel Farage,22.8,495,1
-2026-12-10,Opinium,65+,Andy Burnham,35.5,474,1
-2026-12-10,Opinium,65+,Nigel Farage,29.2,474,1
-2026-12-10,Opinium,London,Andy Burnham,42.7,274,1
-2026-12-10,Opinium,London,Nigel Farage,23.0,274,1
-2026-12-10,Opinium,Midlands,Andy Burnham,41.9,325,2
-2026-12-10,Opinium,Midlands,Nigel Farage,27.9,325,2
-2026-12-10,Opinium,Northern England,Andy Burnham,51.2,228,1
-2026-12-10,Opinium,Northern England,Nigel Farage,19.3,228,1
-2026-12-10,Opinium,Overall,Andy Burnham,43.0,2000,1
-2026-12-10,Opinium,Overall,Nigel Farage,23.9,2000,1
-2026-12-10,Opinium,Scotland,Andy Burnham,48.2,171,1
-2026-12-10,Opinium,Scotland,Nigel Farage,20.1,171,1
-2026-12-10,Opinium,Southern England,Andy Burnham,37.9,649,3
-2026-12-10,Opinium,Southern England,Nigel Farage,24.1,649,3
-2026-12-10,Opinium,Yorkshire and Humberside,Andy Burnham,49.5,169,1
-2026-12-10,Opinium,Yorkshire and Humberside,Nigel Farage,22.3,169,1
+2026-12-10,Opinium,18-34,Andy Burnham,48.8,1092,2
+2026-12-10,Opinium,18-34,Nigel Farage,23.2,1092,2
+2026-12-10,Opinium,35-49,Andy Burnham,41.1,970,2
+2026-12-10,Opinium,35-49,Nigel Farage,20.7,970,2
+2026-12-10,Opinium,50-64,Andy Burnham,45.6,990,2
+2026-12-10,Opinium,50-64,Nigel Farage,22.8,990,2
+2026-12-10,Opinium,65+,Andy Burnham,35.5,948,2
+2026-12-10,Opinium,65+,Nigel Farage,29.2,948,2
+2026-12-10,Opinium,London,Andy Burnham,42.7,548,2
+2026-12-10,Opinium,London,Nigel Farage,23.0,548,2
+2026-12-10,Opinium,Midlands,Andy Burnham,41.9,650,4
+2026-12-10,Opinium,Midlands,Nigel Farage,27.9,650,4
+2026-12-10,Opinium,Northern England,Andy Burnham,51.2,456,2
+2026-12-10,Opinium,Northern England,Nigel Farage,19.3,456,2
+2026-12-10,Opinium,Overall,Andy Burnham,43.0,4000,2
+2026-12-10,Opinium,Overall,Nigel Farage,23.9,4000,2
+2026-12-10,Opinium,Scotland,Andy Burnham,48.2,342,2
+2026-12-10,Opinium,Scotland,Nigel Farage,20.1,342,2
+2026-12-10,Opinium,Southern England,Andy Burnham,37.9,1298,6
+2026-12-10,Opinium,Southern England,Nigel Farage,24.1,1298,6
+2026-12-10,Opinium,Yorkshire and Humberside,Andy Burnham,49.5,338,2
+2026-12-10,Opinium,Yorkshire and Humberside,Nigel Farage,22.3,338,2
+2026-12-19,Opinium,18-34,Andy Burnham,48.8,546,1
+2026-12-19,Opinium,18-34,Nigel Farage,23.2,546,1
+2026-12-19,Opinium,35-49,Andy Burnham,41.1,485,1
+2026-12-19,Opinium,35-49,Nigel Farage,20.7,485,1
+2026-12-19,Opinium,50-64,Andy Burnham,45.6,495,1
+2026-12-19,Opinium,50-64,Nigel Farage,22.8,495,1
+2026-12-19,Opinium,65+,Andy Burnham,35.5,474,1
+2026-12-19,Opinium,65+,Nigel Farage,29.2,474,1
+2026-12-19,Opinium,London,Andy Burnham,42.7,274,1
+2026-12-19,Opinium,London,Nigel Farage,23.0,274,1
+2026-12-19,Opinium,Midlands,Andy Burnham,41.9,325,2
+2026-12-19,Opinium,Midlands,Nigel Farage,27.9,325,2
+2026-12-19,Opinium,Northern England,Andy Burnham,51.2,228,1
+2026-12-19,Opinium,Northern England,Nigel Farage,19.3,228,1
+2026-12-19,Opinium,Overall,Andy Burnham,43.0,2000,1
+2026-12-19,Opinium,Overall,Nigel Farage,23.9,2000,1
+2026-12-19,Opinium,Scotland,Andy Burnham,48.2,171,1
+2026-12-19,Opinium,Scotland,Nigel Farage,20.1,171,1
+2026-12-19,Opinium,Southern England,Andy Burnham,37.9,649,3
+2026-12-19,Opinium,Southern England,Nigel Farage,24.1,649,3
+2026-12-19,Opinium,Yorkshire and Humberside,Andy Burnham,49.5,169,1
+2026-12-19,Opinium,Yorkshire and Humberside,Nigel Farage,22.3,169,1
