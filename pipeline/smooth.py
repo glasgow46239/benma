@@ -63,7 +63,8 @@ def parse_args():
 # Config loading
 # ---------------------------------------------------------------------------
 
-SMOOTH_KEYS = ("bandwidthDays", "minPollsInWindow", "marginOfError", "pollsterAlpha", "bootstrapMode")
+SMOOTH_KEYS = ("bandwidthDays", "minPollsInWindow", "marginOfError", "pollsterAlpha", "bootstrapMode",
+               "houseWindowDays", "houseShrink")
 CENTRAL_SMOOTHING = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                                  "config", "smoothing.json")
 
@@ -284,6 +285,49 @@ def _in_gap(ts_sorted, t, max_gap):
     return ts_sorted[i] - ts_sorted[i - 1] > max_gap
 
 
+def house_adjust(pts, bw, min_polls, linear, alpha, window, shrink=4.0, label=""):
+    """Rolling house effects: take out each pollster's CURRENT lean, measured only from its own polls
+    within +/-window days, against the average of everyone else's.
+
+    1. Each poll's residual is its distance from the average of the other pollsters' polls.
+    2. A poll's house effect is the tricube-weighted mean of the SAME pollster's other residuals
+       within the window, shrunk toward 0 (shrink = how many polls' worth of 'no lean' is assumed;
+       one or two polls barely move it).
+    3. That effect is subtracted and the average re-fitted. A pollster polling alone has nothing to be
+       compared with, so it gets no adjustment; a lean from years ago never carries forward.
+    Returns new points; the dots on the chart keep the published figures."""
+    if not window or len(pts) < 3:
+        return pts
+    # residual of each poll against the average of the OTHER pollsters at that date (so a pollster
+    # that has the field to itself for a while does not become its own yardstick)
+    by_p = {}
+    for name in {d[2] for d in pts}:
+        own = [d for d in pts if d[2] == name]
+        others = [d for d in pts if d[2] != name]
+        if not others:
+            continue
+        m = kernel_loess_simple(others, bw, max(1, min_polls), [d[0] for d in own], linear=linear, alpha=alpha)
+        by_p[name] = [(d[0], d[1] - mi) for d, mi in zip(own, m) if mi is not None]
+    out, latest = [], {}
+    for t, y, p in pts:
+        num = den = 0.0
+        for tj, rj in by_p.get(p, ()):
+            if tj == t:
+                continue
+            w = tricube_weight((tj - t) / window)
+            num += w * rj
+            den += w
+        h = num / (den + shrink) if den > 0 else 0.0
+        out.append((t, y - h, p))
+        if t >= latest.get(p, (-1, 0))[0]:
+            latest[p] = (t, h)
+    big = sorted(((abs(h), p, h) for p, (t, h) in latest.items() if abs(h) >= 0.5), reverse=True)[:4]
+    if big:
+        print(f"    House effects{(' ' + label) if label else ''} (latest, points): "
+              + ", ".join(f"{p} {h:+.1f}" for _, p, h in big))
+    return out
+
+
 def kernel_loess(data_points, bandwidth_days, min_polls, step_days=1,
                  linear=False, max_gap=None, alpha=0.0):
     if not data_points:
@@ -441,6 +485,8 @@ def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None):
     _sm       = config["smoothing"]
     _sg       = subgroup_cfg or {}
     alpha     = _sg.get("pollsterAlpha", _sm.get("pollsterAlpha", 0.0))
+    house_w   = _sg.get("houseWindowDays", _sm.get("houseWindowDays", 0))
+    house_k   = _sg.get("houseShrink", _sm.get("houseShrink", 4.0))
     boot_mode = _sg.get("bootstrapMode", _sm.get("bootstrapMode", "poll"))
     log_pollster_mix(polls, bw, subgroup_label or "")
 
@@ -506,6 +552,8 @@ def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None):
 
             linear  = bool(config["smoothing"].get("localLinear", False))
             max_gap = config["smoothing"].get("maxGapDays") or None
+            if house_w:
+                pts = house_adjust(pts, seg_bw, seg_min_polls, linear, seg_alpha, house_w, house_k, col_name)
             smoothed = kernel_loess(pts, seg_bw, seg_min_polls, step_days=1,
                                     linear=linear, max_gap=max_gap, alpha=seg_alpha)
             t_values = [s[0] for s in smoothed]
