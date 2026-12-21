@@ -17,8 +17,6 @@ date,pollster,sample,option,value,base,n_merged
 2019-12-03,Ipsos,Overall,Positive,30.0,,1
 2019-12-05,Opinium,Overall,Negative,44.0,,1
 2019-12-05,Opinium,Overall,Positive,23.0,,1
-2019-12-10,Opinium,Overall,Negative,51.0,,1
-2019-12-10,Opinium,Overall,Positive,21.0,,1
 2020-03-12,Opinium,Overall,Negative,42.0,,1
 2020-03-12,Opinium,Overall,Positive,21.0,,1
 2020-03-26,Opinium,Overall,Negative,43.0,,1
@@ -239,16 +237,6 @@ date,pollster,sample,option,value,base,n_merged
 2025-01-10,More in Common,65+,Positive,32.0,,1
 2025-01-10,More in Common,Overall,Negative,42.0,,1
 2025-01-10,More in Common,Overall,Positive,25.0,,1
-2025-01-10,Opinium,18-34,Negative,39.0,,1
-2025-01-10,Opinium,18-34,Positive,23.0,,1
-2025-01-10,Opinium,35-49,Negative,37.0,,1
-2025-01-10,Opinium,35-49,Positive,31.0,,1
-2025-01-10,Opinium,50-64,Negative,40.0,,1
-2025-01-10,Opinium,50-64,Positive,32.0,,1
-2025-01-10,Opinium,65+,Negative,38.0,,1
-2025-01-10,Opinium,65+,Positive,38.0,,1
-2025-01-10,Opinium,Overall,Negative,39.0,,1
-2025-01-10,Opinium,Overall,Positive,30.0,,1
 2025-01-23,Opinium,18-34,Negative,40.0,,1
 2025-01-23,Opinium,18-34,Positive,28.0,,1
 2025-01-23,Opinium,35-49,Negative,38.0,,1
@@ -403,30 +391,30 @@ date,pollster,sample,option,value,base,n_merged
 2025-04-27,More in Common,65+,Positive,29.0,,1
 2025-04-27,More in Common,Overall,Negative,39.0,,1
 2025-04-27,More in Common,Overall,Positive,28.0,,1
-2025-05-01,Opinium,18-34,Negative,34.7,,2
-2025-05-01,Opinium,18-34,Positive,28.0,,2
-2025-05-01,Opinium,35-49,Negative,45.7,,2
-2025-05-01,Opinium,35-49,Positive,20.7,,2
-2025-05-01,Opinium,50-64,Negative,42.7,,2
-2025-05-01,Opinium,50-64,Positive,23.0,,2
-2025-05-01,Opinium,65+,Negative,39.0,,2
-2025-05-01,Opinium,65+,Positive,26.3,,2
-2025-05-01,Opinium,London,Negative,43.0,,2
-2025-05-01,Opinium,London,Positive,24.0,,2
-2025-05-01,Opinium,Midlands,Negative,33.7,,2
-2025-05-01,Opinium,Midlands,Positive,27.0,,2
-2025-05-01,Opinium,Northern England,Negative,41.7,,2
-2025-05-01,Opinium,Northern England,Positive,25.3,,2
+2025-05-01,Opinium,18-34,Negative,38.0,2015,1
+2025-05-01,Opinium,18-34,Positive,28.0,2015,1
+2025-05-01,Opinium,35-49,Negative,49.0,2015,1
+2025-05-01,Opinium,35-49,Positive,22.0,2015,1
+2025-05-01,Opinium,50-64,Negative,46.0,2015,1
+2025-05-01,Opinium,50-64,Positive,25.0,2015,1
+2025-05-01,Opinium,65+,Negative,41.0,2015,1
+2025-05-01,Opinium,65+,Positive,29.0,2015,1
+2025-05-01,Opinium,London,Negative,45.0,2015,1
+2025-05-01,Opinium,London,Positive,25.0,2015,1
+2025-05-01,Opinium,Midlands,Negative,37.0,2015,1
+2025-05-01,Opinium,Midlands,Positive,29.0,2015,1
+2025-05-01,Opinium,Northern England,Negative,44.0,2015,1
+2025-05-01,Opinium,Northern England,Positive,26.0,2015,1
 2025-05-01,Opinium,Northern Ireland,Negative,25.0,,1
 2025-05-01,Opinium,Northern Ireland,Positive,24.0,,1
-2025-05-01,Opinium,Overall,Negative,40.0,,2
-2025-05-01,Opinium,Overall,Positive,24.7,,2
-2025-05-01,Opinium,Scotland,Negative,49.7,,2
-2025-05-01,Opinium,Scotland,Positive,14.3,,2
-2025-05-01,Opinium,Southern England,Negative,38.0,,2
-2025-05-01,Opinium,Southern England,Positive,26.3,,2
-2025-05-01,Opinium,Wales,Negative,50.0,,2
-2025-05-01,Opinium,Wales,Positive,16.7,,2
+2025-05-01,Opinium,Overall,Negative,43.0,2015,1
+2025-05-01,Opinium,Overall,Positive,26.0,2015,1
+2025-05-01,Opinium,Scotland,Negative,52.0,2015,1
+2025-05-01,Opinium,Scotland,Positive,14.0,2015,1
+2025-05-01,Opinium,Southern England,Negative,41.0,2015,1
+2025-05-01,Opinium,Southern England,Positive,28.0,2015,1
+2025-05-01,Opinium,Wales,Negative,56.0,2015,1
+2025-05-01,Opinium,Wales,Positive,20.0,2015,1
 2025-05-02,Opinium,18-34,Negative,44.0,,1
 2025-05-02,Opinium,18-34,Positive,21.0,,1
 2025-05-02,Opinium,35-49,Negative,42.0,,1
@@ -447,32 +435,14 @@ date,pollster,sample,option,value,base,n_merged
 2025-05-04,More in Common,65+,Positive,37.0,,1
 2025-05-04,More in Common,Overall,Negative,35.0,,1
 2025-05-04,More in Common,Overall,Positive,32.0,,1
-2025-05-07,BMG Research,18-34,Negative,31.0,,1
-2025-05-07,BMG Research,18-34,Positive,35.3,,1
-2025-05-07,BMG Research,35-49,Negative,34.0,,1
-2025-05-07,BMG Research,35-49,Positive,29.7,,1
 2025-05-07,BMG Research,50-64,Negative,32.0,,1
 2025-05-07,BMG Research,50-64,Positive,38.0,,1
-2025-05-07,BMG Research,65+,Negative,31.0,,1
-2025-05-07,BMG Research,65+,Positive,38.0,,1
-2025-05-07,BMG Research,England,Negative,29.0,,1
-2025-05-07,BMG Research,England,Positive,37.0,,1
 2025-05-07,BMG Research,England and Wales,Negative,30.0,,1
 2025-05-07,BMG Research,England and Wales,Positive,37.0,,1
 2025-05-07,BMG Research,London,Negative,29.0,,1
 2025-05-07,BMG Research,London,Positive,46.0,,1
-2025-05-07,BMG Research,Midlands,Negative,26.5,,1
-2025-05-07,BMG Research,Midlands,Positive,39.5,,1
-2025-05-07,BMG Research,Northern England,Negative,25.7,,1
-2025-05-07,BMG Research,Northern England,Positive,37.0,,1
 2025-05-07,BMG Research,Overall,Negative,32.0,,1
 2025-05-07,BMG Research,Overall,Positive,35.0,,1
-2025-05-07,BMG Research,Scotland,Negative,52.0,,1
-2025-05-07,BMG Research,Scotland,Positive,16.0,,1
-2025-05-07,BMG Research,Southern England,Negative,32.7,,1
-2025-05-07,BMG Research,Southern England,Positive,33.0,,1
-2025-05-07,BMG Research,Wales,Negative,36.0,,1
-2025-05-07,BMG Research,Wales,Positive,26.0,,1
 2025-05-16,Opinium,18-34,Negative,37.0,,1
 2025-05-16,Opinium,18-34,Positive,26.0,,1
 2025-05-16,Opinium,35-49,Negative,35.0,,1
@@ -801,8 +771,6 @@ date,pollster,sample,option,value,base,n_merged
 2025-09-29,YouGov,35-49,Positive,24.0,,1
 2025-09-29,YouGov,50-64,Negative,59.0,,1
 2025-09-29,YouGov,50-64,Positive,37.0,,1
-2025-09-29,YouGov,65+,Negative,55.0,,1
-2025-09-29,YouGov,65+,Positive,43.0,,1
 2025-09-29,YouGov,Overall,Negative,62.0,,1
 2025-09-29,YouGov,Overall,Positive,31.0,,1
 2025-10-03,Opinium,18-34,Negative,42.0,,1
@@ -1201,30 +1169,30 @@ date,pollster,sample,option,value,base,n_merged
 2026-01-03,More in Common,Southern England,Positive,31.1,,3
 2026-01-03,More in Common,Wales,Negative,32.6,,1
 2026-01-03,More in Common,Wales,Positive,37.9,,1
-2026-01-08,Opinium,18-34,Negative,34.3,,2
-2026-01-08,Opinium,18-34,Positive,28.7,,2
-2026-01-08,Opinium,35-49,Negative,38.0,,2
-2026-01-08,Opinium,35-49,Positive,24.7,,2
-2026-01-08,Opinium,50-64,Negative,39.7,,2
-2026-01-08,Opinium,50-64,Positive,22.3,,2
-2026-01-08,Opinium,65+,Negative,33.3,,2
-2026-01-08,Opinium,65+,Positive,27.7,,2
-2026-01-08,Opinium,London,Negative,36.3,,2
-2026-01-08,Opinium,London,Positive,29.7,,2
-2026-01-08,Opinium,Midlands,Negative,33.7,,2
-2026-01-08,Opinium,Midlands,Positive,27.7,,2
-2026-01-08,Opinium,Northern England,Negative,38.7,,2
-2026-01-08,Opinium,Northern England,Positive,25.7,,2
+2026-01-08,Opinium,18-34,Negative,40.0,2004,1
+2026-01-08,Opinium,18-34,Positive,31.0,2004,1
+2026-01-08,Opinium,35-49,Negative,47.0,2004,1
+2026-01-08,Opinium,35-49,Positive,29.0,2004,1
+2026-01-08,Opinium,50-64,Negative,50.0,2004,1
+2026-01-08,Opinium,50-64,Positive,28.0,2004,1
+2026-01-08,Opinium,65+,Negative,43.0,2004,1
+2026-01-08,Opinium,65+,Positive,34.0,2004,1
+2026-01-08,Opinium,London,Negative,43.0,2004,1
+2026-01-08,Opinium,London,Positive,34.0,2004,1
+2026-01-08,Opinium,Midlands,Negative,41.0,2004,1
+2026-01-08,Opinium,Midlands,Positive,33.0,2004,1
+2026-01-08,Opinium,Northern England,Negative,48.0,2004,1
+2026-01-08,Opinium,Northern England,Positive,30.0,2004,1
 2026-01-08,Opinium,Northern Ireland,Negative,13.0,,1
 2026-01-08,Opinium,Northern Ireland,Positive,16.0,,1
-2026-01-08,Opinium,Overall,Negative,36.3,,2
-2026-01-08,Opinium,Overall,Positive,25.7,,2
-2026-01-08,Opinium,Scotland,Negative,40.7,,2
-2026-01-08,Opinium,Scotland,Positive,19.3,,2
-2026-01-08,Opinium,Southern England,Negative,34.7,,2
-2026-01-08,Opinium,Southern England,Positive,25.7,,2
-2026-01-08,Opinium,Wales,Negative,42.3,,2
-2026-01-08,Opinium,Wales,Positive,21.7,,2
+2026-01-08,Opinium,Overall,Negative,45.0,2004,1
+2026-01-08,Opinium,Overall,Positive,30.0,2004,1
+2026-01-08,Opinium,Scotland,Negative,50.0,2004,1
+2026-01-08,Opinium,Scotland,Positive,23.0,2004,1
+2026-01-08,Opinium,Southern England,Negative,44.0,2004,1
+2026-01-08,Opinium,Southern England,Positive,31.0,2004,1
+2026-01-08,Opinium,Wales,Negative,52.0,2004,1
+2026-01-08,Opinium,Wales,Positive,23.0,2004,1
 2026-01-11,More in Common,18-34,Negative,41.1,,2
 2026-01-11,More in Common,18-34,Positive,27.2,,2
 2026-01-11,More in Common,35-49,Negative,42.0,,2
@@ -1355,30 +1323,30 @@ date,pollster,sample,option,value,base,n_merged
 2026-02-01,More in Common,Southern England,Positive,34.0,,3
 2026-02-01,More in Common,Wales,Negative,47.5,,1
 2026-02-01,More in Common,Wales,Positive,30.6,,1
-2026-02-05,Opinium,18-34,Negative,32.3,,2
-2026-02-05,Opinium,18-34,Positive,30.7,,2
-2026-02-05,Opinium,35-49,Negative,37.3,,2
-2026-02-05,Opinium,35-49,Positive,25.7,,2
-2026-02-05,Opinium,50-64,Negative,36.7,,2
-2026-02-05,Opinium,50-64,Positive,26.0,,2
-2026-02-05,Opinium,65+,Negative,32.7,,2
-2026-02-05,Opinium,65+,Positive,34.0,,2
-2026-02-05,Opinium,London,Negative,34.0,,2
-2026-02-05,Opinium,London,Positive,29.0,,2
-2026-02-05,Opinium,Midlands,Negative,29.3,,2
-2026-02-05,Opinium,Midlands,Positive,30.3,,2
-2026-02-05,Opinium,Northern England,Negative,38.3,,2
-2026-02-05,Opinium,Northern England,Positive,27.0,,2
+2026-02-05,Opinium,18-34,Negative,37.0,2021,1
+2026-02-05,Opinium,18-34,Positive,33.0,2021,1
+2026-02-05,Opinium,35-49,Negative,46.0,2021,1
+2026-02-05,Opinium,35-49,Positive,29.0,2021,1
+2026-02-05,Opinium,50-64,Negative,46.0,2021,1
+2026-02-05,Opinium,50-64,Positive,30.0,2021,1
+2026-02-05,Opinium,65+,Negative,42.0,2021,1
+2026-02-05,Opinium,65+,Positive,36.0,2021,1
+2026-02-05,Opinium,London,Negative,41.0,2021,1
+2026-02-05,Opinium,London,Positive,31.0,2021,1
+2026-02-05,Opinium,Midlands,Negative,35.0,2021,1
+2026-02-05,Opinium,Midlands,Positive,33.0,2021,1
+2026-02-05,Opinium,Northern England,Negative,46.0,2021,1
+2026-02-05,Opinium,Northern England,Positive,30.0,2021,1
 2026-02-05,Opinium,Northern Ireland,Negative,20.0,,1
 2026-02-05,Opinium,Northern Ireland,Positive,36.0,,1
-2026-02-05,Opinium,Overall,Negative,35.0,,2
-2026-02-05,Opinium,Overall,Positive,29.0,,2
-2026-02-05,Opinium,Scotland,Negative,42.0,,2
-2026-02-05,Opinium,Scotland,Positive,25.3,,2
-2026-02-05,Opinium,Southern England,Negative,33.3,,2
-2026-02-05,Opinium,Southern England,Positive,30.7,,2
-2026-02-05,Opinium,Wales,Negative,40.0,,2
-2026-02-05,Opinium,Wales,Positive,22.7,,2
+2026-02-05,Opinium,Overall,Negative,43.0,2021,1
+2026-02-05,Opinium,Overall,Positive,32.0,2021,1
+2026-02-05,Opinium,Scotland,Negative,52.0,2021,1
+2026-02-05,Opinium,Scotland,Positive,29.0,2021,1
+2026-02-05,Opinium,Southern England,Negative,43.0,2021,1
+2026-02-05,Opinium,Southern England,Positive,34.0,2021,1
+2026-02-05,Opinium,Wales,Negative,46.0,2021,1
+2026-02-05,Opinium,Wales,Positive,24.0,2021,1
 2026-02-06,Opinium,18-34,Negative,43.0,,1
 2026-02-06,Opinium,18-34,Positive,26.0,,1
 2026-02-06,Opinium,35-49,Negative,41.0,,1
@@ -1703,32 +1671,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-05-21,Opinium,Southern England,Positive,28.0,2016,1
 2026-05-21,Opinium,Wales,Negative,57.0,2016,1
 2026-05-21,Opinium,Wales,Positive,19.0,2016,1
-2026-05-21,YouGov,18-34,Negative,87.0,,1
-2026-05-21,YouGov,18-34,Positive,42.0,,1
-2026-05-21,YouGov,35-49,Negative,66.0,,1
-2026-05-21,YouGov,35-49,Positive,39.5,,1
-2026-05-21,YouGov,50-64,Negative,63.0,,1
-2026-05-21,YouGov,50-64,Positive,41.0,,1
-2026-05-21,YouGov,65+,Negative,56.0,,1
-2026-05-21,YouGov,65+,Positive,40.5,,1
-2026-05-21,YouGov,ABC1,Negative,68.0,,1
-2026-05-21,YouGov,ABC1,Positive,40.2,,1
-2026-05-21,YouGov,C2DE,Negative,54.0,,1
-2026-05-21,YouGov,C2DE,Positive,39.5,,1
-2026-05-21,YouGov,England,Negative,65.0,,1
-2026-05-21,YouGov,England,Positive,40.0,,1
-2026-05-21,YouGov,London,Negative,71.0,,1
-2026-05-21,YouGov,London,Positive,42.0,,1
-2026-05-21,YouGov,Midlands,Negative,60.0,,1
-2026-05-21,YouGov,Midlands,Positive,38.5,,1
-2026-05-21,YouGov,Northern England,Negative,66.0,,1
-2026-05-21,YouGov,Northern England,Positive,42.0,,1
-2026-05-21,YouGov,Overall,Negative,65.0,,1
-2026-05-21,YouGov,Overall,Positive,40.5,,1
-2026-05-21,YouGov,Scotland,Negative,74.0,,1
-2026-05-21,YouGov,Scotland,Positive,40.0,,1
-2026-05-21,YouGov,Wales,Negative,58.0,,1
-2026-05-21,YouGov,Wales,Positive,44.0,,1
 2026-06-18,Opinium,18-34,Negative,40.0,2001,1
 2026-06-18,Opinium,18-34,Positive,31.0,2001,1
 2026-06-18,Opinium,35-49,Negative,53.0,2001,1
@@ -1751,34 +1693,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-06-18,Opinium,Southern England,Positive,26.0,2001,1
 2026-06-18,Opinium,Wales,Negative,47.0,2001,1
 2026-06-18,Opinium,Wales,Positive,25.0,2001,1
-2026-06-21,YouGov,18-34,Negative,85.0,,1
-2026-06-21,YouGov,18-34,Positive,41.0,,1
-2026-06-21,YouGov,35-49,Negative,65.0,,1
-2026-06-21,YouGov,35-49,Positive,36.5,,1
-2026-06-21,YouGov,50-64,Negative,62.0,,1
-2026-06-21,YouGov,50-64,Positive,42.5,,1
-2026-06-21,YouGov,65+,Negative,61.0,,1
-2026-06-21,YouGov,65+,Positive,41.0,,1
-2026-06-21,YouGov,ABC1,Negative,70.0,,1
-2026-06-21,YouGov,ABC1,Positive,40.5,,1
-2026-06-21,YouGov,C2DE,Negative,53.0,,1
-2026-06-21,YouGov,C2DE,Positive,38.5,,1
-2026-06-21,YouGov,England,Negative,64.0,,1
-2026-06-21,YouGov,England,Positive,39.0,,1
-2026-06-21,YouGov,London,Negative,74.0,,1
-2026-06-21,YouGov,London,Positive,38.0,,1
-2026-06-21,YouGov,Midlands,Negative,62.0,,1
-2026-06-21,YouGov,Midlands,Positive,39.0,,1
-2026-06-21,YouGov,Northern England,Negative,62.0,,1
-2026-06-21,YouGov,Northern England,Positive,39.0,,1
-2026-06-21,YouGov,Overall,Negative,65.0,,1
-2026-06-21,YouGov,Overall,Positive,39.5,,1
-2026-06-21,YouGov,Scotland,Negative,74.0,,1
-2026-06-21,YouGov,Scotland,Positive,41.5,,1
-2026-06-21,YouGov,Southern England,Negative,65.0,,1
-2026-06-21,YouGov,Southern England,Positive,40.5,,1
-2026-06-21,YouGov,Wales,Negative,67.0,,1
-2026-06-21,YouGov,Wales,Positive,41.0,,1
 2026-06-22,YouGov,Overall,Negative,65.0,,1
 2026-06-22,YouGov,Overall,Positive,25.0,,1
 2026-06-25,Opinium,18-34,Negative,46.0,2007,1
@@ -1849,10 +1763,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-07-08,Opinium,Wales,Positive,26.0,2002,1
 2026-07-13,More in Common,Overall,Negative,50.0,,1
 2026-07-13,More in Common,Overall,Positive,26.0,,1
-2026-07-14,Survation,18-34,Negative,47.0,,1
-2026-07-14,Survation,18-34,Positive,29.0,,1
-2026-07-14,Survation,35-49,Negative,47.5,,1
-2026-07-14,Survation,35-49,Positive,30.5,,1
 2026-07-14,Survation,50-64,Negative,54.0,,1
 2026-07-14,Survation,50-64,Positive,32.0,,1
 2026-07-14,Survation,65+,Negative,52.0,,1
@@ -1915,34 +1825,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-07-21,YouGov,Overall,Positive,22.0,,1
 2026-07-22,Ipsos,Overall,Negative,57.0,,1
 2026-07-22,Ipsos,Overall,Positive,25.0,,1
-2026-07-24,Survation,18-34,Negative,42.2,,1
-2026-07-24,Survation,18-34,Positive,33.8,,1
-2026-07-24,Survation,35-49,Negative,39.2,,1
-2026-07-24,Survation,35-49,Positive,33.0,,1
-2026-07-24,Survation,50-64,Negative,41.5,,1
-2026-07-24,Survation,50-64,Positive,36.0,,1
-2026-07-24,Survation,65+,Negative,48.5,,1
-2026-07-24,Survation,65+,Positive,38.5,,1
-2026-07-24,Survation,ABC1,Negative,45.5,,1
-2026-07-24,Survation,ABC1,Positive,34.0,,1
-2026-07-24,Survation,C2DE,Negative,39.0,,1
-2026-07-24,Survation,C2DE,Positive,36.0,,1
-2026-07-24,Survation,England,Negative,42.0,,1
-2026-07-24,Survation,England,Positive,36.5,,1
-2026-07-24,Survation,London,Negative,44.0,,1
-2026-07-24,Survation,London,Positive,36.5,,1
-2026-07-24,Survation,Midlands,Negative,38.0,,1
-2026-07-24,Survation,Midlands,Positive,36.5,,1
-2026-07-24,Survation,Northern England,Negative,42.5,,1
-2026-07-24,Survation,Northern England,Positive,35.0,,1
-2026-07-24,Survation,Northern Ireland,Negative,63.5,,1
-2026-07-24,Survation,Northern Ireland,Positive,18.5,,1
-2026-07-24,Survation,Scotland,Negative,42.5,,1
-2026-07-24,Survation,Scotland,Positive,32.5,,1
-2026-07-24,Survation,Southern England,Negative,42.5,,1
-2026-07-24,Survation,Southern England,Positive,37.0,,1
-2026-07-24,Survation,Wales,Negative,39.5,,1
-2026-07-24,Survation,Wales,Positive,33.5,,1
 2026-07-27,More in Common,Overall,Negative,42.0,,1
 2026-07-27,More in Common,Overall,Positive,25.0,,1
 2026-07-29,More in Common,Overall,Negative,55.0,,1
@@ -2017,10 +1899,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-13,Opinium,Southern England,Positive,29.0,,1
 2026-08-13,Opinium,Wales,Negative,53.0,,1
 2026-08-13,Opinium,Wales,Positive,24.0,,1
-2026-08-18,Survation,18-34,Negative,52.0,,1
-2026-08-18,Survation,18-34,Positive,28.0,,1
-2026-08-18,Survation,35-49,Negative,49.5,,1
-2026-08-18,Survation,35-49,Positive,34.5,,1
 2026-08-18,Survation,50-64,Negative,53.0,,1
 2026-08-18,Survation,50-64,Positive,32.0,,1
 2026-08-18,Survation,65+,Negative,53.0,,1
@@ -2079,10 +1957,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-09-10,Opinium,Southern England,Positive,24.0,,1
 2026-09-10,Opinium,Wales,Negative,54.0,,1
 2026-09-10,Opinium,Wales,Positive,19.0,,1
-2026-09-11,Survation,18-34,Negative,40.5,,1
-2026-09-11,Survation,18-34,Positive,33.0,,1
-2026-09-11,Survation,35-49,Negative,46.5,,1
-2026-09-11,Survation,35-49,Positive,31.5,,1
 2026-09-11,Survation,50-64,Negative,53.0,,1
 2026-09-11,Survation,50-64,Positive,34.0,,1
 2026-09-11,Survation,65+,Negative,61.0,,1
@@ -2109,8 +1983,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-09-11,Survation,Southern England,Positive,31.0,,1
 2026-09-11,Survation,Wales,Negative,66.0,,1
 2026-09-11,Survation,Wales,Positive,23.0,,1
-2026-09-12,Deltapoll,18-34,Negative,54.5,,1
-2026-09-12,Deltapoll,18-34,Positive,31.0,,1
 2026-09-12,Deltapoll,35-49,Negative,52.0,,1
 2026-09-12,Deltapoll,35-49,Positive,36.0,,1
 2026-09-12,Deltapoll,50-64,Negative,58.0,,1
@@ -2185,10 +2057,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-09-20,,Scotland,Positive,25.0,155,1
 2026-09-20,,Southern England,Negative,58.0,611,1
 2026-09-20,,Southern England,Positive,26.0,611,1
-2026-09-22,Survation,18-34,Negative,45.0,,1
-2026-09-22,Survation,18-34,Positive,28.5,,1
-2026-09-22,Survation,35-49,Negative,49.5,,1
-2026-09-22,Survation,35-49,Positive,30.5,,1
 2026-09-22,Survation,50-64,Negative,56.0,,1
 2026-09-22,Survation,50-64,Positive,34.0,,1
 2026-09-22,Survation,65+,Negative,56.0,,1
@@ -2237,10 +2105,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-10-01,Opinium,Southern England,Positive,26.0,,1
 2026-10-01,Opinium,Wales,Negative,45.0,,1
 2026-10-01,Opinium,Wales,Positive,24.0,,1
-2026-10-02,Survation,18-34,Negative,49.5,,1
-2026-10-02,Survation,18-34,Positive,29.5,,1
-2026-10-02,Survation,35-49,Negative,44.0,,1
-2026-10-02,Survation,35-49,Positive,37.0,,1
 2026-10-02,Survation,50-64,Negative,49.0,,1
 2026-10-02,Survation,50-64,Positive,37.0,,1
 2026-10-02,Survation,65+,Negative,57.0,,1
@@ -2367,8 +2231,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-10-29,Opinium,Southern England,Positive,25.0,,1
 2026-10-29,Opinium,Wales,Negative,54.0,,1
 2026-10-29,Opinium,Wales,Positive,25.0,,1
-2026-10-31,Deltapoll,18-34,Negative,56.0,,1
-2026-10-31,Deltapoll,18-34,Positive,32.0,,1
 2026-10-31,Deltapoll,35-49,Negative,59.0,,1
 2026-10-31,Deltapoll,35-49,Positive,34.0,,1
 2026-10-31,Deltapoll,50-64,Negative,53.0,,1
@@ -2437,8 +2299,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-11-05,Opinium,Southern England,Positive,24.0,,1
 2026-11-05,Opinium,Wales,Negative,67.0,,1
 2026-11-05,Opinium,Wales,Positive,21.0,,1
-2026-11-07,Deltapoll,18-34,Negative,51.0,,1
-2026-11-07,Deltapoll,18-34,Positive,38.5,,1
 2026-11-07,Deltapoll,35-49,Negative,53.0,,1
 2026-11-07,Deltapoll,35-49,Positive,37.0,,1
 2026-11-07,Deltapoll,50-64,Negative,57.0,,1
@@ -2517,8 +2377,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-11-11,YouGov,50-64,Positive,24.0,,1
 2026-11-11,YouGov,65+,Negative,62.0,,1
 2026-11-11,YouGov,65+,Positive,34.0,,1
-2026-11-11,YouGov,ABC1,Negative,70.5,,1
-2026-11-11,YouGov,ABC1,Positive,20.5,,1
 2026-11-11,YouGov,C2DE,Negative,58.0,,1
 2026-11-11,YouGov,C2DE,Positive,30.0,,1
 2026-11-11,YouGov,England,Negative,67.0,,1

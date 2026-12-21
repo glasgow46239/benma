@@ -1,0 +1,1031 @@
+date,pollster,sample,option,value,base,n_merged
+1964-01-15,Gallup,Overall,Con,44.0,,1
+1964-01-15,Gallup,Overall,Lab,32.0,,1
+1964-10-10,Gallup,Overall,Con,45.0,,1
+1964-10-10,Gallup,Overall,Lab,34.0,,1
+1964-10-20,Gallup,Overall,Con,44.0,,1
+1964-10-20,Gallup,Overall,Lab,34.0,,1
+1964-11-15,Gallup,Overall,Con,49.0,,1
+1964-11-15,Gallup,Overall,Lab,30.0,,1
+1989-09-15,Gallup,Overall,Con,57.0,,1
+1989-09-15,Gallup,Overall,Lab,23.0,,1
+1989-11-15,Gallup,Overall,Con,47.0,,1
+1989-11-15,Gallup,Overall,Lab,37.0,,1
+1990-03-15,Gallup,Overall,Con,35.0,,1
+1990-03-15,Gallup,Overall,Lab,46.0,,1
+1990-03-20,Ipsos,Overall,Con,31.0,,1
+1990-03-20,Ipsos,Overall,Lab,31.0,,1
+1990-10-01,Ipsos,Overall,Con,33.0,,1
+1990-10-01,Ipsos,Overall,Lab,29.0,,1
+1990-10-15,Gallup,Overall,Con,42.0,,1
+1990-10-15,Gallup,Overall,Lab,38.0,,1
+1990-12-10,Ipsos,Overall,Con,43.0,,1
+1990-12-10,Ipsos,Overall,Lab,25.0,,1
+1991-01-15,Gallup,Overall,Con,50.0,,1
+1991-01-15,Gallup,Overall,Lab,34.0,,1
+1991-01-21,Ipsos,Overall,Con,47.0,,1
+1991-01-21,Ipsos,Overall,Lab,23.0,,1
+1991-02-25,Ipsos,Overall,Con,41.0,,1
+1991-02-25,Ipsos,Overall,Lab,24.0,,1
+1991-03-10,Gallup,Overall,Con,53.0,,1
+1991-03-10,Gallup,Overall,Lab,29.0,,1
+1991-03-20,Gallup,Overall,Con,49.0,,1
+1991-03-20,Gallup,Overall,Lab,32.0,,1
+1991-04-15,Gallup,Overall,Con,49.0,,1
+1991-04-15,Gallup,Overall,Lab,28.0,,1
+1991-04-22,Ipsos,Overall,Con,41.0,,1
+1991-04-22,Ipsos,Overall,Lab,22.0,,1
+1991-05-15,Gallup,Overall,Con,45.0,,1
+1991-05-15,Gallup,Overall,Lab,31.0,,1
+1991-05-28,Ipsos,Overall,Con,37.0,,1
+1991-05-28,Ipsos,Overall,Lab,26.0,,1
+1991-06-15,Gallup,Overall,Con,44.0,,1
+1991-06-15,Gallup,Overall,Lab,31.0,,1
+1991-06-24,Ipsos,Overall,Con,38.0,,1
+1991-06-24,Ipsos,Overall,Lab,23.0,,1
+1991-07-15,Gallup,Overall,Con,45.0,,1
+1991-07-15,Gallup,Overall,Lab,29.0,,1
+1991-07-22,Ipsos,Overall,Con,37.0,,1
+1991-07-22,Ipsos,Overall,Lab,26.0,,1
+1991-08-15,Gallup,Overall,Con,45.0,,1
+1991-08-15,Gallup,Overall,Lab,29.0,,1
+1991-09-15,Gallup,Overall,Con,47.0,,1
+1991-09-15,Gallup,Overall,Lab,29.0,,1
+1991-09-24,Ipsos,Overall,Con,42.0,,1
+1991-09-24,Ipsos,Overall,Lab,25.0,,1
+1991-10-15,Gallup,Overall,Con,45.0,,1
+1991-10-15,Gallup,Overall,Lab,31.0,,1
+1991-11-15,Gallup,Overall,Con,45.0,,1
+1991-11-15,Gallup,Overall,Lab,31.0,,1
+1991-12-15,Gallup,Overall,Con,44.0,,1
+1991-12-15,Gallup,Overall,Lab,29.0,,1
+1992-01-15,Gallup,Overall,Con,44.0,,1
+1992-01-15,Gallup,Overall,Lab,30.0,,1
+1992-01-21,Ipsos,Overall,Con,41.0,,1
+1992-01-21,Ipsos,Overall,Lab,25.0,,1
+1992-02-15,Gallup,Overall,Con,43.0,,1
+1992-02-15,Gallup,Overall,Lab,31.0,,1
+1992-02-25,Ipsos,Overall,Con,36.0,,1
+1992-02-25,Ipsos,Overall,Lab,24.0,,1
+1992-03-12,Ipsos,Overall,Con,34.0,,1
+1992-03-12,Ipsos,Overall,Lab,28.0,,1
+1992-03-15,Gallup,Overall,Con,40.0,,1
+1992-03-15,Gallup,Overall,Lab,33.0,,1
+1992-03-16,Ipsos,Overall,Con,36.0,,1
+1992-03-16,Ipsos,Overall,Lab,30.0,,1
+1992-03-23,Ipsos,Overall,Con,34.0,,1
+1992-03-23,Ipsos,Overall,Lab,30.0,,1
+1992-03-30,Ipsos,Overall,Con,36.0,,1
+1992-03-30,Ipsos,Overall,Lab,31.0,,1
+1992-04-15,Gallup,Overall,Con,48.0,,1
+1992-04-15,Gallup,Overall,Lab,32.0,,1
+1992-05-15,Gallup,Overall,Con,49.0,,1
+1992-05-15,Gallup,Overall,Lab,30.0,,1
+1992-07-07,B.E.N.M.A.,Overall,Con,46.0,,1
+1992-07-07,B.E.N.M.A.,Overall,Lab,30.0,,1
+1992-07-21,B.E.N.M.A.,Overall,Con,47.0,,1
+1992-07-21,B.E.N.M.A.,Overall,Lab,30.0,,1
+1992-08-18,B.E.N.M.A.,Overall,Con,45.0,,1
+1992-08-18,B.E.N.M.A.,Overall,Lab,31.0,,1
+1992-08-25,B.E.N.M.A.,Overall,Con,44.0,,1
+1992-08-25,B.E.N.M.A.,Overall,Lab,29.0,,1
+1992-09-10,B.E.N.M.A.,Overall,Con,42.0,,1
+1992-09-10,B.E.N.M.A.,Overall,Lab,27.0,,1
+1992-10-21,Ipsos,Overall,Con,38.0,,1
+1992-10-21,Ipsos,Overall,Lab,26.0,,1
+1992-12-15,Gallup,Overall,Con,28.0,,1
+1992-12-15,Gallup,Overall,Lab,39.0,,1
+1992-12-20,B.E.N.M.A.,Overall,Con,26.0,,1
+1992-12-20,B.E.N.M.A.,Overall,Lab,43.0,,1
+1992-12-30,B.E.N.M.A.,Overall,Con,27.0,,1
+1992-12-30,B.E.N.M.A.,Overall,Lab,40.0,,1
+1993-01-15,Gallup,Overall,Con,32.0,,1
+1993-01-15,Gallup,Overall,Lab,40.0,,1
+1993-02-15,Gallup,Overall,Con,30.0,,1
+1993-02-15,Gallup,Overall,Lab,40.0,,1
+1993-03-15,Gallup,Overall,Con,27.0,,1
+1993-03-15,Gallup,Overall,Lab,41.0,,1
+1993-04-15,Gallup,Overall,Con,28.0,,1
+1993-04-15,Gallup,Overall,Lab,41.0,,1
+1993-05-15,Gallup,Overall,Con,27.0,,1
+1993-05-15,Gallup,Overall,Lab,41.0,,1
+1993-06-15,Gallup,Overall,Con,23.0,,1
+1993-06-15,Gallup,Overall,Lab,41.0,,1
+1993-07-15,Gallup,Overall,Con,26.0,,1
+1993-07-15,Gallup,Overall,Lab,40.0,,1
+1993-08-15,Gallup,Overall,Con,26.0,,1
+1993-08-15,Gallup,Overall,Lab,38.0,,1
+1993-09-15,Gallup,Overall,Con,25.0,,1
+1993-09-15,Gallup,Overall,Lab,42.0,,1
+1993-09-20,Ipsos,Overall,Con,23.0,,1
+1993-09-20,Ipsos,Overall,Lab,25.0,,1
+1993-10-15,Gallup,Overall,Con,27.0,,1
+1993-10-15,Gallup,Overall,Lab,41.0,,1
+1993-11-15,Gallup,Overall,Con,25.0,,1
+1993-11-15,Gallup,Overall,Lab,41.0,,1
+1993-12-15,Gallup,Overall,Con,27.0,,1
+1993-12-15,Gallup,Overall,Lab,41.0,,1
+1994-01-15,Gallup,Overall,Con,25.0,,1
+1994-01-15,Gallup,Overall,Lab,43.0,,1
+1994-02-15,Gallup,Overall,Con,25.0,,1
+1994-02-15,Gallup,Overall,Lab,43.0,,1
+1994-03-15,Gallup,Overall,Con,24.0,,1
+1994-03-15,Gallup,Overall,Lab,43.0,,1
+1994-04-15,Gallup,Overall,Con,24.0,,1
+1994-04-15,Gallup,Overall,Lab,43.0,,1
+1994-05-15,Gallup,Overall,Con,23.0,,1
+1994-05-15,Gallup,Overall,Lab,43.0,,1
+1994-05-23,Ipsos,Overall,Con,25.0,,1
+1994-05-23,Ipsos,Overall,Lab,33.0,,1
+1994-06-15,Gallup,Overall,Con,22.0,,1
+1994-06-15,Gallup,Overall,Lab,47.0,,1
+1994-07-15,Gallup,Overall,Con,22.0,,1
+1994-07-15,Gallup,Overall,Lab,47.0,,1
+1994-08-15,Gallup,Overall,Con,21.0,,1
+1994-08-15,Gallup,Overall,Lab,49.0,,1
+1994-09-15,Gallup,Overall,Con,22.0,,1
+1994-09-15,Gallup,Overall,Lab,48.0,,1
+1994-10-15,Gallup,Overall,Con,21.0,,1
+1994-10-15,Gallup,Overall,Lab,48.0,,1
+1994-11-15,Gallup,Overall,Con,21.0,,1
+1994-11-15,Gallup,Overall,Lab,48.0,,1
+1994-12-15,Gallup,Overall,Con,19.0,,1
+1994-12-15,Gallup,Overall,Lab,51.0,,1
+1995-01-15,Gallup,Overall,Con,21.0,,1
+1995-01-15,Gallup,Overall,Lab,50.0,,1
+1995-02-15,Gallup,Overall,Con,20.0,,1
+1995-02-15,Gallup,Overall,Lab,49.0,,1
+1995-03-15,Gallup,Overall,Con,20.0,,1
+1995-03-15,Gallup,Overall,Lab,47.0,,1
+1995-04-15,Gallup,Overall,Con,21.0,,1
+1995-04-15,Gallup,Overall,Lab,48.0,,1
+1995-05-15,Gallup,Overall,Con,20.0,,1
+1995-05-15,Gallup,Overall,Lab,50.0,,1
+1995-06-15,Gallup,Overall,Con,20.0,,1
+1995-06-15,Gallup,Overall,Lab,50.0,,1
+1995-07-15,Gallup,Overall,Con,24.0,,1
+1995-07-15,Gallup,Overall,Lab,47.0,,1
+1995-07-24,Ipsos,Overall,Con,22.0,,1
+1995-07-24,Ipsos,Overall,Lab,33.0,,1
+1995-08-15,Gallup,Overall,Con,24.0,,1
+1995-08-15,Gallup,Overall,Lab,45.0,,1
+1995-09-15,Gallup,Overall,Con,25.0,,1
+1995-09-15,Gallup,Overall,Lab,45.0,,1
+1995-10-15,Gallup,Overall,Con,24.0,,1
+1995-10-15,Gallup,Overall,Lab,49.0,,1
+1995-11-15,Gallup,Overall,Con,24.0,,1
+1995-11-15,Gallup,Overall,Lab,47.0,,1
+1995-12-15,Gallup,Overall,Con,24.0,,1
+1995-12-15,Gallup,Overall,Lab,47.0,,1
+1996-01-15,Gallup,Overall,Con,23.0,,1
+1996-01-15,Gallup,Overall,Lab,45.0,,1
+1996-02-15,Gallup,Overall,Con,24.0,,1
+1996-02-15,Gallup,Overall,Lab,45.0,,1
+1996-03-15,Gallup,Overall,Con,23.0,,1
+1996-03-15,Gallup,Overall,Lab,47.0,,1
+1996-03-25,Ipsos,Overall,Con,24.0,,1
+1996-03-25,Ipsos,Overall,Lab,33.0,,1
+1996-04-15,Gallup,Overall,Con,23.0,,1
+1996-04-15,Gallup,Overall,Lab,47.0,,1
+1996-05-15,Gallup,Overall,Con,25.0,,1
+1996-05-15,Gallup,Overall,Lab,46.0,,1
+1996-06-15,Gallup,Overall,Con,25.0,,1
+1996-06-15,Gallup,Overall,Lab,45.0,,1
+1996-07-15,Gallup,Overall,Con,26.0,,1
+1996-07-15,Gallup,Overall,Lab,42.0,,1
+1996-07-28,Ipsos,Overall,Con,28.0,,1
+1996-07-28,Ipsos,Overall,Lab,27.0,,1
+1996-08-15,Gallup,Overall,Con,26.0,,1
+1996-08-15,Gallup,Overall,Lab,42.0,,1
+1996-09-15,Gallup,Overall,Con,27.0,,1
+1996-09-15,Gallup,Overall,Lab,43.0,,1
+1996-10-15,Gallup,Overall,Con,26.0,,1
+1996-10-15,Gallup,Overall,Lab,44.0,,1
+1996-11-15,Gallup,Overall,Con,27.0,,1
+1996-11-15,Gallup,Overall,Lab,44.0,,1
+1996-12-15,Gallup,Overall,Con,29.0,,1
+1996-12-15,Gallup,Overall,Lab,41.0,,1
+1997-01-15,Gallup,Overall,Con,36.0,,1
+1997-01-15,Gallup,Overall,Lab,45.0,,1
+1997-02-15,Gallup,Overall,Con,38.0,,1
+1997-02-15,Gallup,Overall,Lab,47.0,,1
+1997-02-24,Ipsos,Overall,Con,34.0,,1
+1997-02-24,Ipsos,Overall,Lab,30.0,,1
+1997-03-15,Gallup,Overall,Con,35.0,,1
+1997-03-15,Gallup,Overall,Lab,49.0,,1
+1997-04-08,Ipsos,Overall,Con,33.0,,1
+1997-04-08,Ipsos,Overall,Lab,26.0,,1
+1997-04-15,Gallup,Overall,Con,39.0,,1
+1997-04-15,Gallup,Overall,Lab,48.0,,1
+1997-05-15,Gallup,Overall,Con,28.0,,1
+1997-05-15,Gallup,Overall,Lab,58.0,,1
+1997-06-15,Gallup,Overall,Con,34.0,,1
+1997-06-15,Gallup,Overall,Lab,54.0,,1
+1997-07-15,Gallup,Overall,Con,30.0,,1
+1997-07-15,Gallup,Overall,Lab,58.0,,1
+1997-08-15,Gallup,Overall,Con,33.0,,1
+1997-08-15,Gallup,Overall,Lab,55.0,,1
+1997-09-15,Gallup,Overall,Con,27.0,,1
+1997-09-15,Gallup,Overall,Lab,61.0,,1
+1997-10-15,Gallup,Overall,Con,27.0,,1
+1997-10-15,Gallup,Overall,Lab,61.0,,1
+1997-11-15,Gallup,Overall,Con,28.0,,1
+1997-11-15,Gallup,Overall,Lab,58.0,,1
+1997-12-15,Gallup,Overall,Con,29.0,,1
+1997-12-15,Gallup,Overall,Lab,55.0,,1
+1998-01-15,Gallup,Overall,Con,33.0,,1
+1998-01-15,Gallup,Overall,Lab,52.0,,1
+1998-02-15,Gallup,Overall,Con,33.0,,1
+1998-02-15,Gallup,Overall,Lab,53.0,,1
+1998-03-15,Gallup,Overall,Con,33.0,,1
+1998-03-15,Gallup,Overall,Lab,50.0,,1
+1998-04-15,Gallup,Overall,Con,32.0,,1
+1998-04-15,Gallup,Overall,Lab,52.0,,1
+1998-05-15,Gallup,Overall,Con,31.0,,1
+1998-05-15,Gallup,Overall,Lab,55.0,,1
+1998-05-24,Ipsos,Overall,Con,19.0,,1
+1998-05-24,Ipsos,Overall,Lab,40.0,,1
+1998-06-15,Gallup,Overall,Con,32.0,,1
+1998-06-15,Gallup,Overall,Lab,53.0,,1
+1998-07-15,Gallup,Overall,Con,34.0,,1
+1998-07-15,Gallup,Overall,Lab,53.0,,1
+1998-08-15,Gallup,Overall,Con,34.0,,1
+1998-08-15,Gallup,Overall,Lab,52.0,,1
+1998-09-15,Gallup,Overall,Con,32.0,,1
+1998-09-15,Gallup,Overall,Lab,52.0,,1
+1998-10-15,Gallup,Overall,Con,31.0,,1
+1998-10-15,Gallup,Overall,Lab,55.0,,1
+1998-11-15,Gallup,Overall,Con,32.0,,1
+1998-11-15,Gallup,Overall,Lab,54.0,,1
+1998-12-15,Gallup,Overall,Con,31.0,,1
+1998-12-15,Gallup,Overall,Lab,53.0,,1
+1999-01-15,Gallup,Overall,Con,31.0,,1
+1999-01-15,Gallup,Overall,Lab,52.0,,1
+1999-02-15,Gallup,Overall,Con,30.0,,1
+1999-02-15,Gallup,Overall,Lab,52.0,,1
+1999-03-15,Gallup,Overall,Con,31.0,,1
+1999-03-15,Gallup,Overall,Lab,51.0,,1
+1999-04-15,Gallup,Overall,Con,30.0,,1
+1999-04-15,Gallup,Overall,Lab,56.0,,1
+1999-05-15,Gallup,Overall,Con,31.0,,1
+1999-05-15,Gallup,Overall,Lab,56.0,,1
+1999-06-15,Gallup,Overall,Con,33.0,,1
+1999-06-15,Gallup,Overall,Lab,51.0,,1
+1999-07-15,Gallup,Overall,Con,32.0,,1
+1999-07-15,Gallup,Overall,Lab,53.0,,1
+1999-07-26,Ipsos,Overall,Con,24.0,,1
+1999-07-26,Ipsos,Overall,Lab,38.0,,1
+1999-08-15,Gallup,Overall,Con,32.0,,1
+1999-08-15,Gallup,Overall,Lab,53.0,,1
+1999-09-15,Gallup,Overall,Con,32.0,,1
+1999-09-15,Gallup,Overall,Lab,54.0,,1
+1999-10-15,Gallup,Overall,Con,31.0,,1
+1999-10-15,Gallup,Overall,Lab,54.0,,1
+1999-11-15,Gallup,Overall,Con,32.0,,1
+1999-11-15,Gallup,Overall,Lab,53.0,,1
+1999-12-15,Gallup,Overall,Con,29.0,,1
+1999-12-15,Gallup,Overall,Lab,53.0,,1
+2000-01-15,Gallup,Overall,Con,29.0,,1
+2000-01-15,Gallup,Overall,Lab,52.0,,1
+2000-01-25,Ipsos,Overall,Con,22.0,,1
+2000-01-25,Ipsos,Overall,Lab,40.0,,1
+2000-02-15,Gallup,Overall,Con,32.0,,1
+2000-02-15,Gallup,Overall,Lab,51.0,,1
+2000-03-15,Gallup,Overall,Con,33.0,,1
+2000-03-15,Gallup,Overall,Lab,50.0,,1
+2000-04-15,Gallup,Overall,Con,34.0,,1
+2000-04-15,Gallup,Overall,Lab,48.0,,1
+2000-05-15,Gallup,Overall,Con,37.0,,1
+2000-05-15,Gallup,Overall,Lab,44.0,,1
+2000-06-15,Gallup,Overall,Con,35.0,,1
+2000-06-15,Gallup,Overall,Lab,43.0,,1
+2000-07-15,Gallup,Overall,Con,37.0,,1
+2000-07-15,Gallup,Overall,Lab,47.0,,1
+2000-07-24,Ipsos,Overall,Con,26.0,,1
+2000-07-24,Ipsos,Overall,Lab,35.0,,1
+2000-08-15,Gallup,Overall,Con,35.0,,1
+2000-08-15,Gallup,Overall,Lab,50.0,,1
+2000-09-15,Gallup,Overall,Con,42.0,,1
+2000-09-15,Gallup,Overall,Lab,41.0,,1
+2000-10-15,Gallup,Overall,Con,39.0,,1
+2000-10-15,Gallup,Overall,Lab,44.0,,1
+2000-11-15,Gallup,Overall,Con,36.0,,1
+2000-11-15,Gallup,Overall,Lab,46.0,,1
+2000-12-15,Gallup,Overall,Con,37.0,,1
+2000-12-15,Gallup,Overall,Lab,48.0,,1
+2001-01-15,Gallup,Overall,Con,32.0,,1
+2001-01-15,Gallup,Overall,Lab,50.0,,1
+2001-02-15,Gallup,Overall,Con,31.0,,1
+2001-02-15,Gallup,Overall,Lab,50.0,,1
+2001-02-20,Ipsos,Overall,Con,18.0,,1
+2001-02-20,Ipsos,Overall,Lab,44.0,,1
+2001-03-15,Gallup,Overall,Con,31.0,,1
+2001-03-15,Gallup,Overall,Lab,53.0,,1
+2001-08-30,B.E.N.M.A.,Overall,Con,26.0,,1
+2001-08-30,B.E.N.M.A.,Overall,Lab,40.0,,1
+2002-02-26,Ipsos,Overall,Con,18.0,,1
+2002-02-26,Ipsos,Overall,Lab,44.0,,1
+2003-09-16,Ipsos,Overall,Con,20.0,,1
+2003-09-16,Ipsos,Overall,Lab,31.0,,1
+2004-09-14,Ipsos,Overall,Con,18.0,,1
+2004-09-14,Ipsos,Overall,Lab,32.0,,1
+2005-04-11,Ipsos,Overall,Con,18.0,,1
+2005-04-11,Ipsos,Overall,Lab,44.0,,1
+2006-09-06,Ipsos,Overall,Con,18.0,,1
+2006-09-06,Ipsos,Overall,Lab,31.0,,1
+2007-09-26,Ipsos,Overall,Con,13.0,,1
+2007-09-26,Ipsos,Overall,Lab,38.0,,1
+2008-06-15,Ipsos,Overall,Con,36.0,,1
+2008-06-15,Ipsos,Overall,Lab,27.0,,1
+2008-07-20,Ipsos,Overall,Con,37.0,,1
+2008-07-20,Ipsos,Overall,Lab,21.0,,1
+2008-08-17,Ipsos,Overall,Con,38.0,,1
+2008-08-17,Ipsos,Overall,Lab,23.0,,1
+2009-01-18,Ipsos,Overall,Con,30.0,,1
+2009-01-18,Ipsos,Overall,Lab,29.0,,1
+2009-04-19,Ipsos,Overall,Con,30.0,,1
+2009-04-19,Ipsos,Overall,Lab,25.0,,1
+2009-09-27,Ipsos,Overall,Con,30.0,,1
+2009-09-27,Ipsos,Overall,Lab,25.0,,1
+2010-03-22,Ipsos,Overall,Con,29.0,,1
+2010-03-22,Ipsos,Overall,Lab,26.0,,1
+2010-10-17,Ipsos,Overall,Con,38.0,,1
+2010-10-17,Ipsos,Overall,Lab,25.0,,1
+2011-03-13,Ipsos,Overall,Con,31.0,,1
+2011-03-13,Ipsos,Overall,Lab,28.0,,1
+2011-09-12,Ipsos,Overall,Con,33.0,,1
+2011-09-12,Ipsos,Overall,Lab,23.0,,1
+2012-05-14,Ipsos,Overall,Con,31.0,,1
+2012-05-14,Ipsos,Overall,Lab,30.0,,1
+2012-09-17,Ipsos,Overall,Con,30.0,,1
+2012-09-17,Ipsos,Overall,Lab,25.0,,1
+2013-03-11,Ipsos,Overall,Con,27.0,,1
+2013-03-11,Ipsos,Overall,Lab,26.0,,1
+2015-07-04,B.E.N.M.A.,Overall,Con,39.0,,1
+2015-07-04,B.E.N.M.A.,Overall,Lab,18.0,,1
+2015-10-08,B.E.N.M.A.,Overall,Con,40.0,,1
+2015-10-08,B.E.N.M.A.,Overall,Lab,22.0,,1
+2016-01-18,B.E.N.M.A.,Overall,Con,37.0,,1
+2016-01-18,B.E.N.M.A.,Overall,Lab,15.0,,1
+2016-03-28,B.E.N.M.A.,Overall,Con,35.0,,1
+2016-03-28,B.E.N.M.A.,Overall,Lab,16.0,,1
+2017-03-07,Ipsos,Overall,Con,41.0,,1
+2017-03-07,Ipsos,Overall,Lab,29.0,,1
+2017-04-25,Ipsos,Overall,Con,52.0,,1
+2017-04-25,Ipsos,Overall,Lab,17.0,,1
+2017-05-25,B.E.N.M.A.,Overall,Con,38.0,,1
+2017-05-25,B.E.N.M.A.,Overall,Lab,28.0,,1
+2017-05-29,B.E.N.M.A.,Overall,Con,33.0,,1
+2017-05-29,B.E.N.M.A.,Overall,Lab,25.0,,1
+2017-06-01,B.E.N.M.A.,Overall,Con,37.0,,1
+2017-06-01,B.E.N.M.A.,Overall,Lab,26.0,,1
+2017-06-02,B.E.N.M.A.,Overall,Con,35.0,,1
+2017-06-02,B.E.N.M.A.,Overall,Lab,24.0,,1
+2017-06-03,Ipsos,Overall,Con,37.0,,1
+2017-06-03,Ipsos,Overall,Lab,31.0,,1
+2017-10-24,ICM,Overall,Con,39.0,,1
+2017-10-24,ICM,Overall,Lab,26.0,,1
+2017-11-16,Opinium,Overall,Con,36.0,,1
+2017-11-16,Opinium,Overall,Lab,28.0,,1
+2017-11-26,ICM,Overall,Con,36.0,,1
+2017-11-26,ICM,Overall,Lab,28.0,,1
+2017-12-14,Opinium,Overall,Con,37.0,,1
+2017-12-14,Opinium,Overall,Lab,28.0,,1
+2018-01-14,ICM,Overall,Con,36.0,,1
+2018-01-14,ICM,Overall,Lab,22.0,,1
+2018-03-07,Ipsos,Overall,Con,41.0,,1
+2018-03-07,Ipsos,Overall,Lab,25.0,,1
+2018-07-14,Deltapoll,Overall,Con,39.0,,1
+2018-07-14,Deltapoll,Overall,Lab,36.0,,1
+2018-07-22,ICM,Overall,Con,35.0,,1
+2018-07-22,ICM,Overall,Lab,24.0,,1
+2018-11-28,Ipsos,Overall,Con,41.0,,1
+2018-11-28,Ipsos,Overall,Lab,32.0,,1
+2019-02-11,Deltapoll,Overall,Con,45.0,,1
+2019-02-11,Deltapoll,Overall,Lab,31.0,,1
+2019-02-22,Deltapoll,Overall,Con,46.0,,1
+2019-02-22,Deltapoll,Overall,Lab,28.0,,1
+2019-07-27,Deltapoll,Overall,Con,48.0,,1
+2019-07-27,Deltapoll,Overall,Lab,25.0,,1
+2019-11-01,Opinium,Overall,Con,39.0,,1
+2019-11-01,Opinium,Overall,Lab,21.0,,1
+2019-11-02,Deltapoll,Overall,Con,47.0,,1
+2019-11-02,Deltapoll,Overall,Lab,28.0,,1
+2019-11-08,Panelbase,Overall,Con,46.0,,1
+2019-11-08,Panelbase,Overall,Lab,21.0,,1
+2019-11-09,Deltapoll,Overall,Con,48.0,,1
+2019-11-09,Deltapoll,Overall,Lab,28.0,,1
+2020-12-07,YouGov,18-34,Con,23.0,,1
+2020-12-07,YouGov,18-34,Lab,18.0,,1
+2021-02-11,Opinium,Overall,Con,36.0,,1
+2021-02-11,Opinium,Overall,Lab,27.0,,1
+2021-03-03,Opinium,Overall,Con,39.0,,1
+2021-03-03,Opinium,Overall,Lab,25.0,,1
+2021-03-29,Redfield & Wilton,Overall,Con,46.0,,1
+2021-03-29,Redfield & Wilton,Overall,Lab,29.0,,1
+2021-04-19,Redfield & Wilton,Overall,Con,47.0,,1
+2021-04-19,Redfield & Wilton,Overall,Lab,27.0,,1
+2021-05-10,Redfield & Wilton,Overall,Con,50.0,,1
+2021-05-10,Redfield & Wilton,Overall,Lab,26.0,,1
+2021-05-31,Redfield & Wilton,Overall,Con,48.0,,1
+2021-05-31,Redfield & Wilton,Overall,Lab,25.0,,1
+2021-06-28,Redfield & Wilton,Overall,Con,43.0,,1
+2021-06-28,Redfield & Wilton,Overall,Lab,30.0,,1
+2021-07-12,Redfield & Wilton,Overall,Con,44.0,,1
+2021-07-12,Redfield & Wilton,Overall,Lab,28.0,,1
+2021-08-02,Redfield & Wilton,Overall,Con,44.0,,1
+2021-08-02,Redfield & Wilton,Overall,Lab,28.0,,1
+2021-08-16,Redfield & Wilton,Overall,Con,44.0,,1
+2021-08-16,Redfield & Wilton,Overall,Lab,30.0,,1
+2021-09-16,Opinium,Overall,Con,38.0,,1
+2021-09-16,Opinium,Overall,Lab,26.0,,1
+2021-09-20,Redfield & Wilton,Overall,Con,42.0,,1
+2021-09-20,Redfield & Wilton,Overall,Lab,28.0,,1
+2021-10-11,Redfield & Wilton,Overall,Con,43.0,,1
+2021-10-11,Redfield & Wilton,Overall,Lab,29.0,,1
+2021-10-28,Opinium,Overall,Con,40.0,,1
+2021-10-28,Opinium,Overall,Lab,25.0,,1
+2021-11-08,Redfield & Wilton,Overall,Con,42.0,,1
+2021-11-08,Redfield & Wilton,Overall,Lab,28.0,,1
+2022-01-24,Redfield & Wilton,Overall,Con,35.0,,1
+2022-01-24,Redfield & Wilton,Overall,Lab,37.0,,1
+2022-01-28,Opinium,Overall,Con,34.0,,1
+2022-01-28,Opinium,Overall,Lab,32.0,,1
+2022-02-11,Opinium,Overall,Con,30.0,,1
+2022-02-11,Opinium,Overall,Lab,29.0,,1
+2022-02-28,Redfield & Wilton,Overall,Con,39.0,,1
+2022-02-28,Redfield & Wilton,Overall,Lab,36.0,,1
+2022-03-07,Redfield & Wilton,Overall,Con,39.0,,1
+2022-03-07,Redfield & Wilton,Overall,Lab,35.0,,1
+2022-03-13,Redfield & Wilton,Overall,Con,37.0,,1
+2022-03-13,Redfield & Wilton,Overall,Lab,36.0,,1
+2022-03-23,Opinium,Overall,Con,32.0,,1
+2022-03-23,Opinium,Overall,Lab,34.0,,1
+2022-03-27,Redfield & Wilton,Overall,Con,38.0,,1
+2022-03-27,Redfield & Wilton,Overall,Lab,33.0,,1
+2022-04-01,Ipsos,Overall,Con,32.0,,1
+2022-04-01,Ipsos,Overall,Lab,26.0,,1
+2022-04-24,Ipsos,Overall,Con,32.0,,1
+2022-04-24,Ipsos,Overall,Lab,26.0,,1
+2022-05-08,Redfield & Wilton,Overall,Con,32.0,,1
+2022-05-08,Redfield & Wilton,Overall,Lab,39.0,,1
+2022-05-14,Ipsos,Overall,Con,36.0,,1
+2022-05-14,Ipsos,Overall,Lab,27.0,,1
+2022-05-15,Redfield & Wilton,Overall,Con,32.0,,1
+2022-05-15,Redfield & Wilton,Overall,Lab,38.0,,1
+2022-05-22,Redfield & Wilton,Overall,Con,34.0,,1
+2022-05-22,Redfield & Wilton,Overall,Lab,35.0,,1
+2022-05-29,Redfield & Wilton,Overall,Con,34.0,,1
+2022-05-29,Redfield & Wilton,Overall,Lab,38.0,,1
+2022-06-12,Redfield & Wilton,Overall,Con,34.0,,1
+2022-06-12,Redfield & Wilton,Overall,Lab,37.0,,1
+2022-07-03,Redfield & Wilton,Overall,Con,36.0,,1
+2022-07-03,Redfield & Wilton,Overall,Lab,35.0,,1
+2022-07-06,Redfield & Wilton,Overall,Con,36.0,,1
+2022-07-06,Redfield & Wilton,Overall,Lab,35.0,,1
+2022-07-07,Opinium,Overall,Con,27.0,,1
+2022-07-07,Opinium,Overall,Lab,33.0,,1
+2022-08-21,Redfield & Wilton,Overall,Con,26.0,,1
+2022-08-21,Redfield & Wilton,Overall,Lab,34.0,,1
+2022-08-28,Redfield & Wilton,Overall,Con,27.0,,1
+2022-08-28,Redfield & Wilton,Overall,Lab,32.0,,1
+2022-09-24,Ipsos,Overall,Con,33.0,,1
+2022-09-24,Ipsos,Overall,Lab,40.0,,1
+2022-09-28,Ipsos,Overall,Con,25.0,,1
+2022-09-28,Ipsos,Overall,Lab,38.0,,1
+2022-09-29,Opinium,Overall,Con,21.0,,1
+2022-09-29,Opinium,Overall,Lab,37.0,,1
+2022-09-30,People Polling,Overall,Con,10.0,,1
+2022-09-30,People Polling,Overall,Lab,39.0,,1
+2022-10-05,Redfield & Wilton,Overall,Con,18.0,,1
+2022-10-05,Redfield & Wilton,Overall,Lab,41.0,,1
+2022-10-18,Survation,Overall,Con,16.0,,1
+2022-10-18,Survation,Overall,Lab,47.0,,1
+2022-10-27,Opinium,Overall,Con,33.0,,1
+2022-10-27,Opinium,Overall,Lab,29.0,,1
+2022-10-29,Deltapoll,Overall,Con,37.0,,1
+2022-10-29,Deltapoll,Overall,Lab,42.0,,1
+2022-11-02,Opinium,Overall,Con,28.0,,1
+2022-11-02,Opinium,Overall,Lab,29.0,,1
+2022-11-02,Survation,Overall,Con,30.0,,1
+2022-11-02,Survation,Overall,Lab,42.0,,1
+2022-11-05,Deltapoll,Overall,Con,34.0,,1
+2022-11-05,Deltapoll,Overall,Lab,43.0,,1
+2022-11-12,Ipsos,Overall,Con,35.0,,1
+2022-11-12,Ipsos,Overall,Lab,42.0,,1
+2022-11-27,Redfield & Wilton,Overall,Con,28.0,,1
+2022-11-27,Redfield & Wilton,Overall,Lab,35.0,,1
+2022-12-04,Redfield & Wilton,Overall,Con,26.0,,1
+2022-12-04,Redfield & Wilton,Overall,Lab,36.0,,1
+2022-12-10,Deltapoll,Overall,Con,37.0,,1
+2022-12-10,Deltapoll,Overall,Lab,41.0,,1
+2023-01-08,Redfield & Wilton,Overall,Con,25.0,,1
+2023-01-08,Redfield & Wilton,Overall,Lab,35.0,,1
+2023-01-15,Redfield & Wilton,Overall,Con,27.0,,1
+2023-01-15,Redfield & Wilton,Overall,Lab,34.0,,1
+2023-02-04,Deltapoll,Overall,Con,33.0,,1
+2023-02-04,Deltapoll,Overall,Lab,44.0,,1
+2023-02-11,Deltapoll,Overall,Con,32.0,,1
+2023-02-11,Deltapoll,Overall,Lab,46.0,,1
+2023-02-18,Deltapoll,Overall,Con,30.0,,1
+2023-02-18,Deltapoll,Overall,Lab,49.0,,1
+2023-02-25,Deltapoll,Overall,Con,44.0,,1
+2023-02-25,Deltapoll,Overall,Lab,33.0,,1
+2023-02-25,Ipsos,Overall,Con,24.0,,1
+2023-02-25,Ipsos,Overall,Lab,30.0,,1
+2023-03-04,Deltapoll,Overall,Con,35.0,,1
+2023-03-04,Deltapoll,Overall,Lab,48.0,,1
+2023-03-05,Redfield & Wilton,Overall,Con,30.0,,1
+2023-03-05,Redfield & Wilton,Overall,Lab,35.0,,1
+2023-03-12,Deltapoll,Overall,Con,34.0,,1
+2023-03-12,Deltapoll,Overall,Lab,46.0,,1
+2023-03-13,Survation,Overall,Con,34.0,,1
+2023-03-13,Survation,Overall,Lab,39.0,,1
+2023-03-18,Deltapoll,Overall,Con,34.0,,1
+2023-03-18,Deltapoll,Overall,Lab,46.0,,1
+2023-03-18,Survation,Overall,Con,34.0,,1
+2023-03-18,Survation,Overall,Lab,41.0,,1
+2023-03-25,Deltapoll,Overall,Con,39.0,,1
+2023-03-25,Deltapoll,Overall,Lab,44.0,,1
+2023-04-01,Deltapoll,Overall,Con,32.0,,1
+2023-04-01,Deltapoll,Overall,Lab,44.0,,1
+2023-04-13,Opinium,Overall,Con,29.0,,1
+2023-04-13,Opinium,Overall,Lab,30.0,,1
+2023-04-15,Deltapoll,Overall,Con,37.0,,1
+2023-04-15,Deltapoll,Overall,Lab,41.0,,1
+2023-04-25,Deltapoll,Overall,Con,35.0,,1
+2023-04-25,Deltapoll,Overall,Lab,41.0,,1
+2023-05-01,Deltapoll,Overall,Con,37.0,,1
+2023-05-01,Deltapoll,Overall,Lab,40.0,,1
+2023-05-07,Deltapoll,Overall,Con,37.0,,1
+2023-05-07,Deltapoll,Overall,Lab,40.0,,1
+2023-05-07,Redfield & Wilton,Overall,Con,29.0,,1
+2023-05-07,Redfield & Wilton,Overall,Lab,32.0,,1
+2023-05-13,Deltapoll,Overall,Con,32.0,,1
+2023-05-13,Deltapoll,Overall,Lab,42.0,,1
+2023-05-20,Deltapoll,Overall,Con,36.0,,1
+2023-05-20,Deltapoll,Overall,Lab,42.0,,1
+2023-05-24,Opinium,Overall,Con,28.0,,1
+2023-05-24,Opinium,Overall,Lab,33.0,,1
+2023-05-28,Redfield & Wilton,Overall,Con,28.0,,1
+2023-05-28,Redfield & Wilton,Overall,Lab,33.0,,1
+2023-06-04,Redfield & Wilton,Overall,Con,27.0,,1
+2023-06-04,Redfield & Wilton,Overall,Lab,37.0,,1
+2023-06-10,Deltapoll,Overall,Con,35.0,,1
+2023-06-10,Deltapoll,Overall,Lab,41.0,,1
+2023-06-11,Redfield & Wilton,Overall,Con,25.0,,1
+2023-06-11,Redfield & Wilton,Overall,Lab,36.0,,1
+2023-06-18,Redfield & Wilton,Overall,Con,24.0,,1
+2023-06-18,Redfield & Wilton,Overall,Lab,36.0,,1
+2023-06-24,Deltapoll,Overall,Con,32.0,,1
+2023-06-24,Deltapoll,Overall,Lab,44.0,,1
+2023-07-01,Deltapoll,Overall,Con,31.0,,1
+2023-07-01,Deltapoll,Overall,Lab,43.0,,1
+2023-07-15,Deltapoll,Overall,Con,31.0,,1
+2023-07-15,Deltapoll,Overall,Lab,44.0,,1
+2023-07-23,Redfield & Wilton,Overall,Con,27.0,,1
+2023-07-23,Redfield & Wilton,Overall,Lab,34.0,,1
+2023-07-29,Deltapoll,Overall,Con,31.0,,1
+2023-07-29,Deltapoll,Overall,Lab,45.0,,1
+2023-08-05,Deltapoll,Overall,Con,33.0,,1
+2023-08-05,Deltapoll,Overall,Lab,41.0,,1
+2023-08-06,Redfield & Wilton,Overall,Con,25.0,,1
+2023-08-06,Redfield & Wilton,Overall,Lab,32.0,,1
+2023-08-10,Deltapoll,Overall,Con,31.0,,1
+2023-08-10,Deltapoll,Overall,Lab,45.0,,1
+2023-08-13,Redfield & Wilton,Overall,Con,26.0,,1
+2023-08-13,Redfield & Wilton,Overall,Lab,33.0,,1
+2023-08-19,Deltapoll,Overall,Con,29.0,,1
+2023-08-19,Deltapoll,Overall,Lab,45.0,,1
+2023-08-20,Redfield & Wilton,Overall,Con,23.0,,1
+2023-08-20,Redfield & Wilton,Overall,Lab,34.0,,1
+2023-08-27,Redfield & Wilton,Overall,Con,25.0,,1
+2023-08-27,Redfield & Wilton,Overall,Lab,37.0,,1
+2023-09-23,Deltapoll,Overall,Con,30.0,,1
+2023-09-23,Deltapoll,Overall,Lab,42.0,,1
+2023-09-30,Deltapoll,Overall,Con,32.0,,1
+2023-09-30,Deltapoll,Overall,Lab,43.0,,1
+2023-10-06,Deltapoll,Overall,Con,32.0,,1
+2023-10-06,Deltapoll,Overall,Lab,42.0,,1
+2023-10-14,Deltapoll,Overall,Con,29.0,,1
+2023-10-14,Deltapoll,Overall,Lab,46.0,,1
+2023-10-15,Redfield & Wilton,Overall,Con,26.0,,1
+2023-10-15,Redfield & Wilton,Overall,Lab,34.0,,1
+2023-10-18,Deltapoll,Overall,Con,31.0,,1
+2023-10-18,Deltapoll,Overall,Lab,44.0,,1
+2023-10-22,Redfield & Wilton,Overall,Con,27.0,,1
+2023-10-22,Redfield & Wilton,Overall,Lab,33.0,,1
+2023-10-29,Redfield & Wilton,Overall,Con,25.0,,1
+2023-10-29,Redfield & Wilton,Overall,Lab,33.0,,1
+2023-11-04,B.E.N.M.A.,Overall,Con,26.0,,1
+2023-11-04,B.E.N.M.A.,Overall,Lab,40.0,,1
+2023-11-04,Ipsos,Overall,Con,16.0,,1
+2023-11-04,Ipsos,Overall,Lab,29.0,,1
+2023-11-12,Redfield & Wilton,Overall,Con,25.0,,1
+2023-11-12,Redfield & Wilton,Overall,Lab,35.0,,1
+2023-12-15,B.E.N.M.A.,Overall,Con,30.0,,1
+2023-12-15,B.E.N.M.A.,Overall,Lab,41.0,,1
+2023-12-17,Redfield & Wilton,Overall,Con,28.0,,1
+2023-12-17,Redfield & Wilton,Overall,Lab,33.0,,1
+2024-01-07,Redfield & Wilton,Overall,Con,24.0,,1
+2024-01-07,Redfield & Wilton,Overall,Lab,31.0,,1
+2024-01-14,Redfield & Wilton,Overall,Con,24.0,,1
+2024-01-14,Redfield & Wilton,Overall,Lab,35.0,,1
+2024-01-28,Redfield & Wilton,Overall,Con,24.0,,1
+2024-01-28,Redfield & Wilton,Overall,Lab,37.0,,1
+2024-01-30,Redfield & Wilton,Overall,Con,27.0,,1
+2024-01-30,Redfield & Wilton,Overall,Lab,34.0,,1
+2024-01-30,Survation,Overall,Con,32.0,,1
+2024-01-30,Survation,Overall,Lab,38.0,,1
+2024-02-03,Deltapoll,Overall,Con,28.0,,1
+2024-02-03,Deltapoll,Overall,Lab,46.0,,1
+2024-02-04,Redfield & Wilton,Overall,Con,25.0,,1
+2024-02-04,Redfield & Wilton,Overall,Lab,34.0,,1
+2024-02-09,Deltapoll,Overall,Con,32.0,,1
+2024-02-09,Deltapoll,Overall,Lab,45.0,,1
+2024-02-10,Deltapoll,Overall,Con,32.0,,1
+2024-02-10,Deltapoll,Overall,Lab,45.0,,1
+2024-02-11,Survation,Overall,Con,31.0,,1
+2024-02-11,Survation,Overall,Lab,38.0,,1
+2024-02-17,Deltapoll,Overall,Con,29.0,,1
+2024-02-17,Deltapoll,Overall,Lab,46.0,,1
+2024-02-25,Redfield & Wilton,Overall,Con,24.0,,1
+2024-02-25,Redfield & Wilton,Overall,Lab,35.0,,1
+2024-03-03,Redfield & Wilton,Overall,Con,25.0,,1
+2024-03-03,Redfield & Wilton,Overall,Lab,35.0,,1
+2024-03-17,Redfield & Wilton,Overall,Con,23.0,,1
+2024-03-17,Redfield & Wilton,Overall,Lab,36.0,,1
+2024-03-18,Deltapoll,Overall,Con,30.0,,1
+2024-03-18,Deltapoll,Overall,Lab,46.0,,1
+2024-03-24,Redfield & Wilton,Overall,Con,24.0,,1
+2024-03-24,Redfield & Wilton,Overall,Lab,35.0,,1
+2024-03-25,Deltapoll,Overall,Con,34.0,,1
+2024-03-25,Deltapoll,Overall,Lab,44.0,,1
+2024-04-07,JL Partners,Overall,Con,30.0,,1
+2024-04-07,JL Partners,Overall,Lab,41.0,,1
+2024-04-15,Deltapoll,Overall,Con,31.0,,1
+2024-04-15,Deltapoll,Overall,Lab,46.0,,1
+2024-04-19,Deltapoll,Overall,Con,30.0,,1
+2024-04-19,Deltapoll,Overall,Lab,46.0,,1
+2024-04-26,Deltapoll,Overall,Con,26.0,,1
+2024-04-26,Deltapoll,Overall,Lab,46.0,,1
+2024-05-03,Deltapoll,Overall,Con,30.0,,1
+2024-05-03,Deltapoll,Overall,Lab,46.0,,1
+2024-05-10,Deltapoll,Overall,Con,30.0,,1
+2024-05-10,Deltapoll,Overall,Lab,48.0,,1
+2024-05-17,Deltapoll,Overall,Con,27.0,,1
+2024-05-17,Deltapoll,Overall,Lab,47.0,,1
+2024-05-20,Survation,Overall,Con,31.0,,1
+2024-05-20,Survation,Overall,Lab,43.0,,1
+2024-05-23,Deltapoll,Overall,Con,28.0,,1
+2024-05-23,Deltapoll,Overall,Lab,47.0,,1
+2024-05-24,JL Partners,Overall,Con,30.0,,1
+2024-05-24,JL Partners,Overall,Lab,38.0,,1
+2024-05-25,Survation,Overall,Con,30.0,,1
+2024-05-25,Survation,Overall,Lab,42.0,,1
+2024-05-26,Redfield & Wilton,Overall,Con,23.0,,1
+2024-05-26,Redfield & Wilton,Overall,Lab,37.0,,1
+2024-06-01,Redfield & Wilton,Overall,Con,23.0,,1
+2024-06-01,Redfield & Wilton,Overall,Lab,39.0,,1
+2024-06-03,Deltapoll,Overall,Con,29.0,,1
+2024-06-03,Deltapoll,Overall,Lab,52.0,,1
+2024-06-05,Opinium,Overall,Con,25.0,,1
+2024-06-05,Opinium,Overall,Lab,35.0,,1
+2024-06-06,Redfield & Wilton,Overall,Con,23.0,,1
+2024-06-06,Redfield & Wilton,Overall,Lab,37.0,,1
+2024-06-08,Deltapoll,Overall,Con,30.0,,1
+2024-06-08,Deltapoll,Overall,Lab,47.0,,1
+2024-06-09,JL Partners,Overall,Con,28.0,,1
+2024-06-09,JL Partners,Overall,Lab,39.0,,1
+2024-06-14,Opinium,Overall,Con,26.0,,1
+2024-06-14,Opinium,Overall,Lab,34.0,,1
+2024-06-15,JL Partners,Overall,Con,26.0,,1
+2024-06-15,JL Partners,Overall,Lab,40.0,,1
+2024-06-17,Deltapoll,Overall,Con,28.0,,1
+2024-06-17,Deltapoll,Overall,Lab,50.0,,1
+2024-06-18,Survation,Overall,Con,32.0,,1
+2024-06-18,Survation,Overall,Lab,40.0,,1
+2024-06-23,Redfield & Wilton,Overall,Con,23.0,,1
+2024-06-23,Redfield & Wilton,Overall,Lab,38.0,,1
+2024-06-24,Deltapoll,Overall,Con,28.0,,1
+2024-06-24,Deltapoll,Overall,Lab,50.0,,1
+2024-06-24,JL Partners,Overall,Con,26.0,,1
+2024-06-24,JL Partners,Overall,Lab,41.0,,1
+2024-06-25,Survation,Overall,Con,27.0,,1
+2024-06-25,Survation,Overall,Lab,43.0,,1
+2024-06-27,Deltapoll,Overall,Con,31.0,,1
+2024-06-27,Deltapoll,Overall,Lab,47.0,,1
+2024-07-03,Deltapoll,Overall,Con,31.0,,1
+2024-07-03,Deltapoll,Overall,Lab,47.0,,1
+2024-08-14,Opinium,Overall,Con,25.0,,1
+2024-08-14,Opinium,Overall,Lab,33.0,,1
+2024-10-03,Opinium,Overall,Con,26.0,,1
+2024-10-03,Opinium,Overall,Lab,26.0,,1
+2024-10-07,Deltapoll,Overall,Con,34.0,,1
+2024-10-07,Deltapoll,Overall,Lab,39.0,,1
+2024-10-16,Opinium,Overall,Con,25.0,,1
+2024-10-16,Opinium,Overall,Lab,24.0,,1
+2025-01-10,Opinium,Overall,Con,25.0,,1
+2025-01-10,Opinium,Overall,Lab,31.0,,1
+2025-01-17,Deltapoll,Overall,Con,37.0,,1
+2025-01-17,Deltapoll,Overall,Lab,31.0,,1
+2025-01-23,Opinium,Overall,Con,23.0,,1
+2025-01-23,Opinium,Overall,Lab,24.0,,1
+2025-01-28,BMG Research,Overall,Con,22.0,,1
+2025-01-28,BMG Research,Overall,Lab,21.0,,1
+2025-03-17,Deltapoll,Overall,Con,35.0,,1
+2025-03-17,Deltapoll,Overall,Lab,35.0,,1
+2025-03-21,Opinium,Overall,Con,24.0,,1
+2025-03-21,Opinium,Overall,Lab,21.0,,1
+2025-03-27,BMG Research,Overall,Con,21.0,,1
+2025-03-27,BMG Research,Overall,Lab,19.0,,1
+2025-03-28,Opinium,Overall,Con,22.0,,1
+2025-03-28,Opinium,Overall,Lab,22.0,,1
+2025-04-11,B.E.N.M.A.,Overall,Con,24.0,,1
+2025-04-11,B.E.N.M.A.,Overall,Lab,23.0,,1
+2025-05-02,Opinium,Overall,Con,20.0,,1
+2025-05-02,Opinium,Overall,Lab,20.0,,1
+2025-05-16,Opinium,Overall,Con,19.0,,1
+2025-05-16,Opinium,Overall,Lab,21.0,,1
+2025-05-28,BMG Research,Overall,Con,17.0,,1
+2025-05-28,BMG Research,Overall,Lab,18.0,,1
+2025-05-30,Opinium,Overall,Con,20.0,,1
+2025-05-30,Opinium,Overall,Lab,22.0,,1
+2025-06-02,Survation,Overall,Con,23.0,,1
+2025-06-02,Survation,Overall,Lab,26.0,,1
+2025-07-06,Freshwater Strategy,Overall,Con,28.0,,1
+2025-07-06,Freshwater Strategy,Overall,Lab,25.0,,1
+2025-07-07,More in Common,Overall,Con,23.0,,1
+2025-07-07,More in Common,Overall,Lab,19.0,,1
+2025-07-11,Opinium,Overall,Con,20.0,,1
+2025-07-11,Opinium,Overall,Lab,20.0,,1
+2025-07-18,JL Partners,Overall,Con,23.0,,1
+2025-07-18,JL Partners,Overall,Lab,21.0,,1
+2025-07-25,Opinium,Overall,Con,23.0,,1
+2025-07-25,Opinium,Overall,Lab,23.0,,1
+2025-07-31,BMG Research,Overall,Con,18.0,,1
+2025-07-31,BMG Research,Overall,Lab,18.0,,1
+2025-08-03,More in Common,Overall,Con,20.0,,1
+2025-08-03,More in Common,Overall,Lab,20.0,,1
+2025-10-03,Opinium,Overall,Con,20.0,,1
+2025-10-03,Opinium,Overall,Lab,22.0,,1
+2025-10-24,Opinium,Overall,Con,22.0,,1
+2025-10-24,Opinium,Overall,Lab,18.0,,1
+2025-11-07,Opinium,Overall,Con,29.0,,1
+2025-11-07,Opinium,Overall,Lab,24.0,,1
+2025-11-21,Opinium,Overall,Con,29.0,,1
+2025-11-21,Opinium,Overall,Lab,22.0,,1
+2025-11-28,Opinium,Overall,Con,25.0,,1
+2025-11-28,Opinium,Overall,Lab,19.0,,1
+2026-01-23,Opinium,Overall,Con,22.0,,1
+2026-01-23,Opinium,Overall,Lab,20.0,,1
+2026-02-01,Freshwater Strategy,Overall,Con,33.0,,1
+2026-02-01,Freshwater Strategy,Overall,Lab,20.0,,1
+2026-02-27,Opinium,Overall,Con,20.0,,1
+2026-02-27,Opinium,Overall,Lab,19.0,,1
+2026-03-05,Survation,Overall,Con,34.0,,1
+2026-03-05,Survation,Overall,Lab,27.0,,1
+2026-03-06,Opinium,Overall,Con,23.0,,1
+2026-03-06,Opinium,Overall,Lab,19.0,,1
+2026-04-12,Freshwater Strategy,Overall,Con,25.0,,1
+2026-04-12,Freshwater Strategy,Overall,Lab,18.0,,1
+2026-05-08,Opinium,Overall,Con,27.0,,1
+2026-05-08,Opinium,Overall,Lab,19.0,,1
+2026-07-02,Opinium,18-34,Con,20.0,,1
+2026-07-02,Opinium,18-34,Lab,23.0,,1
+2026-07-02,Opinium,35-49,Con,20.0,,1
+2026-07-02,Opinium,35-49,Lab,21.0,,1
+2026-07-02,Opinium,50-64,Con,25.0,,1
+2026-07-02,Opinium,50-64,Lab,18.0,,1
+2026-07-02,Opinium,65+,Con,36.0,,1
+2026-07-02,Opinium,65+,Lab,12.0,,1
+2026-07-02,Opinium,London,Con,23.0,,1
+2026-07-02,Opinium,London,Lab,23.0,,1
+2026-07-02,Opinium,Midlands,Con,28.0,,1
+2026-07-02,Opinium,Midlands,Lab,13.0,,1
+2026-07-02,Opinium,Northern England,Con,24.0,,1
+2026-07-02,Opinium,Northern England,Lab,18.0,,1
+2026-07-02,Opinium,Overall,Con,25.0,,1
+2026-07-02,Opinium,Overall,Lab,19.0,,1
+2026-07-02,Opinium,Scotland,Con,18.0,,1
+2026-07-02,Opinium,Scotland,Lab,28.0,,1
+2026-07-02,Opinium,Southern England,Con,27.0,,1
+2026-07-02,Opinium,Southern England,Lab,18.0,,1
+2026-07-02,Opinium,Wales,Con,29.0,,1
+2026-07-02,Opinium,Wales,Lab,22.0,,1
+2026-10-01,Opinium,18-34,Con,39.5,,2
+2026-10-01,Opinium,18-34,Lab,17.0,,2
+2026-10-01,Opinium,35-49,Con,33.0,,2
+2026-10-01,Opinium,35-49,Lab,17.5,,2
+2026-10-01,Opinium,50-64,Con,30.0,,2
+2026-10-01,Opinium,50-64,Lab,20.5,,2
+2026-10-01,Opinium,65+,Con,19.5,,2
+2026-10-01,Opinium,65+,Lab,34.0,,2
+2026-10-01,Opinium,London,Con,34.0,,2
+2026-10-01,Opinium,London,Lab,24.5,,2
+2026-10-01,Opinium,Midlands,Con,28.0,,2
+2026-10-01,Opinium,Midlands,Lab,21.5,,2
+2026-10-01,Opinium,Northern England,Con,36.0,,2
+2026-10-01,Opinium,Northern England,Lab,17.5,,2
+2026-10-01,Opinium,Overall,Con,31.0,,2
+2026-10-01,Opinium,Overall,Lab,22.0,,2
+2026-10-01,Opinium,Scotland,Con,31.0,,2
+2026-10-01,Opinium,Scotland,Lab,21.5,,2
+2026-10-01,Opinium,Southern England,Con,27.0,,2
+2026-10-01,Opinium,Southern England,Lab,25.0,,2
+2026-10-01,Opinium,Wales,Con,28.0,,2
+2026-10-01,Opinium,Wales,Lab,22.0,,2
+2026-10-24,Deltapoll,18-34,Con,25.2,518,2
+2026-10-24,Deltapoll,18-34,Lab,56.4,518,2
+2026-10-24,Deltapoll,35-49,Con,29.0,640,1
+2026-10-24,Deltapoll,35-49,Lab,49.0,640,1
+2026-10-24,Deltapoll,50-64,Con,38.0,332,1
+2026-10-24,Deltapoll,50-64,Lab,41.0,332,1
+2026-10-24,Deltapoll,65+,Con,48.0,442,1
+2026-10-24,Deltapoll,65+,Lab,38.0,442,1
+2026-10-24,Deltapoll,ABC1,Con,35.0,1181,1
+2026-10-24,Deltapoll,ABC1,Lab,51.0,1181,1
+2026-10-24,Deltapoll,C2DE,Con,33.0,746,1
+2026-10-24,Deltapoll,C2DE,Lab,42.0,746,1
+2026-10-24,Deltapoll,London,Con,37.0,248,1
+2026-10-24,Deltapoll,London,Lab,43.0,248,1
+2026-10-24,Deltapoll,Midlands,Con,40.0,325,1
+2026-10-24,Deltapoll,Midlands,Lab,46.0,325,1
+2026-10-24,Deltapoll,Northern England,Con,26.0,467,1
+2026-10-24,Deltapoll,Northern England,Lab,58.0,467,1
+2026-10-24,Deltapoll,Overall,Con,34.0,1933,1
+2026-10-24,Deltapoll,Overall,Lab,47.0,1933,1
+2026-10-24,Deltapoll,Scotland,Con,19.0,170,1
+2026-10-24,Deltapoll,Scotland,Lab,60.0,170,1
+2026-10-24,Deltapoll,Southern England,Con,40.0,634,1
+2026-10-24,Deltapoll,Southern England,Lab,38.0,634,1
+2026-10-31,Deltapoll,18-34,Con,23.5,575,2
+2026-10-31,Deltapoll,18-34,Lab,55.0,575,2
+2026-10-31,Deltapoll,35-49,Con,31.0,,1
+2026-10-31,Deltapoll,35-49,Lab,47.0,,1
+2026-10-31,Deltapoll,50-64,Con,48.0,,1
+2026-10-31,Deltapoll,50-64,Lab,36.0,,1
+2026-10-31,Deltapoll,65+,Con,54.0,,1
+2026-10-31,Deltapoll,65+,Lab,30.0,,1
+2026-10-31,Deltapoll,ABC1,Con,40.0,,1
+2026-10-31,Deltapoll,ABC1,Lab,45.0,,1
+2026-10-31,Deltapoll,C2DE,Con,31.0,,1
+2026-10-31,Deltapoll,C2DE,Lab,40.0,,1
+2026-10-31,Deltapoll,London,Con,31.0,,1
+2026-10-31,Deltapoll,London,Lab,49.0,,1
+2026-10-31,Deltapoll,Midlands,Con,33.0,,1
+2026-10-31,Deltapoll,Midlands,Lab,50.0,,1
+2026-10-31,Deltapoll,Northern England,Con,33.0,,1
+2026-10-31,Deltapoll,Northern England,Lab,49.0,,1
+2026-10-31,Deltapoll,Overall,Con,37.0,,1
+2026-10-31,Deltapoll,Overall,Lab,44.0,,1
+2026-10-31,Deltapoll,Scotland,Con,34.0,,1
+2026-10-31,Deltapoll,Scotland,Lab,45.0,,1
+2026-10-31,Deltapoll,Southern England,Con,45.0,,1
+2026-10-31,Deltapoll,Southern England,Lab,34.0,,1
+2026-10-31,Deltapoll,Wales,Con,39.0,,1
+2026-10-31,Deltapoll,Wales,Lab,42.0,,1
+2026-11-07,Deltapoll,18-34,Con,25.0,522,2
+2026-11-07,Deltapoll,18-34,Lab,59.5,522,2
+2026-11-07,Deltapoll,35-49,Con,28.0,711,1
+2026-11-07,Deltapoll,35-49,Lab,46.0,711,1
+2026-11-07,Deltapoll,50-64,Con,38.0,327,1
+2026-11-07,Deltapoll,50-64,Lab,41.0,327,1
+2026-11-07,Deltapoll,65+,Con,51.0,463,1
+2026-11-07,Deltapoll,65+,Lab,35.0,463,1
+2026-11-07,Deltapoll,ABC1,Con,35.0,1159,1
+2026-11-07,Deltapoll,ABC1,Lab,50.0,1159,1
+2026-11-07,Deltapoll,C2DE,Con,32.0,837,1
+2026-11-07,Deltapoll,C2DE,Lab,42.0,837,1
+2026-11-07,Deltapoll,London,Con,39.0,253,1
+2026-11-07,Deltapoll,London,Lab,43.0,253,1
+2026-11-07,Deltapoll,Midlands,Con,34.0,338,1
+2026-11-07,Deltapoll,Midlands,Lab,43.0,338,1
+2026-11-07,Deltapoll,Northern England,Con,28.0,486,1
+2026-11-07,Deltapoll,Northern England,Lab,52.0,486,1
+2026-11-07,Deltapoll,Overall,Con,34.0,2023,1
+2026-11-07,Deltapoll,Overall,Lab,46.0,2023,1
+2026-11-07,Deltapoll,Scotland,Con,21.0,179,1
+2026-11-07,Deltapoll,Scotland,Lab,50.0,179,1
+2026-11-07,Deltapoll,Southern England,Con,41.0,670,1
+2026-11-07,Deltapoll,Southern England,Lab,42.0,670,1
+2026-11-11,Survation,18-34,Con,24.2,1650,6
+2026-11-11,Survation,18-34,Lab,42.0,1650,6
+2026-11-11,Survation,35-49,Con,26.7,1986,6
+2026-11-11,Survation,35-49,Lab,36.4,1986,6
+2026-11-11,Survation,50-64,Con,27.8,963,3
+2026-11-11,Survation,50-64,Lab,31.0,963,3
+2026-11-11,Survation,65+,Con,43.4,1413,3
+2026-11-11,Survation,65+,Lab,28.6,1413,3
+2026-11-11,Survation,ABC1,Con,31.1,3429,3
+2026-11-11,Survation,ABC1,Lab,40.0,3429,3
+2026-11-11,Survation,C2DE,Con,28.7,2586,3
+2026-11-11,Survation,C2DE,Lab,28.9,2586,3
+2026-11-11,Survation,London,Con,28.7,780,3
+2026-11-11,Survation,London,Lab,44.5,780,3
+2026-11-11,Survation,Midlands,Con,28.9,966,6
+2026-11-11,Survation,Midlands,Lab,33.6,966,6
+2026-11-11,Survation,Northern England,Con,26.1,1149,6
+2026-11-11,Survation,Northern England,Lab,41.6,1149,6
+2026-11-11,Survation,Overall,Con,30.1,6015,3
+2026-11-11,Survation,Overall,Lab,35.2,6015,3
+2026-11-11,Survation,Scotland,Con,28.0,501,3
+2026-11-11,Survation,Scotland,Lab,37.4,501,3
+2026-11-11,Survation,Southern England,Con,34.0,1917,9
+2026-11-11,Survation,Southern England,Lab,28.5,1917,9
+2026-11-14,Deltapoll,18-34,Con,27.0,518,2
+2026-11-14,Deltapoll,18-34,Lab,51.4,518,2
+2026-11-14,Deltapoll,35-49,Con,33.0,718,1
+2026-11-14,Deltapoll,35-49,Lab,44.0,718,1
+2026-11-14,Deltapoll,50-64,Con,35.0,328,1
+2026-11-14,Deltapoll,50-64,Lab,44.0,328,1
+2026-11-14,Deltapoll,65+,Con,54.0,463,1
+2026-11-14,Deltapoll,65+,Lab,31.0,463,1
+2026-11-14,Deltapoll,ABC1,Con,40.0,1118,1
+2026-11-14,Deltapoll,ABC1,Lab,46.0,1118,1
+2026-11-14,Deltapoll,C2DE,Con,32.0,877,1
+2026-11-14,Deltapoll,C2DE,Lab,38.0,877,1
+2026-11-14,Deltapoll,London,Con,30.0,249,1
+2026-11-14,Deltapoll,London,Lab,44.0,249,1
+2026-11-14,Deltapoll,Midlands,Con,44.0,336,1
+2026-11-14,Deltapoll,Midlands,Lab,38.0,336,1
+2026-11-14,Deltapoll,Northern England,Con,34.0,492,1
+2026-11-14,Deltapoll,Northern England,Lab,47.0,492,1
+2026-11-14,Deltapoll,Overall,Con,36.0,2026,1
+2026-11-14,Deltapoll,Overall,Lab,43.0,2026,1
+2026-11-14,Deltapoll,Scotland,Con,22.0,175,1
+2026-11-14,Deltapoll,Scotland,Lab,52.0,175,1
+2026-11-14,Deltapoll,Southern England,Con,41.0,669,1
+2026-11-14,Deltapoll,Southern England,Lab,40.0,669,1
+2026-11-14,Deltapoll,Wales,Con,35.0,103,1
+2026-11-14,Deltapoll,Wales,Lab,35.0,103,1
+2026-11-19,Opinium,18-34,Con,17.9,551,1
+2026-11-19,Opinium,18-34,Lab,42.1,551,1
+2026-11-19,Opinium,35-49,Con,17.9,484,1
+2026-11-19,Opinium,35-49,Lab,34.5,484,1
+2026-11-19,Opinium,50-64,Con,25.5,496,1
+2026-11-19,Opinium,50-64,Lab,28.4,496,1
+2026-11-19,Opinium,65+,Con,36.2,476,1
+2026-11-19,Opinium,65+,Lab,20.1,476,1
+2026-11-19,Opinium,London,Con,23.8,268,1
+2026-11-19,Opinium,London,Lab,37.9,268,1
+2026-11-19,Opinium,Midlands,Con,25.7,332,1
+2026-11-19,Opinium,Midlands,Lab,28.6,332,1
+2026-11-19,Opinium,Northern England,Con,20.0,481,1
+2026-11-19,Opinium,Northern England,Lab,35.2,481,1
+2026-11-19,Opinium,Overall,Con,24.1,2007,1
+2026-11-19,Opinium,Overall,Lab,31.7,2007,1
+2026-11-19,Opinium,Scotland,Con,16.7,171,1
+2026-11-19,Opinium,Scotland,Lab,39.6,171,1
+2026-11-19,Opinium,Southern England,Con,29.5,658,1
+2026-11-19,Opinium,Southern England,Lab,25.7,658,1
+2026-11-26,Survation,18-34,Con,23.5,1102,4
+2026-11-26,Survation,18-34,Lab,41.2,1102,4
+2026-11-26,Survation,35-49,Con,26.6,1328,4
+2026-11-26,Survation,35-49,Lab,35.0,1328,4
+2026-11-26,Survation,50-64,Con,37.0,644,2
+2026-11-26,Survation,50-64,Lab,32.3,644,2
+2026-11-26,Survation,65+,Con,43.5,944,2
+2026-11-26,Survation,65+,Lab,28.7,944,2
+2026-11-26,Survation,ABC1,Con,30.7,2290,2
+2026-11-26,Survation,ABC1,Lab,39.4,2290,2
+2026-11-26,Survation,C2DE,Con,32.4,1728,2
+2026-11-26,Survation,C2DE,Lab,28.8,1728,2
+2026-11-26,Survation,London,Con,29.8,522,2
+2026-11-26,Survation,London,Lab,40.3,522,2
+2026-11-26,Survation,Midlands,Con,30.2,646,4
+2026-11-26,Survation,Midlands,Lab,35.4,646,4
+2026-11-26,Survation,Northern England,Con,30.0,768,4
+2026-11-26,Survation,Northern England,Lab,36.5,768,4
+2026-11-26,Survation,Overall,Con,31.4,4018,2
+2026-11-26,Survation,Overall,Lab,34.8,4018,2
+2026-11-26,Survation,Scotland,Con,27.4,336,2
+2026-11-26,Survation,Scotland,Lab,35.1,336,2
+2026-11-26,Survation,Southern England,Con,33.9,1280,6
+2026-11-26,Survation,Southern England,Lab,30.3,1280,6
+2026-11-28,Deltapoll,18-34,Con,24.3,543,2
+2026-11-28,Deltapoll,18-34,Lab,57.0,543,2
+2026-11-28,Deltapoll,35-49,Con,36.0,697,1
+2026-11-28,Deltapoll,35-49,Lab,43.0,697,1
+2026-11-28,Deltapoll,50-64,Con,49.0,350,1
+2026-11-28,Deltapoll,50-64,Lab,35.0,350,1
+2026-11-28,Deltapoll,65+,Con,55.0,485,1
+2026-11-28,Deltapoll,65+,Lab,30.0,485,1
+2026-11-28,Deltapoll,ABC1,Con,43.0,1165,1
+2026-11-28,Deltapoll,ABC1,Lab,44.0,1165,1
+2026-11-28,Deltapoll,C2DE,Con,35.0,901,1
+2026-11-28,Deltapoll,C2DE,Lab,41.0,901,1
+2026-11-28,Deltapoll,London,Con,36.0,289,1
+2026-11-28,Deltapoll,London,Lab,49.0,289,1
+2026-11-28,Deltapoll,Midlands,Con,42.0,347,1
+2026-11-28,Deltapoll,Midlands,Lab,39.0,347,1
+2026-11-28,Deltapoll,Northern England,Con,35.0,500,1
+2026-11-28,Deltapoll,Northern England,Lab,43.0,500,1
+2026-11-28,Deltapoll,Overall,Con,39.0,2076,1
+2026-11-28,Deltapoll,Overall,Lab,42.0,2076,1
+2026-11-28,Deltapoll,Scotland,Con,28.0,178,1
+2026-11-28,Deltapoll,Scotland,Lab,56.0,178,1
+2026-11-28,Deltapoll,Southern England,Con,45.0,659,1
+2026-11-28,Deltapoll,Southern England,Lab,37.0,659,1
+2026-11-28,Deltapoll,Wales,Con,42.0,103,1
+2026-11-28,Deltapoll,Wales,Lab,41.0,103,1

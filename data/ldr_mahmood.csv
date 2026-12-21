@@ -7,8 +7,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-01-25,YouGov,50-64,Positive,22.0,,1
 2026-01-25,YouGov,65+,Negative,43.0,,1
 2026-01-25,YouGov,65+,Positive,20.0,,1
-2026-01-25,YouGov,ABC1,Negative,36.0,,1
-2026-01-25,YouGov,ABC1,Positive,18.0,,1
 2026-01-25,YouGov,C2DE,Negative,37.0,,1
 2026-01-25,YouGov,C2DE,Positive,21.0,,1
 2026-01-25,YouGov,England,Negative,36.0,,1
@@ -73,30 +71,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-05-21,Opinium,Wales,Positive,23.0,2016,1
 2026-05-21,YouGov,18-34,Negative,30.0,,1
 2026-05-21,YouGov,18-34,Positive,9.5,,1
-2026-05-21,YouGov,35-49,Negative,35.0,,1
-2026-05-21,YouGov,35-49,Positive,14.0,,1
-2026-05-21,YouGov,50-64,Negative,42.0,,1
-2026-05-21,YouGov,50-64,Positive,18.5,,1
-2026-05-21,YouGov,65+,Negative,44.0,,1
-2026-05-21,YouGov,65+,Positive,20.5,,1
-2026-05-21,YouGov,ABC1,Negative,38.5,,1
-2026-05-21,YouGov,ABC1,Positive,15.8,,1
-2026-05-21,YouGov,C2DE,Negative,39.0,,1
-2026-05-21,YouGov,C2DE,Positive,17.0,,1
-2026-05-21,YouGov,England,Negative,37.0,,1
-2026-05-21,YouGov,England,Positive,16.0,,1
-2026-05-21,YouGov,London,Negative,40.0,,1
-2026-05-21,YouGov,London,Positive,17.0,,1
-2026-05-21,YouGov,Midlands,Negative,38.0,,1
-2026-05-21,YouGov,Midlands,Positive,16.0,,1
-2026-05-21,YouGov,Northern England,Negative,40.0,,1
-2026-05-21,YouGov,Northern England,Positive,17.5,,1
-2026-05-21,YouGov,Overall,Negative,37.0,,1
-2026-05-21,YouGov,Overall,Positive,16.0,,1
-2026-05-21,YouGov,Scotland,Negative,38.0,,1
-2026-05-21,YouGov,Scotland,Positive,15.5,,1
-2026-05-21,YouGov,Wales,Negative,42.0,,1
-2026-05-21,YouGov,Wales,Positive,16.0,,1
 2026-06-21,YouGov,18-34,Negative,31.0,,1
 2026-06-21,YouGov,18-34,Positive,10.0,,1
 2026-06-21,YouGov,35-49,Negative,32.0,,1
@@ -105,8 +79,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-06-21,YouGov,50-64,Positive,16.0,,1
 2026-06-21,YouGov,65+,Negative,46.0,,1
 2026-06-21,YouGov,65+,Positive,21.0,,1
-2026-06-21,YouGov,ABC1,Negative,38.5,,1
-2026-06-21,YouGov,ABC1,Positive,17.0,,1
 2026-06-21,YouGov,C2DE,Negative,38.0,,1
 2026-06-21,YouGov,C2DE,Positive,10.0,,1
 2026-06-21,YouGov,England,Negative,39.0,,1
@@ -197,8 +169,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-11-11,YouGov,50-64,Positive,16.0,,1
 2026-11-11,YouGov,65+,Negative,52.0,,1
 2026-11-11,YouGov,65+,Positive,22.0,,1
-2026-11-11,YouGov,ABC1,Negative,42.0,,1
-2026-11-11,YouGov,ABC1,Positive,17.5,,1
 2026-11-11,YouGov,C2DE,Negative,43.0,,1
 2026-11-11,YouGov,C2DE,Positive,10.0,,1
 2026-11-11,YouGov,England,Negative,43.0,,1

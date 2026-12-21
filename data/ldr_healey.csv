@@ -121,8 +121,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-11-11,YouGov,50-64,Positive,20.0,,1
 2026-11-11,YouGov,65+,Negative,41.0,,1
 2026-11-11,YouGov,65+,Positive,25.0,,1
-2026-11-11,YouGov,ABC1,Negative,30.5,,1
-2026-11-11,YouGov,ABC1,Positive,21.0,,1
 2026-11-11,YouGov,C2DE,Negative,29.0,,1
 2026-11-11,YouGov,C2DE,Positive,14.0,,1
 2026-11-11,YouGov,England,Negative,30.0,,1

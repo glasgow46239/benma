@@ -1,0 +1,405 @@
+date,pollster,sample,option,value,base,n_merged
+2015-07-07,Survation,Scotland,No,47.0,,1
+2015-07-07,Survation,Scotland,Yes,43.0,,1
+2015-08-30,Ipsos,Scotland,No,44.0,,1
+2015-08-30,Ipsos,Scotland,Yes,53.0,,1
+2015-09-01,Kantar,Scotland,No,42.0,,1
+2015-09-01,Kantar,Scotland,Yes,47.0,,1
+2015-09-10,Panelbase,Scotland,No,51.0,,1
+2015-09-10,Panelbase,Scotland,Yes,45.0,,1
+2015-09-10,Survation,Scotland,No,46.0,,1
+2015-09-10,Survation,Scotland,Yes,45.0,,1
+2015-09-10,YouGov,Scotland,No,49.0,,1
+2015-09-10,YouGov,Scotland,Yes,45.0,,1
+2015-10-13,YouGov,Scotland,No,49.0,,1
+2015-10-13,YouGov,Scotland,Yes,45.0,,1
+2015-11-13,Panelbase,Scotland,No,49.0,,1
+2015-11-13,Panelbase,Scotland,Yes,47.0,,1
+2016-01-12,Survation,Scotland,No,47.0,,1
+2016-01-12,Survation,Scotland,Yes,45.0,,1
+2016-02-04,YouGov,Scotland,No,51.0,,1
+2016-02-04,YouGov,Scotland,Yes,43.0,,1
+2016-02-07,Ipsos,Scotland,No,45.0,,1
+2016-02-07,Ipsos,Scotland,Yes,49.0,,1
+2016-02-14,Panelbase,Scotland,No,50.0,,1
+2016-02-14,Panelbase,Scotland,Yes,44.0,,1
+2016-02-16,Survation,Scotland,No,48.0,,1
+2016-02-16,Survation,Scotland,Yes,42.0,,1
+2016-02-29,Survation,Scotland,No,49.0,,1
+2016-02-29,Survation,Scotland,Yes,44.0,,1
+2016-03-09,YouGov,Scotland,No,47.0,,1
+2016-03-09,YouGov,Scotland,Yes,40.0,,1
+2016-03-17,Survation,Scotland,No,47.0,,1
+2016-03-17,Survation,Scotland,Yes,44.0,,1
+2016-04-11,YouGov,Scotland,No,49.0,,1
+2016-04-11,YouGov,Scotland,Yes,41.0,,1
+2016-04-15,Panelbase,Scotland,No,51.0,,1
+2016-04-15,Panelbase,Scotland,Yes,45.0,,1
+2016-04-20,Survation,Scotland,No,47.0,,1
+2016-04-20,Survation,Scotland,Yes,44.0,,1
+2016-04-28,Panelbase,Scotland,No,49.0,,1
+2016-04-28,Panelbase,Scotland,Yes,44.0,,1
+2016-05-04,YouGov,Scotland,No,48.0,,1
+2016-05-04,YouGov,Scotland,Yes,41.0,,1
+2016-06-25,Panelbase,Scotland,No,44.0,,1
+2016-06-25,Panelbase,Scotland,Yes,47.0,,1
+2016-06-25,Survation,Scotland,No,42.0,,1
+2016-06-25,Survation,Scotland,Yes,49.0,,1
+2016-06-28,Survation,Scotland,No,41.0,,1
+2016-06-28,Survation,Scotland,Yes,47.0,,1
+2016-07-25,YouGov,Scotland,No,45.0,,1
+2016-07-25,YouGov,Scotland,Yes,40.0,,1
+2016-08-31,YouGov,Scotland,No,46.0,,1
+2016-08-31,YouGov,Scotland,Yes,40.0,,1
+2016-09-04,Kantar,Scotland,No,47.0,,1
+2016-09-04,Kantar,Scotland,Yes,41.0,,1
+2016-09-10,Survation,Scotland,No,48.0,,1
+2016-09-10,Survation,Scotland,Yes,42.0,,1
+2016-09-11,Ipsos,Scotland,No,50.0,,1
+2016-09-11,Ipsos,Scotland,Yes,45.0,,1
+2016-09-15,Panelbase,Scotland,No,50.0,,1
+2016-09-15,Panelbase,Scotland,Yes,44.0,,1
+2016-10-04,BMG,Scotland,No,47.0,,1
+2016-10-04,BMG,Scotland,Yes,39.0,,1
+2016-11-29,YouGov,Scotland,No,49.0,,1
+2016-11-29,YouGov,Scotland,Yes,38.0,,1
+2016-12-13,BMG,Scotland,No,47.0,,1
+2016-12-13,BMG,Scotland,Yes,40.0,,1
+2016-12-16,YouGov,Scotland,No,47.0,,1
+2016-12-16,YouGov,Scotland,Yes,39.0,,1
+2017-01-26,Panelbase,Scotland,No,51.0,,1
+2017-01-26,Panelbase,Scotland,Yes,43.0,,1
+2017-01-31,BMG,Scotland,No,45.0,,1
+2017-01-31,BMG,Scotland,Yes,43.0,,1
+2017-02-13,Panelbase,Scotland,No,51.0,,1
+2017-02-13,Panelbase,Scotland,Yes,44.0,,1
+2017-02-27,BMG,Scotland,No,44.0,,1
+2017-02-27,BMG,Scotland,Yes,41.0,,1
+2017-03-06,Ipsos,Scotland,No,46.0,,1
+2017-03-06,Ipsos,Scotland,Yes,47.0,,1
+2017-03-13,Survation,Scotland,No,48.0,,1
+2017-03-13,Survation,Scotland,Yes,43.0,,1
+2017-03-14,YouGov,Scotland,No,48.0,,1
+2017-03-14,YouGov,Scotland,Yes,37.0,,1
+2017-03-17,Panelbase,Scotland,No,53.0,,1
+2017-03-17,Panelbase,Scotland,Yes,42.0,,1
+2017-04-11,Kantar,Scotland,No,53.0,,1
+2017-04-11,Kantar,Scotland,Yes,34.0,,1
+2017-04-21,Panelbase,Scotland,No,52.0,,1
+2017-04-21,Panelbase,Scotland,Yes,43.0,,1
+2017-04-21,Survation,Scotland,No,48.0,,1
+2017-04-21,Survation,Scotland,Yes,43.0,,1
+2017-04-27,YouGov,Scotland,No,49.0,,1
+2017-04-27,YouGov,Scotland,Yes,40.0,,1
+2017-05-18,YouGov,Scotland,No,49.0,,1
+2017-05-18,YouGov,Scotland,Yes,39.0,,1
+2017-05-27,Ipsos,Scotland,No,51.0,,1
+2017-05-27,Ipsos,Scotland,Yes,45.0,,1
+2017-06-02,Survation,Scotland,No,50.0,,1
+2017-06-02,Survation,Scotland,Yes,42.0,,1
+2017-06-05,YouGov,Scotland,No,50.0,,1
+2017-06-05,YouGov,Scotland,Yes,38.0,,1
+2017-06-07,Panelbase,Scotland,No,53.0,,1
+2017-06-07,Panelbase,Scotland,Yes,41.0,,1
+2017-06-07,Survation,Scotland,No,56.0,,1
+2017-06-07,Survation,Scotland,Yes,36.0,,1
+2017-06-13,Survation,Scotland,No,53.0,,1
+2017-06-13,Survation,Scotland,Yes,39.0,,1
+2017-09-07,Panelbase,Scotland,No,53.0,,1
+2017-09-07,Panelbase,Scotland,Yes,40.0,,1
+2017-09-12,Survation,Scotland,No,49.0,,1
+2017-09-12,Survation,Scotland,Yes,42.0,,1
+2017-10-05,YouGov,Scotland,No,50.0,,1
+2017-10-05,YouGov,Scotland,Yes,39.0,,1
+2017-11-30,Survation,Scotland,No,48.0,,1
+2017-11-30,Survation,Scotland,Yes,42.0,,1
+2018-01-16,YouGov,Scotland,No,50.0,,1
+2018-01-16,YouGov,Scotland,Yes,37.0,,1
+2018-01-28,Survation,Scotland,No,50.0,,1
+2018-01-28,Survation,Scotland,Yes,42.0,,1
+2018-03-11,Ipsos,Scotland,No,50.0,,1
+2018-03-11,Ipsos,Scotland,Yes,46.0,,1
+2018-03-28,Panelbase,Scotland,No,53.0,,1
+2018-03-28,Panelbase,Scotland,Yes,41.0,,1
+2018-06-05,YouGov,Scotland,No,50.0,,1
+2018-06-05,YouGov,Scotland,Yes,41.0,,1
+2018-06-13,Panelbase,Scotland,No,53.0,,1
+2018-06-13,Panelbase,Scotland,Yes,41.0,,1
+2018-07-10,Survation,Scotland,No,48.0,,1
+2018-07-10,Survation,Scotland,Yes,42.0,,1
+2018-10-02,Survation,Scotland,No,49.0,,1
+2018-10-02,Survation,Scotland,Yes,43.0,,1
+2018-10-04,Panelbase,Scotland,No,52.0,,1
+2018-10-04,Panelbase,Scotland,Yes,41.0,,1
+2018-10-05,Survation,Scotland,No,49.0,,1
+2018-10-05,Survation,Scotland,Yes,41.0,,1
+2018-11-07,Panelbase,Scotland,No,52.0,,1
+2018-11-07,Panelbase,Scotland,Yes,43.0,,1
+2018-12-05,Panelbase,Scotland,No,51.0,,1
+2018-12-05,Panelbase,Scotland,Yes,45.0,,1
+2019-04-24,Panelbase,Scotland,No,49.0,,1
+2019-04-24,Panelbase,Scotland,Yes,44.0,,1
+2019-05-17,Panelbase,Scotland,No,49.0,,1
+2019-05-17,Panelbase,Scotland,Yes,45.0,,1
+2019-06-20,Panelbase,Scotland,No,48.0,,1
+2019-06-20,Panelbase,Scotland,Yes,46.0,,1
+2019-10-10,Panelbase,Scotland,No,47.0,,1
+2019-10-10,Panelbase,Scotland,Yes,46.0,,1
+2019-11-21,Panelbase,Scotland,No,47.0,,1
+2019-11-21,Panelbase,Scotland,Yes,45.0,,1
+2019-12-04,Panelbase,Scotland,No,50.0,,1
+2019-12-04,Panelbase,Scotland,Yes,44.0,,1
+2019-12-04,YouGov,Scotland,No,48.0,,1
+2019-12-04,YouGov,Scotland,Yes,38.0,,1
+2019-12-10,Survation,Scotland,No,47.0,,1
+2019-12-10,Survation,Scotland,Yes,46.0,,1
+2020-01-21,Survation,Scotland,No,45.0,10190,1
+2020-01-21,Survation,Scotland,Yes,45.0,10190,1
+2020-01-24,YouGov,Scotland,No,42.0,10390,1
+2020-01-24,YouGov,Scotland,Yes,43.0,10390,1
+2020-01-29,Panelbase,Scotland,No,46.0,,1
+2020-01-29,Panelbase,Scotland,Yes,49.0,,1
+2020-02-10,YouGov,Scotland,No,46.0,25870,1
+2020-02-10,YouGov,Scotland,Yes,45.0,25870,1
+2020-03-25,Panelbase,Scotland,No,47.0,10230,1
+2020-03-25,Panelbase,Scotland,Yes,46.0,10230,1
+2020-05-03,Panelbase,Scotland,No,46.0,10860,1
+2020-05-03,Panelbase,Scotland,Yes,46.0,10860,1
+2020-06-03,Panelbase,Scotland,No,45.0,10220,1
+2020-06-03,Panelbase,Scotland,Yes,48.0,10220,1
+2020-06-17,Panelbase,Scotland,No,43.0,10700,1
+2020-06-17,Panelbase,Scotland,Yes,50.0,10700,1
+2020-07-01,Panelbase,Scotland,No,43.0,10260,1
+2020-07-01,Panelbase,Scotland,Yes,50.0,10260,1
+2020-08-08,YouGov,Scotland,No,40.0,,1
+2020-08-08,YouGov,Scotland,Yes,45.0,,1
+2020-08-09,Savanta,Scotland,No,42.0,10080,1
+2020-08-09,Savanta,Scotland,Yes,49.0,10080,1
+2020-08-15,Panelbase,Scotland,No,42.0,,1
+2020-08-15,Panelbase,Scotland,Yes,51.0,,1
+2020-09-07,Survation,Scotland,No,40.0,,1
+2020-09-07,Survation,Scotland,Yes,46.0,,1
+2020-09-21,JL Partners,Scotland,No,40.0,,1
+2020-09-21,JL Partners,Scotland,Yes,51.0,,1
+2020-10-09,Ipsos,Scotland,No,39.0,,1
+2020-10-09,Ipsos,Scotland,Yes,55.0,,1
+2020-10-09,Savanta,Scotland,No,42.0,,1
+2020-10-09,Savanta,Scotland,Yes,47.0,,1
+2020-10-11,Survation,Scotland,No,43.0,,1
+2020-10-11,Survation,Scotland,Yes,49.0,,1
+2020-11-03,Survation,Scotland,No,40.0,,1
+2020-11-03,Survation,Scotland,Yes,47.0,,1
+2020-11-09,YouGov,Scotland,No,42.0,,1
+2020-11-09,YouGov,Scotland,Yes,43.0,,1
+2020-11-10,Panelbase,Scotland,No,40.0,,1
+2020-11-10,Panelbase,Scotland,Yes,51.0,,1
+2020-11-23,Ipsos,Scotland,No,41.0,,1
+2020-11-23,Ipsos,Scotland,Yes,53.0,,1
+2020-12-06,Survation,Scotland,No,42.0,,1
+2020-12-06,Survation,Scotland,Yes,44.0,,1
+2020-12-13,Savanta,Scotland,No,38.0,,1
+2020-12-13,Savanta,Scotland,Yes,52.0,,1
+2021-01-10,Savanta,Scotland,No,38.0,,1
+2021-01-10,Savanta,Scotland,Yes,51.0,,1
+2021-01-12,Survation,Scotland,No,43.0,,1
+2021-01-12,Survation,Scotland,Yes,45.0,,1
+2021-01-15,Panelbase,Scotland,No,44.0,,1
+2021-01-15,Panelbase,Scotland,Yes,49.0,,1
+2021-02-06,Savanta,Scotland,No,42.0,,1
+2021-02-06,Savanta,Scotland,Yes,47.0,,1
+2021-02-18,Ipsos,Scotland,No,44.0,,1
+2021-02-18,Ipsos,Scotland,Yes,48.0,,1
+2021-02-20,Savanta,Scotland,No,44.0,,1
+2021-02-20,Savanta,Scotland,Yes,48.0,,1
+2021-02-25,Survation,Scotland,No,43.5,,1
+2021-02-25,Survation,Scotland,Yes,43.5,,1
+2021-03-04,Panelbase,Scotland,No,47.0,,1
+2021-03-04,Panelbase,Scotland,Yes,46.0,,1
+2021-03-06,Savanta,Scotland,No,47.0,,1
+2021-03-06,Savanta,Scotland,Yes,45.0,,1
+2021-03-06,YouGov,Scotland,No,43.0,,1
+2021-03-06,YouGov,Scotland,Yes,41.0,,1
+2021-03-13,Opinium,Scotland,No,43.0,,1
+2021-03-13,Opinium,Scotland,Yes,45.0,,1
+2021-03-14,Survation,Scotland,No,45.0,,1
+2021-03-14,Survation,Scotland,Yes,43.0,,1
+2021-03-17,BMG,Scotland,No,46.0,,1
+2021-03-17,BMG,Scotland,Yes,49.0,,1
+2021-03-29,Survation,Scotland,No,44.0,,1
+2021-03-29,Survation,Scotland,Yes,45.0,,1
+2021-04-01,Ipsos,Scotland,No,45.0,,1
+2021-04-01,Ipsos,Scotland,Yes,49.0,,1
+2021-04-04,Savanta,Scotland,No,45.0,,1
+2021-04-04,Savanta,Scotland,Yes,45.0,,1
+2021-04-10,Panelbase,Scotland,No,46.0,,1
+2021-04-10,Panelbase,Scotland,Yes,48.0,,1
+2021-04-18,Savanta,Scotland,No,48.0,,1
+2021-04-18,Savanta,Scotland,Yes,44.0,,1
+2021-04-18,YouGov,Scotland,No,45.0,,1
+2021-04-18,YouGov,Scotland,Yes,39.0,,1
+2021-04-21,Survation,Scotland,No,45.0,,1
+2021-04-21,Survation,Scotland,Yes,44.0,,1
+2021-04-23,Panelbase,Scotland,No,48.0,,1
+2021-04-23,Panelbase,Scotland,Yes,47.0,,1
+2021-04-25,Savanta,Scotland,No,49.0,,1
+2021-04-25,Savanta,Scotland,Yes,42.0,,1
+2021-04-29,Panelbase,Scotland,No,45.0,,1
+2021-04-29,Panelbase,Scotland,Yes,48.0,,1
+2021-04-30,Opinium,Scotland,No,45.0,,1
+2021-04-30,Opinium,Scotland,Yes,45.0,,1
+2021-05-01,Ipsos,Scotland,No,47.0,,1
+2021-05-01,Ipsos,Scotland,Yes,47.0,,1
+2021-05-02,Savanta,Scotland,No,50.0,,1
+2021-05-02,Savanta,Scotland,Yes,42.0,,1
+2021-05-12,Savanta,Scotland,No,49.0,,1
+2021-05-12,Savanta,Scotland,Yes,43.0,,1
+2021-06-20,Panelbase,Scotland,No,48.0,,1
+2021-06-20,Panelbase,Scotland,Yes,45.0,,1
+2021-08-04,Redfield & Wilton,Scotland,No,47.0,,1
+2021-08-04,Redfield & Wilton,Scotland,Yes,44.0,,1
+2021-09-08,Opinium,Scotland,No,43.0,,1
+2021-09-08,Opinium,Scotland,Yes,44.0,,1
+2021-09-09,Savanta,Scotland,No,48.0,,1
+2021-09-09,Savanta,Scotland,Yes,45.0,,1
+2021-09-10,Panelbase,Scotland,No,49.0,,1
+2021-09-10,Panelbase,Scotland,Yes,45.0,,1
+2021-09-18,Redfield & Wilton,Scotland,No,47.0,,1
+2021-09-18,Redfield & Wilton,Scotland,Yes,44.0,,1
+2021-10-25,Savanta,Scotland,No,48.0,,1
+2021-10-25,Savanta,Scotland,Yes,45.0,,1
+2021-11-20,YouGov,Scotland,No,46.0,,1
+2021-11-20,YouGov,Scotland,Yes,40.0,,1
+2021-11-25,Ipsos,Scotland,No,43.0,,1
+2021-11-25,Ipsos,Scotland,Yes,52.0,,1
+2021-12-18,Opinium,Scotland,No,44.0,,1
+2021-12-18,Opinium,Scotland,Yes,44.0,,1
+2022-01-16,Savanta,Scotland,No,46.0,,1
+2022-01-16,Savanta,Scotland,Yes,46.0,,1
+2022-02-26,Savanta,Scotland,No,46.0,,1
+2022-02-26,Savanta,Scotland,Yes,45.0,,1
+2022-03-26,Survation,Scotland,No,47.0,,1
+2022-03-26,Survation,Scotland,Yes,42.0,,1
+2022-03-28,BMG,Scotland,No,49.0,,1
+2022-03-28,BMG,Scotland,Yes,43.0,,1
+2022-03-30,YouGov,Scotland,No,44.0,,1
+2022-03-30,YouGov,Scotland,Yes,39.0,,1
+2022-04-27,Panelbase,Scotland,No,49.0,,1
+2022-04-27,Panelbase,Scotland,Yes,47.0,,1
+2022-04-29,Savanta,Scotland,No,47.0,,1
+2022-04-29,Savanta,Scotland,Yes,45.0,,1
+2022-05-20,YouGov,Scotland,No,46.0,,1
+2022-05-20,YouGov,Scotland,Yes,38.0,,1
+2022-05-26,Ipsos,Scotland,No,46.0,,1
+2022-05-26,Ipsos,Scotland,Yes,45.0,,1
+2022-06-25,Savanta,Scotland,No,46.0,,1
+2022-06-25,Savanta,Scotland,Yes,44.0,,1
+2022-06-30,Techne,Scotland,No,47.0,,1
+2022-06-30,Techne,Scotland,Yes,48.0,,1
+2022-08-18,Panelbase,Scotland,No,48.0,,1
+2022-08-18,Panelbase,Scotland,Yes,46.0,,1
+2022-09-15,Deltapoll,Scotland,No,47.0,,1
+2022-09-15,Deltapoll,Scotland,Yes,42.0,,1
+2022-10-01,Savanta,Scotland,No,46.0,,1
+2022-10-01,Savanta,Scotland,Yes,45.0,,1
+2022-10-02,YouGov,Scotland,No,45.0,,1
+2022-10-02,YouGov,Scotland,Yes,43.0,,1
+2022-10-06,Panelbase,Scotland,No,47.0,,1
+2022-10-06,Panelbase,Scotland,Yes,47.0,,1
+2022-10-08,Panelbase,Scotland,No,49.0,,1
+2022-10-08,Panelbase,Scotland,Yes,46.0,,1
+2022-10-16,Ipsos,Scotland,No,43.0,,1
+2022-10-16,Ipsos,Scotland,Yes,50.0,,1
+2022-11-26,Redfield & Wilton,Scotland,No,45.0,,1
+2022-11-26,Redfield & Wilton,Scotland,Yes,49.0,,1
+2022-12-04,Find Out Now,Scotland,No,43.0,,1
+2022-12-04,Find Out Now,Scotland,Yes,51.0,,1
+2023-01-24,YouGov,Scotland,No,46.0,,1
+2023-01-24,YouGov,Scotland,Yes,40.0,,1
+2023-02-04,Survation,Scotland,No,45.0,,1
+2023-02-04,Survation,Scotland,Yes,44.0,,1
+2023-02-12,YouGov,Scotland,No,48.0,,1
+2023-02-12,YouGov,Scotland,Yes,40.0,,1
+2023-02-16,Savanta,Scotland,No,46.0,,1
+2023-02-16,Savanta,Scotland,Yes,44.0,,1
+2023-03-11,YouGov,Scotland,No,47.0,,1
+2023-03-11,YouGov,Scotland,Yes,39.0,,1
+2023-03-29,Panelbase,Scotland,No,49.0,,1
+2023-03-29,Panelbase,Scotland,Yes,46.0,,1
+2023-03-29,Savanta,Scotland,No,47.0,,1
+2023-03-29,Savanta,Scotland,Yes,45.0,,1
+2023-03-31,Redfield & Wilton,Scotland,No,50.0,,1
+2023-03-31,Redfield & Wilton,Scotland,Yes,44.0,,1
+2023-03-31,Survation,Scotland,No,47.0,,1
+2023-03-31,Survation,Scotland,Yes,42.0,,1
+2023-04-18,YouGov,Scotland,No,45.0,,1
+2023-04-18,YouGov,Scotland,Yes,39.0,,1
+2023-04-30,Survation,Scotland,No,47.0,,1
+2023-04-30,Survation,Scotland,Yes,44.0,,1
+2023-05-01,Redfield & Wilton,Scotland,No,52.0,,1
+2023-05-01,Redfield & Wilton,Scotland,Yes,42.0,,1
+2023-05-18,Ipsos,Scotland,No,45.0,,1
+2023-05-18,Ipsos,Scotland,Yes,51.0,,1
+2023-06-05,Redfield & Wilton,Scotland,No,50.0,,1
+2023-06-05,Redfield & Wilton,Scotland,Yes,43.0,,1
+2023-06-12,Find Out Now,Scotland,No,39.0,,1
+2023-06-12,Find Out Now,Scotland,Yes,43.0,,1
+2023-06-13,YouGov,Scotland,No,46.0,,1
+2023-06-13,YouGov,Scotland,Yes,36.0,,1
+2023-06-14,Savanta,Scotland,No,47.0,,1
+2023-06-14,Savanta,Scotland,Yes,46.0,,1
+2023-06-15,Panelbase,Scotland,No,50.0,,1
+2023-06-15,Panelbase,Scotland,Yes,44.0,,1
+2023-06-20,Find Out Now,Scotland,No,45.0,,1
+2023-06-20,Find Out Now,Scotland,Yes,48.0,,1
+2023-06-28,Survation,Scotland,No,47.0,,1
+2023-06-28,Survation,Scotland,Yes,42.0,,1
+2023-06-29,YouGov,Scotland,No,46.0,,1
+2023-06-29,YouGov,Scotland,Yes,37.0,,1
+2023-07-02,Redfield & Wilton,Scotland,No,49.0,,1
+2023-07-02,Redfield & Wilton,Scotland,Yes,45.0,,1
+2023-08-06,Redfield & Wilton,Scotland,No,48.0,,1
+2023-08-06,Redfield & Wilton,Scotland,Yes,45.0,,1
+2023-08-08,YouGov,Scotland,No,44.0,,1
+2023-08-08,YouGov,Scotland,Yes,42.0,,1
+2023-08-18,Survation,Scotland,No,47.0,,1
+2023-08-18,Survation,Scotland,Yes,43.0,,1
+2023-09-04,Redfield & Wilton,Scotland,No,49.0,,1
+2023-09-04,Redfield & Wilton,Scotland,Yes,44.0,,1
+2023-09-11,Find Out Now,Scotland,No,44.0,,1
+2023-09-11,Find Out Now,Scotland,Yes,44.0,,1
+2023-09-12,YouGov,Scotland,No,44.0,,1
+2023-09-12,YouGov,Scotland,Yes,39.0,,1
+2023-09-14,Opinium,Scotland,No,41.0,,1
+2023-09-14,Opinium,Scotland,Yes,45.0,,1
+2023-10-05,Panelbase,Scotland,No,49.0,,1
+2023-10-05,Panelbase,Scotland,Yes,45.0,,1
+2023-10-05,Redfield & Wilton,Scotland,No,48.0,,1
+2023-10-05,Redfield & Wilton,Scotland,Yes,46.0,,1
+2023-10-11,Savanta,Scotland,No,47.0,,1
+2023-10-11,Savanta,Scotland,Yes,45.0,,1
+2023-10-18,Focaldata,Scotland,No,48.0,,1
+2023-10-18,Focaldata,Scotland,Yes,40.0,,1
+2023-10-25,YouGov,Scotland,No,46.0,,1
+2023-10-25,YouGov,Scotland,Yes,38.0,,1
+2023-10-30,Redfield & Wilton,Scotland,No,50.0,,1
+2023-10-30,Redfield & Wilton,Scotland,Yes,45.0,,1
+2023-11-26,Ipsos,Scotland,No,43.0,,1
+2023-11-26,Ipsos,Scotland,Yes,51.0,,1
+2023-11-27,Redfield & Wilton,Scotland,No,48.0,,1
+2023-11-27,Redfield & Wilton,Scotland,Yes,46.0,,1
+2024-01-28,Ipsos,Scotland,No,44.0,,1
+2024-01-28,Ipsos,Scotland,Yes,46.0,,1
+2024-02-03,Redfield & Wilton,Scotland,No,47.0,,1
+2024-02-03,Redfield & Wilton,Scotland,Yes,43.0,,1
+2024-04-02,YouGov,Scotland,No,46.0,,1
+2024-04-02,YouGov,Scotland,Yes,41.0,,1
+2024-04-07,Redfield & Wilton,Scotland,No,42.0,,1
+2024-04-07,Redfield & Wilton,Scotland,Yes,44.0,,1
+2024-04-12,Norstat,Scotland,No,51.0,,1
+2024-04-12,Norstat,Scotland,Yes,44.0,,1
+2024-04-29,YouGov,Scotland,No,45.0,,1
+2024-04-29,YouGov,Scotland,Yes,39.0,,1
+2024-04-30,Norstat,Scotland,No,49.0,,1
+2024-04-30,Norstat,Scotland,Yes,45.0,,1
+2024-05-09,Redfield & Wilton,Scotland,No,48.0,,1
+2024-05-09,Redfield & Wilton,Scotland,Yes,44.0,,1

@@ -145,16 +145,12 @@ date,pollster,sample,option,value,base,n_merged
 2020-05-21,Opinium,Overall,Positive,45.0,,1
 2020-05-24,Survation,Overall,Negative,34.0,,1
 2020-05-24,Survation,Overall,Positive,51.0,,1
-2020-05-27,Deltapoll,Overall,Negative,44.0,,1
-2020-05-27,Deltapoll,Overall,Positive,54.0,,1
 2020-05-28,Opinium,Overall,Negative,42.0,,1
 2020-05-28,Opinium,Overall,Positive,37.0,,1
 2020-05-31,Ipsos,Overall,Negative,43.0,,1
 2020-05-31,Ipsos,Overall,Positive,39.0,,1
 2020-06-03,Survation,Overall,Negative,42.0,,1
 2020-06-03,Survation,Overall,Positive,44.0,,1
-2020-06-04,Deltapoll,Overall,Negative,44.0,,1
-2020-06-04,Deltapoll,Overall,Positive,54.0,,1
 2020-06-04,Opinium,Overall,Negative,44.0,,1
 2020-06-04,Opinium,Overall,Positive,37.0,,1
 2020-06-07,YouGov,Overall,Negative,50.0,,1
@@ -217,8 +213,6 @@ date,pollster,sample,option,value,base,n_merged
 2020-09-18,Ipsos,Overall,Positive,40.0,,1
 2020-09-23,Redfield & Wilton,Overall,Negative,44.0,,1
 2020-09-23,Redfield & Wilton,Overall,Positive,37.0,,1
-2020-09-25,Deltapoll,Overall,Negative,54.0,,1
-2020-09-25,Deltapoll,Overall,Positive,44.0,,1
 2020-09-25,Opinium,Overall,Negative,47.0,,1
 2020-09-25,Opinium,Overall,Positive,35.0,,1
 2020-09-28,YouGov,Overall,Negative,57.0,,1
@@ -227,8 +221,6 @@ date,pollster,sample,option,value,base,n_merged
 2020-09-30,YouGov,Overall,Positive,34.0,,1
 2020-10-01,Redfield & Wilton,Overall,Negative,46.0,,1
 2020-10-01,Redfield & Wilton,Overall,Positive,35.0,,1
-2020-10-05,Ipsos,Overall,Negative,62.0,,1
-2020-10-05,Ipsos,Overall,Positive,23.0,,1
 2020-10-07,Redfield & Wilton,Overall,Negative,44.0,,1
 2020-10-07,Redfield & Wilton,Overall,Positive,37.0,,1
 2020-10-09,Opinium,Overall,Negative,46.0,,1
@@ -323,8 +315,6 @@ date,pollster,sample,option,value,base,n_merged
 2021-02-22,Redfield & Wilton,Overall,Positive,42.0,,1
 2021-02-24,Survation,Overall,Negative,41.0,,1
 2021-02-24,Survation,Overall,Positive,40.0,,1
-2021-02-25,Deltapoll,Overall,Negative,44.0,,1
-2021-02-25,Deltapoll,Overall,Positive,54.0,,1
 2021-02-25,Opinium,Overall,Negative,41.0,,1
 2021-02-25,Opinium,Overall,Positive,39.0,,1
 2021-03-08,Ipsos,Overall,Negative,49.0,,1
@@ -373,14 +363,10 @@ date,pollster,sample,option,value,base,n_merged
 2021-05-03,Redfield & Wilton,Overall,Positive,42.0,,1
 2021-05-04,Panelbase,Overall,Negative,39.0,,1
 2021-05-04,Panelbase,Overall,Positive,41.0,,1
-2021-05-10,Redfield & Wilton,Overall,Negative,32.0,,1
-2021-05-10,Redfield & Wilton,Overall,Positive,37.0,,1
 2021-05-10,YouGov,Overall,Negative,47.0,,1
 2021-05-10,YouGov,Overall,Positive,48.0,,1
 2021-05-13,Opinium,Overall,Negative,37.0,,1
 2021-05-13,Opinium,Overall,Positive,43.0,,1
-2021-05-15,Savanta,Overall,Negative,37.5,,1
-2021-05-15,Savanta,Overall,Positive,31.5,,1
 2021-05-17,Redfield & Wilton,Overall,Negative,34.0,,1
 2021-05-17,Redfield & Wilton,Overall,Positive,44.0,,1
 2021-05-27,Opinium,Overall,Negative,43.0,,1
@@ -547,8 +533,6 @@ date,pollster,sample,option,value,base,n_merged
 2022-02-14,Redfield & Wilton,Overall,Positive,30.0,,1
 2022-02-21,Redfield & Wilton,Overall,Negative,56.0,,1
 2022-02-21,Redfield & Wilton,Overall,Positive,25.0,,1
-2022-02-24,Opinium,Overall,Negative,59.0,,1
-2022-02-24,Opinium,Overall,Positive,26.5,,1
 2022-02-28,Redfield & Wilton,Overall,Negative,50.0,,1
 2022-02-28,Redfield & Wilton,Overall,Positive,32.0,,1
 2022-03-05,Ipsos,Overall,Negative,52.0,,1

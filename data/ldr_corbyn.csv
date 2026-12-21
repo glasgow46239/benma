@@ -387,32 +387,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-03-23,YouGov,Overall,Positive,24.0,,1
 2026-05-13,YouGov,Overall,Negative,64.0,,1
 2026-05-13,YouGov,Overall,Positive,24.0,,1
-2026-05-21,YouGov,18-34,Negative,36.0,,1
-2026-05-21,YouGov,18-34,Positive,29.5,,1
-2026-05-21,YouGov,35-49,Negative,53.0,,1
-2026-05-21,YouGov,35-49,Positive,30.5,,1
-2026-05-21,YouGov,50-64,Negative,71.0,,1
-2026-05-21,YouGov,50-64,Positive,36.5,,1
-2026-05-21,YouGov,65+,Negative,83.0,,1
-2026-05-21,YouGov,65+,Positive,40.5,,1
-2026-05-21,YouGov,ABC1,Negative,63.5,,1
-2026-05-21,YouGov,ABC1,Positive,35.0,,1
-2026-05-21,YouGov,C2DE,Negative,65.0,,1
-2026-05-21,YouGov,C2DE,Positive,33.5,,1
-2026-05-21,YouGov,England,Negative,63.0,,1
-2026-05-21,YouGov,England,Positive,34.5,,1
-2026-05-21,YouGov,London,Negative,51.0,,1
-2026-05-21,YouGov,London,Positive,35.5,,1
-2026-05-21,YouGov,Midlands,Negative,65.0,,1
-2026-05-21,YouGov,Midlands,Positive,34.0,,1
-2026-05-21,YouGov,Northern England,Negative,65.0,,1
-2026-05-21,YouGov,Northern England,Positive,35.5,,1
-2026-05-21,YouGov,Overall,Negative,63.0,,1
-2026-05-21,YouGov,Overall,Positive,34.5,,1
-2026-05-21,YouGov,Scotland,Negative,60.0,,1
-2026-05-21,YouGov,Scotland,Positive,33.0,,1
-2026-05-21,YouGov,Wales,Negative,59.0,,1
-2026-05-21,YouGov,Wales,Positive,36.5,,1
 2026-06-21,YouGov,18-34,Negative,43.0,,1
 2026-06-21,YouGov,18-34,Positive,40.0,,1
 2026-06-21,YouGov,35-49,Negative,49.0,,1
@@ -421,8 +395,6 @@ date,pollster,sample,option,value,base,n_merged
 2026-06-21,YouGov,50-64,Positive,18.0,,1
 2026-06-21,YouGov,65+,Negative,82.0,,1
 2026-06-21,YouGov,65+,Positive,10.0,,1
-2026-06-21,YouGov,ABC1,Negative,65.5,,1
-2026-06-21,YouGov,ABC1,Positive,22.5,,1
 2026-06-21,YouGov,C2DE,Negative,62.0,,1
 2026-06-21,YouGov,C2DE,Positive,19.0,,1
 2026-06-21,YouGov,England,Negative,62.0,,1

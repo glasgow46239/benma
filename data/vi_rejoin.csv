@@ -1,0 +1,243 @@
+date,pollster,sample,option,value,base,n_merged
+2020-02-05,YouGov,Overall,Rejoin,42.0,,1
+2020-02-05,YouGov,Overall,Stay out,40.0,,1
+2020-02-07,BMG Research,Overall,Rejoin,42.0,,1
+2020-02-07,BMG Research,Overall,Stay out,46.0,,1
+2020-03-06,BMG Research,Overall,Rejoin,40.0,,1
+2020-03-06,BMG Research,Overall,Stay out,48.0,,1
+2020-04-09,BMG Research,Overall,Rejoin,43.0,,1
+2020-04-09,BMG Research,Overall,Stay out,47.0,,1
+2020-04-16,YouGov,Overall,Rejoin,43.0,,1
+2020-04-16,YouGov,Overall,Stay out,41.0,,1
+2020-04-18,Kantar,Overall,Rejoin,37.0,,1
+2020-04-18,Kantar,Overall,Stay out,36.0,,1
+2020-05-09,Kantar,Overall,Rejoin,40.0,,1
+2020-05-09,Kantar,Overall,Stay out,32.0,,1
+2020-05-22,YouGov,Overall,Rejoin,42.0,,1
+2020-05-22,YouGov,Overall,Stay out,41.0,,1
+2020-06-13,Kantar,Overall,Rejoin,42.0,,1
+2020-06-13,Kantar,Overall,Stay out,33.0,,1
+2020-07-11,Kantar,Overall,Rejoin,39.0,,1
+2020-07-11,Kantar,Overall,Stay out,33.0,,1
+2020-07-13,Kantar,Overall,Rejoin,33.0,,1
+2020-07-13,Kantar,Overall,Stay out,39.0,,1
+2020-07-26,NatCen,Overall,Rejoin,47.0,,1
+2020-07-26,NatCen,Overall,Stay out,39.0,,1
+2020-08-10,Kantar,Overall,Rejoin,37.0,,1
+2020-08-10,Kantar,Overall,Stay out,33.0,,1
+2020-08-11,YouGov,Overall,Rejoin,43.0,,1
+2020-08-11,YouGov,Overall,Stay out,39.0,,1
+2020-09-21,Kantar,Overall,Rejoin,31.0,,1
+2020-09-21,Kantar,Overall,Stay out,38.0,,1
+2020-11-07,Kantar,Overall,Rejoin,37.0,,1
+2020-11-07,Kantar,Overall,Stay out,33.0,,1
+2020-11-09,Kantar,Overall,Rejoin,37.0,,1
+2020-11-09,Kantar,Overall,Stay out,33.0,,1
+2020-11-27,Deltapoll,Overall,Rejoin,46.0,,1
+2020-11-27,Deltapoll,Overall,Stay out,31.0,,1
+2020-12-12,Kantar,Overall,Rejoin,32.0,,1
+2020-12-12,Kantar,Overall,Stay out,34.0,,1
+2020-12-14,Kantar,Overall,Rejoin,32.0,,1
+2020-12-14,Kantar,Overall,Stay out,34.0,,1
+2020-12-29,Deltapoll,Overall,Rejoin,46.0,,1
+2020-12-29,Deltapoll,Overall,Stay out,32.0,,1
+2021-01-19,YouGov,Overall,Rejoin,42.0,,1
+2021-01-19,YouGov,Overall,Stay out,40.0,,1
+2021-01-23,Kantar,Overall,Rejoin,37.0,,1
+2021-01-23,Kantar,Overall,Stay out,34.0,,1
+2021-01-25,Kantar,Overall,Rejoin,34.0,,1
+2021-01-25,Kantar,Overall,Stay out,37.0,,1
+2021-01-25,YouGov,Overall,Rejoin,42.0,,1
+2021-01-25,YouGov,Overall,Stay out,40.0,,1
+2021-02-17,YouGov,Overall,Rejoin,39.0,,1
+2021-02-17,YouGov,Overall,Stay out,41.0,,1
+2021-02-20,Kantar,Overall,Rejoin,33.0,,1
+2021-02-20,Kantar,Overall,Stay out,33.0,,1
+2021-02-22,Kantar,Overall,Rejoin,33.0,,1
+2021-02-22,Kantar,Overall,Stay out,33.0,,1
+2021-03-16,YouGov,Overall,Rejoin,40.0,,1
+2021-03-16,YouGov,Overall,Stay out,41.0,,1
+2021-03-17,BMG Research,Overall,Rejoin,43.0,,1
+2021-03-17,BMG Research,Overall,Stay out,49.0,,1
+2021-03-19,BMG Research,Overall,Rejoin,43.0,,1
+2021-03-19,BMG Research,Overall,Stay out,49.0,,1
+2021-03-27,Kantar,Overall,Rejoin,38.0,,1
+2021-03-27,Kantar,Overall,Stay out,46.0,,1
+2021-04-22,YouGov,Overall,Rejoin,38.0,,1
+2021-04-22,YouGov,Overall,Stay out,43.0,,1
+2021-04-26,Kantar,Overall,Rejoin,31.0,,1
+2021-04-26,Kantar,Overall,Stay out,37.0,,1
+2021-05-25,YouGov,Overall,Rejoin,39.0,,1
+2021-05-25,YouGov,Overall,Stay out,44.0,,1
+2021-06-20,Savanta,Overall,Rejoin,42.0,,1
+2021-06-20,Savanta,Overall,Stay out,42.0,,1
+2021-06-23,YouGov,Overall,Rejoin,39.0,,1
+2021-06-23,YouGov,Overall,Stay out,41.0,,1
+2021-07-09,Kantar,Overall,Rejoin,33.0,,1
+2021-07-09,Kantar,Overall,Stay out,38.0,,1
+2021-07-21,YouGov,Overall,Rejoin,39.0,,1
+2021-07-21,YouGov,Overall,Stay out,41.0,,1
+2021-08-13,YouGov,Overall,Rejoin,41.0,,1
+2021-08-13,YouGov,Overall,Stay out,41.0,,1
+2021-09-16,YouGov,Overall,Rejoin,41.0,,1
+2021-09-16,YouGov,Overall,Stay out,39.0,,1
+2021-10-13,YouGov,Overall,Rejoin,41.0,,1
+2021-10-13,YouGov,Overall,Stay out,37.0,,1
+2021-11-09,Redfield & Wilton,Overall,Rejoin,44.0,,1
+2021-11-09,Redfield & Wilton,Overall,Stay out,50.0,,1
+2021-11-17,YouGov,Overall,Rejoin,44.0,,1
+2021-11-17,YouGov,Overall,Stay out,39.0,,1
+2021-11-20,Kantar,Overall,Rejoin,34.0,,1
+2021-11-20,Kantar,Overall,Stay out,32.0,,1
+2021-12-03,YouGov,Overall,Rejoin,45.0,,1
+2021-12-03,YouGov,Overall,Stay out,37.0,,1
+2021-12-12,Savanta,Overall,Rejoin,44.0,,1
+2021-12-12,Savanta,Overall,Stay out,43.0,,1
+2021-12-13,Kantar,Overall,Rejoin,36.0,,1
+2021-12-13,Kantar,Overall,Stay out,33.0,,1
+2021-12-23,Opinium,Overall,Rejoin,41.0,,1
+2021-12-23,Opinium,Overall,Stay out,42.0,,1
+2022-01-18,YouGov,Overall,Rejoin,42.0,,1
+2022-01-18,YouGov,Overall,Stay out,39.0,,1
+2022-02-11,YouGov,Overall,Rejoin,44.0,,1
+2022-02-11,YouGov,Overall,Stay out,36.0,,1
+2022-02-20,Redfield & Wilton,Overall,Rejoin,41.0,,1
+2022-02-20,Redfield & Wilton,Overall,Stay out,50.0,,1
+2022-03-17,YouGov,Overall,Rejoin,43.0,,1
+2022-03-17,YouGov,Overall,Stay out,35.0,,1
+2022-04-11,YouGov,Overall,Rejoin,43.0,,1
+2022-04-11,YouGov,Overall,Stay out,38.0,,1
+2022-04-14,Deltapoll,Overall,Rejoin,47.0,,1
+2022-04-14,Deltapoll,Overall,Stay out,40.0,,1
+2022-04-19,Redfield & Wilton,Overall,Rejoin,45.0,,1
+2022-04-19,Redfield & Wilton,Overall,Stay out,47.0,,1
+2022-05-17,YouGov,Overall,Rejoin,41.0,,1
+2022-05-17,YouGov,Overall,Stay out,38.0,,1
+2022-06-10,YouGov,Overall,Rejoin,45.0,,1
+2022-06-10,YouGov,Overall,Stay out,36.0,,1
+2022-06-20,Redfield & Wilton,Overall,Rejoin,48.0,,1
+2022-06-20,Redfield & Wilton,Overall,Stay out,43.0,,1
+2022-07-11,YouGov,Overall,Rejoin,45.0,,1
+2022-07-11,YouGov,Overall,Stay out,38.0,,1
+2022-08-05,YouGov,Overall,Rejoin,45.0,,1
+2022-08-05,YouGov,Overall,Stay out,37.0,,1
+2022-08-19,Redfield & Wilton,Overall,Rejoin,49.0,,1
+2022-08-19,Redfield & Wilton,Overall,Stay out,42.0,,1
+2022-09-21,YouGov,Overall,Rejoin,46.0,,1
+2022-09-21,YouGov,Overall,Stay out,36.0,,1
+2022-10-19,Redfield & Wilton,Overall,Rejoin,52.0,,1
+2022-10-19,Redfield & Wilton,Overall,Stay out,39.0,,1
+2022-11-15,YouGov,Overall,Rejoin,48.0,,1
+2022-11-15,YouGov,Overall,Stay out,33.0,,1
+2022-11-29,BMG Research,Overall,Rejoin,45.0,,1
+2022-11-29,BMG Research,Overall,Stay out,41.0,,1
+2025-03-17,Deltapoll,Overall,Rejoin,49.0,,1
+2025-03-17,Deltapoll,Overall,Stay out,35.0,,1
+2025-05-07,BMG Research,50-64,Rejoin,30.0,,1
+2025-05-07,BMG Research,50-64,Stay out,50.0,,1
+2025-05-07,BMG Research,England and Wales,Rejoin,40.0,,1
+2025-05-07,BMG Research,England and Wales,Stay out,42.0,,1
+2025-05-07,BMG Research,London,Rejoin,47.0,,1
+2025-05-07,BMG Research,London,Stay out,39.0,,1
+2025-05-07,BMG Research,Overall,Rejoin,41.0,,1
+2025-05-07,BMG Research,Overall,Stay out,40.0,,1
+2026-10-31,Deltapoll,35-49,Rejoin,57.0,,1
+2026-10-31,Deltapoll,35-49,Stay out,31.0,,1
+2026-10-31,Deltapoll,50-64,Rejoin,48.0,,1
+2026-10-31,Deltapoll,50-64,Stay out,41.0,,1
+2026-10-31,Deltapoll,65+,Rejoin,33.0,,1
+2026-10-31,Deltapoll,65+,Stay out,55.0,,1
+2026-10-31,Deltapoll,ABC1,Rejoin,54.0,,1
+2026-10-31,Deltapoll,ABC1,Stay out,34.0,,1
+2026-10-31,Deltapoll,C2DE,Rejoin,43.0,,1
+2026-10-31,Deltapoll,C2DE,Stay out,37.0,,1
+2026-10-31,Deltapoll,London,Rejoin,50.0,,1
+2026-10-31,Deltapoll,London,Stay out,34.0,,1
+2026-10-31,Deltapoll,Midlands,Rejoin,49.0,,1
+2026-10-31,Deltapoll,Midlands,Stay out,35.0,,1
+2026-10-31,Deltapoll,Northern England,Rejoin,56.0,,1
+2026-10-31,Deltapoll,Northern England,Stay out,31.0,,1
+2026-10-31,Deltapoll,Overall,Rejoin,50.0,,1
+2026-10-31,Deltapoll,Overall,Stay out,35.0,,1
+2026-10-31,Deltapoll,Scotland,Rejoin,51.0,,1
+2026-10-31,Deltapoll,Scotland,Stay out,28.0,,1
+2026-10-31,Deltapoll,Southern England,Rejoin,47.0,,1
+2026-10-31,Deltapoll,Southern England,Stay out,39.0,,1
+2026-10-31,Deltapoll,Wales,Rejoin,54.0,,1
+2026-10-31,Deltapoll,Wales,Stay out,36.0,,1
+2026-11-07,Deltapoll,18-34,Rejoin,63.5,522,2
+2026-11-07,Deltapoll,18-34,Stay out,17.5,522,2
+2026-11-07,Deltapoll,35-49,Rejoin,57.0,711,1
+2026-11-07,Deltapoll,35-49,Stay out,26.0,711,1
+2026-11-07,Deltapoll,50-64,Rejoin,40.0,327,1
+2026-11-07,Deltapoll,50-64,Stay out,44.0,327,1
+2026-11-07,Deltapoll,65+,Rejoin,37.0,463,1
+2026-11-07,Deltapoll,65+,Stay out,47.0,463,1
+2026-11-07,Deltapoll,ABC1,Rejoin,57.0,1159,1
+2026-11-07,Deltapoll,ABC1,Stay out,30.0,1159,1
+2026-11-07,Deltapoll,C2DE,Rejoin,44.0,837,1
+2026-11-07,Deltapoll,C2DE,Stay out,34.0,837,1
+2026-11-07,Deltapoll,London,Rejoin,48.0,253,1
+2026-11-07,Deltapoll,London,Stay out,28.0,253,1
+2026-11-07,Deltapoll,Midlands,Rejoin,50.0,338,1
+2026-11-07,Deltapoll,Midlands,Stay out,32.0,338,1
+2026-11-07,Deltapoll,Northern England,Rejoin,50.0,486,1
+2026-11-07,Deltapoll,Northern England,Stay out,30.0,486,1
+2026-11-07,Deltapoll,Overall,Rejoin,51.0,2023,1
+2026-11-07,Deltapoll,Overall,Stay out,31.0,2023,1
+2026-11-07,Deltapoll,Scotland,Rejoin,65.0,179,1
+2026-11-07,Deltapoll,Scotland,Stay out,22.0,179,1
+2026-11-07,Deltapoll,Southern England,Rejoin,50.0,670,1
+2026-11-07,Deltapoll,Southern England,Stay out,36.0,670,1
+2026-11-14,Deltapoll,18-34,Rejoin,59.9,518,2
+2026-11-14,Deltapoll,18-34,Stay out,17.0,518,2
+2026-11-14,Deltapoll,35-49,Rejoin,51.0,718,1
+2026-11-14,Deltapoll,35-49,Stay out,25.0,718,1
+2026-11-14,Deltapoll,50-64,Rejoin,51.0,328,1
+2026-11-14,Deltapoll,50-64,Stay out,30.0,328,1
+2026-11-14,Deltapoll,65+,Rejoin,33.0,463,1
+2026-11-14,Deltapoll,65+,Stay out,54.0,463,1
+2026-11-14,Deltapoll,ABC1,Rejoin,54.0,1118,1
+2026-11-14,Deltapoll,ABC1,Stay out,33.0,1118,1
+2026-11-14,Deltapoll,C2DE,Rejoin,43.0,877,1
+2026-11-14,Deltapoll,C2DE,Stay out,29.0,877,1
+2026-11-14,Deltapoll,London,Rejoin,55.0,249,1
+2026-11-14,Deltapoll,London,Stay out,21.0,249,1
+2026-11-14,Deltapoll,Midlands,Rejoin,46.0,336,1
+2026-11-14,Deltapoll,Midlands,Stay out,36.0,336,1
+2026-11-14,Deltapoll,Northern England,Rejoin,49.0,492,1
+2026-11-14,Deltapoll,Northern England,Stay out,32.0,492,1
+2026-11-14,Deltapoll,Overall,Rejoin,49.0,2026,1
+2026-11-14,Deltapoll,Overall,Stay out,31.0,2026,1
+2026-11-14,Deltapoll,Scotland,Rejoin,54.0,175,1
+2026-11-14,Deltapoll,Scotland,Stay out,23.0,175,1
+2026-11-14,Deltapoll,Southern England,Rejoin,48.0,669,1
+2026-11-14,Deltapoll,Southern England,Stay out,32.0,669,1
+2026-11-14,Deltapoll,Wales,Rejoin,43.0,103,1
+2026-11-14,Deltapoll,Wales,Stay out,33.0,103,1
+2026-11-28,Deltapoll,18-34,Rejoin,58.2,543,2
+2026-11-28,Deltapoll,18-34,Stay out,19.9,543,2
+2026-11-28,Deltapoll,35-49,Rejoin,45.0,697,1
+2026-11-28,Deltapoll,35-49,Stay out,34.0,697,1
+2026-11-28,Deltapoll,50-64,Rejoin,38.0,350,1
+2026-11-28,Deltapoll,50-64,Stay out,46.0,350,1
+2026-11-28,Deltapoll,65+,Rejoin,32.0,485,1
+2026-11-28,Deltapoll,65+,Stay out,54.0,485,1
+2026-11-28,Deltapoll,ABC1,Rejoin,50.0,1165,1
+2026-11-28,Deltapoll,ABC1,Stay out,38.0,1165,1
+2026-11-28,Deltapoll,C2DE,Rejoin,37.0,901,1
+2026-11-28,Deltapoll,C2DE,Stay out,37.0,901,1
+2026-11-28,Deltapoll,London,Rejoin,46.0,289,1
+2026-11-28,Deltapoll,London,Stay out,34.0,289,1
+2026-11-28,Deltapoll,Midlands,Rejoin,43.0,347,1
+2026-11-28,Deltapoll,Midlands,Stay out,39.0,347,1
+2026-11-28,Deltapoll,Northern England,Rejoin,43.0,500,1
+2026-11-28,Deltapoll,Northern England,Stay out,38.0,500,1
+2026-11-28,Deltapoll,Overall,Rejoin,44.0,2076,1
+2026-11-28,Deltapoll,Overall,Stay out,37.0,2076,1
+2026-11-28,Deltapoll,Scotland,Rejoin,62.0,178,1
+2026-11-28,Deltapoll,Scotland,Stay out,21.0,178,1
+2026-11-28,Deltapoll,Southern England,Rejoin,42.0,659,1
+2026-11-28,Deltapoll,Southern England,Stay out,41.0,659,1
+2026-11-28,Deltapoll,Wales,Rejoin,38.0,103,1
+2026-11-28,Deltapoll,Wales,Stay out,36.0,103,1
