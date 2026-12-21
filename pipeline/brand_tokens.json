@@ -1,6 +1,6 @@
 {
   "$about": "Britain Elects style tokens. THIS IS THE ONLY FILE TO EDIT. Run `python build.py` (or push and let the Action do it) to regenerate be.css and be.js.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "parties": {
     "con": {
       "names": [
@@ -63,10 +63,10 @@
         "the SNP",
         "SNP"
       ],
-      "fill": "#A88A00",
-      "text": "#806A00",
-      "fillDark": "#A88A00",
-      "textDark": "#A88A00"
+      "fill": "#FCE044",
+      "text": "#83742B",
+      "fillDark": "#FCE044",
+      "textDark": "#FCE044"
     },
     "pc": {
       "names": [
