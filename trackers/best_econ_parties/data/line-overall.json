@@ -2,7 +2,7 @@
   "meta": {
     "trackerName": "Best party on the economy: all parties",
     "subgroup": "UK/GB",
-    "generated": "2026-12-21T15:09:09Z",
+    "generated": "2026-12-21T23:07:54Z",
     "bandwidthDays": 90,
     "minPollsInWindow": 2,
     "bootstrapIterations": 200,
@@ -26094,7 +26094,7 @@
     },
     {
       "date": "2026-08-23",
-      "pollster": "More in Common [ 5 ]",
+      "pollster": "More in Common",
       "values": {
         "Con": 13.0,
         "Lab": 21.0,
