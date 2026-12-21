@@ -237,7 +237,7 @@
     {
       "name": "SNP",
       "col": 7,
-      "color": "#A88A00",
+      "color": "#FCE044",
       "includeInLine": true,
       "includeInBar": false
     },
