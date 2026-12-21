@@ -734,6 +734,30 @@
       "pollsterAlpha": 0.5,
       "houseWindowDays": 120,
       "houseShrink": 4
+    },
+    "vi_indyref_all": {
+      "bandwidthDays": 90,
+      "minPollsInWindow": 2,
+      "marginOfError": 3,
+      "maxGapDays": 90
+    },
+    "vi_eu_all": {
+      "bandwidthDays": 90,
+      "minPollsInWindow": 2,
+      "marginOfError": 3,
+      "breaks": [
+        {
+          "date": "23/06/2016",
+          "label": "EU referendum",
+          "bandwidthDays": 45
+        },
+        {
+          "date": "31/01/2020",
+          "label": "UK leaves the EU",
+          "bandwidthDays": 120
+        }
+      ],
+      "maxGapDays": 90
     }
   }
 }
