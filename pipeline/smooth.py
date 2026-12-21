@@ -270,6 +270,84 @@ def _estimate(nearby, t, bw, linear, alpha=0.0):
     return round(sum(w * y for w, (_, y) in zip(ws, nearby)) / w_sum, 2)
 
 
+
+def _arrays(data_points):
+    """Polls as arrays sorted by date, so each window is a slice (same results as scanning lists)."""
+    pts = sorted(data_points, key=lambda d: d[0])
+    codes = {}
+    return (np.array([d[0] for d in pts], dtype=float),
+            np.array([d[1] for d in pts], dtype=float),
+            np.array([codes.setdefault(d[2], len(codes)) for d in pts], dtype=np.int64))
+
+
+def _window(A, t, bw):
+    ts = A[0]
+    return int(np.searchsorted(ts, t - bw, "left")), int(np.searchsorted(ts, t + bw, "right"))
+
+
+def _estimate_arr(A, lo, hi, t, bw, linear, alpha=0.0):
+    """_estimate on the slice lo:hi of _arrays() output."""
+    ts, ys, pid = A[0][lo:hi], A[1][lo:hi], A[2][lo:hi]
+    xs = ts - t
+    u = np.abs(xs) / bw
+    ws = np.where(u < 1, (1 - u ** 3) ** 3, 0.0)
+    if alpha > 0:
+        tot = np.bincount(pid, weights=ws)[pid]
+        with np.errstate(divide="ignore", invalid="ignore"):
+            ws = np.where(tot > 0, ws / tot ** alpha, 0.0)
+    w_sum = ws.sum()
+    if w_sum <= 0:
+        return None
+    n = len(xs)
+    if linear and n >= 3 and (xs.min() < 0 < xs.max() or n >= 4) and xs.max() > xs.min():
+        sx, sxx = (ws * xs).sum(), (ws * xs * xs).sum()
+        sy, sxy = (ws * ys).sum(), (ws * xs * ys).sum()
+        det = w_sum * (sxx + SLOPE_RIDGE) - sx * sx
+        if abs(det) > 1e-9:
+            return round(float((sy * (sxx + SLOPE_RIDGE) - sx * sxy) / det), 2)
+    return round(float((ws * ys).sum() / w_sum), 2)
+
+
+
+def _loess_many(A, t_values, bw, min_polls, linear, alpha=0.0):
+    """_estimate_arr for every t at once (one padded matrix of windows). Returns (values, counts)."""
+    ts, ys, pid = A
+    T = np.asarray(t_values, dtype=float)
+    if len(T) == 0 or len(ts) == 0:
+        return [None] * len(T), np.zeros(len(T), int)
+    lo = np.searchsorted(ts, T - bw, "left"); hi = np.searchsorted(ts, T + bw, "right")
+    n = hi - lo
+    W = int(n.max())
+    if W == 0:
+        return [None] * len(T), n
+    idx = lo[:, None] + np.arange(W)[None, :]
+    valid = idx < hi[:, None]
+    idx = np.minimum(idx, len(ts) - 1)
+    xs = np.where(valid, ts[idx] - T[:, None], 0.0)
+    yv = np.where(valid, ys[idx], 0.0)
+    u = np.abs(xs) / bw
+    ws = np.where(valid & (u < 1), (1 - u ** 3) ** 3, 0.0)
+    if alpha > 0:
+        P = int(pid.max()) + 1
+        key = np.arange(len(T))[:, None] * P + pid[idx]
+        tot = np.bincount(key.ravel(), weights=ws.ravel(), minlength=len(T) * P)[key]
+        with np.errstate(divide="ignore", invalid="ignore"):
+            ws = np.where(tot > 0, ws / tot ** alpha, 0.0)
+    w_sum = ws.sum(1)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        mean = (ws * yv).sum(1) / w_sum
+        out = mean
+        if linear:
+            xmin = np.where(valid, xs, np.inf).min(1); xmax = np.where(valid, xs, -np.inf).max(1)
+            sx, sxx = (ws * xs).sum(1), (ws * xs * xs).sum(1)
+            sy, sxy = (ws * yv).sum(1), (ws * xs * yv).sum(1)
+            det = w_sum * (sxx + SLOPE_RIDGE) - sx * sx
+            use = (n >= 3) & (((xmin < 0) & (0 < xmax)) | (n >= 4)) & (xmax > xmin) & (np.abs(det) > 1e-9)
+            out = np.where(use, (sy * (sxx + SLOPE_RIDGE) - sx * sxy) / det, mean)
+    ok = (n >= max(min_polls, 1)) & (w_sum > 0)
+    return [round(float(v), 2) if k else None for v, k in zip(out, ok)], n
+
+
 SLOPE_RIDGE = 60.0
 
 
@@ -309,16 +387,18 @@ def house_adjust(pts, bw, min_polls, linear, alpha, window, shrink=4.0, label=""
             continue
         m = kernel_loess_simple(others, bw, max(1, min_polls), [d[0] for d in own], linear=linear, alpha=alpha)
         by_p[name] = [(d[0], d[1] - mi) for d, mi in zip(own, m) if mi is not None]
+    arr = {p: (np.array([r[0] for r in v], float), np.array([r[1] for r in v], float))
+           for p, v in by_p.items()}
     out, latest = [], {}
     for t, y, p in pts:
-        num = den = 0.0
-        for tj, rj in by_p.get(p, ()):
-            if tj == t:
-                continue
-            w = tricube_weight((tj - t) / window)
-            num += w * rj
-            den += w
-        h = num / (den + shrink) if den > 0 else 0.0
+        h = 0.0
+        if p in arr:
+            tj, rj = arr[p]
+            u = np.abs(tj - t) / window
+            w = np.where((u < 1) & (tj != t), (1 - u ** 3) ** 3, 0.0)
+            den = w.sum()
+            if den > 0:
+                h = float((w * rj).sum() / (den + shrink))
         out.append((t, y - h, p))
         if t >= latest.get(p, (-1, 0))[0]:
             latest[p] = (t, h)
@@ -334,33 +414,25 @@ def kernel_loess(data_points, bandwidth_days, min_polls, step_days=1,
     if not data_points:
         return []
     bw = bandwidth_days
-    ts = [d[0] for d in data_points]
-    ts_sorted = sorted(ts)
-    t_min, t_max = min(ts), max(ts)
+    A = _arrays(data_points)
+    ts_sorted = A[0].tolist()
+    grid = []
+    t = ts_sorted[0]
+    while t <= ts_sorted[-1]:
+        grid.append(t); t += step_days
+    vals, n = _loess_many(A, grid, bw, min_polls, linear, alpha)
+    G = np.asarray(grid, float)
+    wide = np.searchsorted(A[0], G + bw * 1.8, "right") - np.searchsorted(A[0], G - bw * 1.8, "left")
     results = []
-    t = t_min
-    while t <= t_max:
-        nearby = [d for d in data_points if abs(d[0] - t) <= bw]
-        if len(nearby) < min_polls or _in_gap(ts_sorted, t, max_gap):
+    for k, t in enumerate(grid):
+        if n[k] < min_polls or _in_gap(ts_sorted, t, max_gap):
             results.append((t, None, False))
-            t += step_days
-            continue
-        wider    = [d for d in data_points if abs(d[0] - t) <= bw * 1.8]
-        is_sparse = len(wider) < min_polls * 2
-        results.append((t, _estimate(nearby, t, bw, linear, alpha), is_sparse))
-        t += step_days
+        else:
+            results.append((t, vals[k], bool(wide[k] < min_polls * 2)))
     return results
 
 def kernel_loess_simple(data_points, bandwidth_days, min_polls, t_values, linear=False, alpha=0.0):
-    bw = bandwidth_days
-    results = []
-    for t in t_values:
-        nearby = [d for d in data_points if abs(d[0] - t) <= bw]
-        if len(nearby) < min_polls:
-            results.append(None)
-            continue
-        results.append(_estimate(nearby, t, bw, linear, alpha))
-    return results
+    return _loess_many(_arrays(data_points), t_values, bandwidth_days, min_polls, linear, alpha)[0]
 
 def bootstrap_ci(data_points, bandwidth_days, min_polls, t_values,
                  n_boot=200, ci_low=5, ci_high=95, margin_of_error=0, linear=False,
