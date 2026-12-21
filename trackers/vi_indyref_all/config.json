@@ -1,0 +1,75 @@
+{
+  "pipeline": "smooth",
+  "trackerName": "Scottish independence",
+  "smoothing": {
+    "bootstrapIterations": 200
+  },
+  "skipPollsterPatterns": [],
+  "subgroups": [
+    {
+      "name": "Scotland",
+      "value": "scotland",
+      "barIncludeOther": false,
+      "barParties": [
+        "Yes",
+        "No"
+      ]
+    }
+  ],
+  "parties": [
+    {
+      "name": "Yes",
+      "col": 2,
+      "color": "#2A6FB0",
+      "includeInLine": true,
+      "includeInBar": true
+    },
+    {
+      "name": "No",
+      "col": 2,
+      "color": "#E07A1F",
+      "includeInLine": true,
+      "includeInBar": true
+    }
+  ],
+  "referenceElection": {
+    "label": "2014 referendum",
+    "date": "18/09/2014",
+    "results": {
+      "Yes": 44.7,
+      "No": 55.3
+    }
+  },
+  "output": {
+    "lineJsonPath": "trackers/vi_indyref_all/data/line.json",
+    "summaryCsvPath": "trackers/vi_indyref_all/data/summary.csv",
+    "barCsvPath": "trackers/vi_indyref_all/data/bar.csv",
+    "lineCsvPath": "trackers/vi_indyref_all/data/line.csv",
+    "subgroups": {
+      "scotland": {
+        "datawrapperLineChartId": "",
+        "datawrapperBarChartId": ""
+      }
+    }
+  },
+  "dataSource": {
+    "type": "long_csv",
+    "path": "data/vi_indyref.csv"
+  },
+  "page": {
+    "type": "vi",
+    "cards": [
+      "Yes",
+      "No"
+    ],
+    "changeDays": 60,
+    "groups": [
+      {
+        "id": "scotland",
+        "label": "Scottish voters",
+        "section": "",
+        "short": "Scottish voters"
+      }
+    ]
+  }
+}

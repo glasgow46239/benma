@@ -1,0 +1,79 @@
+{
+  "pipeline": "smooth",
+  "trackerName": "EU membership",
+  "smoothing": {
+    "bootstrapIterations": 200
+  },
+  "skipPollsterPatterns": [],
+  "subgroups": [
+    {
+      "name": "UK/GB",
+      "value": "overall",
+      "barIncludeOther": false,
+      "barParties": [
+        "Remain",
+        "Leave"
+      ]
+    }
+  ],
+  "parties": [
+    {
+      "name": "Remain",
+      "col": 2,
+      "color": "#2A6FB0",
+      "includeInLine": true,
+      "includeInBar": true
+    },
+    {
+      "name": "Leave",
+      "col": 2,
+      "color": "#E07A1F",
+      "includeInLine": true,
+      "includeInBar": true
+    }
+  ],
+  "referenceElection": {
+    "label": "2016 referendum",
+    "date": "23/06/2016",
+    "results": {
+      "Remain": 48.1,
+      "Leave": 51.9
+    }
+  },
+  "output": {
+    "lineJsonPath": "trackers/vi_eu_all/data/line.json",
+    "summaryCsvPath": "trackers/vi_eu_all/data/summary.csv",
+    "barCsvPath": "trackers/vi_eu_all/data/bar.csv",
+    "lineCsvPath": "trackers/vi_eu_all/data/line.csv",
+    "subgroups": {
+      "overall": {
+        "datawrapperLineChartId": "",
+        "datawrapperBarChartId": ""
+      }
+    }
+  },
+  "dataSource": {
+    "type": "long_csv",
+    "path": "data/vi_eu.csv",
+    "aliases": {
+      "remain / rejoin": "remain",
+      "leave / stay out": "leave"
+    }
+  },
+  "page": {
+    "type": "vi",
+    "cards": [
+      "Remain",
+      "Leave"
+    ],
+    "changeDays": 60,
+    "groups": [
+      {
+        "id": "overall",
+        "label": "All voters",
+        "section": "",
+        "short": "voters"
+      }
+    ]
+  }
+}

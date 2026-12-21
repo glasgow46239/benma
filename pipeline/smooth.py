@@ -122,7 +122,8 @@ def fetch_polls_long(config):
     """Read a long-format CSV (date, pollster, sample, option, value, ...)
     built by the parser repo, and pivot it into the same poll dicts the
     Google-Sheets path produces.  Config: "dataSource": {"type": "long_csv",
-    "path": "data/ldr_davey.csv"} (path relative to the repo root)."""
+    "path": "data/ldr_davey.csv"} (path relative to the repo root). Optional "aliases" map a
+    parser option to a series name: {"remain / rejoin": "remain"}."""
     src           = config["dataSource"]
     skip_patterns = config.get("skipPollsterPatterns", [])
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -141,7 +142,7 @@ def fetch_polls_long(config):
             if since and r["date"] < since:
                 continue
             o = r["option"].lower()
-            o = _OPTION_ALIASES.get(o, o)
+            o = src.get("aliases", {}).get(o, _OPTION_ALIASES.get(o, o))
             if o not in want:
                 continue
             key = (r["date"], r["pollster"], r["sample"].strip().lower())
