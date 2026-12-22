@@ -54,6 +54,11 @@ date,pollster,sample,option,value,base,n_merged
 2025-05-01,Opinium,Wales,LDem,8.0,2050,1
 2025-05-01,Opinium,Wales,Lab,23.0,2050,1
 2025-05-01,Opinium,Wales,Ref,7.0,2050,1
+2025-05-07,BMG Research,England,Con,16.0,,2
+2025-05-07,BMG Research,England,Grn,5.0,,2
+2025-05-07,BMG Research,England,LDem,8.0,,2
+2025-05-07,BMG Research,England,Lab,17.0,,2
+2025-05-07,BMG Research,England,Ref,21.0,,2
 2025-05-07,BMG Research,England and Wales,Con,16.0,,1
 2025-05-07,BMG Research,England and Wales,Grn,5.0,,1
 2025-05-07,BMG Research,England and Wales,LDem,8.0,,1
@@ -64,6 +69,21 @@ date,pollster,sample,option,value,base,n_merged
 2025-05-07,BMG Research,London,LDem,10.0,,1
 2025-05-07,BMG Research,London,Lab,31.0,,1
 2025-05-07,BMG Research,London,Ref,13.0,,1
+2025-05-07,BMG Research,Midlands,Con,15.5,,2
+2025-05-07,BMG Research,Midlands,Grn,5.5,,2
+2025-05-07,BMG Research,Midlands,LDem,6.0,,2
+2025-05-07,BMG Research,Midlands,Lab,14.0,,2
+2025-05-07,BMG Research,Midlands,Ref,24.5,,2
+2025-05-07,BMG Research,Northern England,Con,12.7,,3
+2025-05-07,BMG Research,Northern England,Grn,6.7,,3
+2025-05-07,BMG Research,Northern England,LDem,7.3,,3
+2025-05-07,BMG Research,Northern England,Lab,14.0,,3
+2025-05-07,BMG Research,Northern England,Ref,23.7,,3
+2025-05-07,BMG Research,Southern England,Con,16.3,,3
+2025-05-07,BMG Research,Southern England,Grn,3.3,,3
+2025-05-07,BMG Research,Southern England,LDem,8.7,,3
+2025-05-07,BMG Research,Southern England,Lab,15.0,,3
+2025-05-07,BMG Research,Southern England,Ref,22.0,,3
 2025-05-26,YouGov,18-34,Con,7.0,,1
 2025-05-26,YouGov,18-34,Grn,8.0,,1
 2025-05-26,YouGov,18-34,LDem,8.0,,1
@@ -624,6 +644,16 @@ date,pollster,sample,option,value,base,n_merged
 2026-09-07,YouGov,Overall,LDem,5.0,,1
 2026-09-07,YouGov,Overall,Lab,19.0,,1
 2026-09-07,YouGov,Overall,Ref,9.0,,1
+2026-09-11,Survation,18-34,Con,14.0,,2
+2026-09-11,Survation,18-34,Grn,17.0,,2
+2026-09-11,Survation,18-34,LDem,9.5,,2
+2026-09-11,Survation,18-34,Lab,27.0,,2
+2026-09-11,Survation,18-34,Ref,19.0,,2
+2026-09-11,Survation,35-49,Con,16.5,,2
+2026-09-11,Survation,35-49,Grn,6.5,,2
+2026-09-11,Survation,35-49,LDem,8.0,,2
+2026-09-11,Survation,35-49,Lab,29.5,,2
+2026-09-11,Survation,35-49,Ref,16.5,,2
 2026-09-11,Survation,50-64,Con,18.0,,1
 2026-09-11,Survation,50-64,Grn,1.0,,1
 2026-09-11,Survation,50-64,LDem,7.0,,1
@@ -689,6 +719,16 @@ date,pollster,sample,option,value,base,n_merged
 2026-09-11,Survation,Wales,LDem,6.0,,1
 2026-09-11,Survation,Wales,Lab,24.0,,1
 2026-09-11,Survation,Wales,Ref,21.0,,1
+2026-10-02,Survation,18-34,Con,15.0,,2
+2026-10-02,Survation,18-34,Grn,14.5,,2
+2026-10-02,Survation,18-34,LDem,8.5,,2
+2026-10-02,Survation,18-34,Lab,33.5,,2
+2026-10-02,Survation,18-34,Ref,15.5,,2
+2026-10-02,Survation,35-49,Con,18.5,,2
+2026-10-02,Survation,35-49,Grn,5.5,,2
+2026-10-02,Survation,35-49,LDem,6.0,,2
+2026-10-02,Survation,35-49,Lab,30.5,,2
+2026-10-02,Survation,35-49,Ref,19.5,,2
 2026-10-02,Survation,50-64,Con,17.0,,1
 2026-10-02,Survation,50-64,Grn,4.0,,1
 2026-10-02,Survation,50-64,LDem,6.0,,1

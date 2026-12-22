@@ -361,6 +361,14 @@ date,pollster,sample,option,value,base,n_merged
 2012-09-17,Ipsos,Overall,Lab,25.0,,1
 2013-03-11,Ipsos,Overall,Con,27.0,,1
 2013-03-11,Ipsos,Overall,Lab,26.0,,1
+2013-09-09,Ipsos,Overall,Con,38.0,,2
+2013-09-09,Ipsos,Overall,Lab,20.0,,2
+2014-03-12,Ipsos,Overall,Con,35.0,,2
+2014-03-12,Ipsos,Overall,Lab,22.0,,2
+2014-09-09,Ipsos,Overall,Con,45.0,,2
+2014-09-09,Ipsos,Overall,Lab,20.0,,2
+2015-04-15,Ipsos,Overall,Con,41.0,,2
+2015-04-15,Ipsos,Overall,Lab,23.0,,2
 2015-07-04,B.E.N.M.A.,Overall,Con,39.0,,1
 2015-07-04,B.E.N.M.A.,Overall,Lab,18.0,,1
 2015-10-08,B.E.N.M.A.,Overall,Con,40.0,,1
@@ -415,6 +423,10 @@ date,pollster,sample,option,value,base,n_merged
 2019-11-08,Panelbase,Overall,Lab,21.0,,1
 2019-11-09,Deltapoll,Overall,Con,48.0,,1
 2019-11-09,Deltapoll,Overall,Lab,28.0,,1
+2019-12-01,Ipsos,Overall,Con,44.0,,2
+2019-12-01,Ipsos,Overall,Lab,20.0,,2
+2020-10-01,Ipsos,Overall,Con,41.0,,2
+2020-10-01,Ipsos,Overall,Lab,23.0,,2
 2020-12-07,YouGov,18-34,Con,23.0,,1
 2020-12-07,YouGov,18-34,Lab,18.0,,1
 2021-02-11,Opinium,Overall,Con,36.0,,1
@@ -813,6 +825,36 @@ date,pollster,sample,option,value,base,n_merged
 2026-07-02,Opinium,Southern England,Lab,18.0,,1
 2026-07-02,Opinium,Wales,Con,29.0,,1
 2026-07-02,Opinium,Wales,Lab,22.0,,1
+2026-09-22,Survation,18-34,Con,43.0,,2
+2026-09-22,Survation,18-34,Lab,30.5,,2
+2026-09-22,Survation,35-49,Con,39.5,,2
+2026-09-22,Survation,35-49,Lab,25.5,,2
+2026-09-22,Survation,50-64,Con,33.0,,1
+2026-09-22,Survation,50-64,Lab,29.0,,1
+2026-09-22,Survation,65+,Con,22.0,,1
+2026-09-22,Survation,65+,Lab,45.0,,1
+2026-09-22,Survation,ABC1,Con,41.0,,1
+2026-09-22,Survation,ABC1,Lab,32.0,,1
+2026-09-22,Survation,C2DE,Con,29.0,,1
+2026-09-22,Survation,C2DE,Lab,32.0,,1
+2026-09-22,Survation,England,Con,36.0,,1
+2026-09-22,Survation,England,Lab,32.0,,1
+2026-09-22,Survation,London,Con,44.0,,1
+2026-09-22,Survation,London,Lab,34.0,,1
+2026-09-22,Survation,Midlands,Con,34.0,,1
+2026-09-22,Survation,Midlands,Lab,29.0,,1
+2026-09-22,Survation,Northern England,Con,40.0,,1
+2026-09-22,Survation,Northern England,Lab,27.0,,1
+2026-09-22,Survation,Northern Ireland,Con,34.0,,1
+2026-09-22,Survation,Northern Ireland,Lab,32.0,,1
+2026-09-22,Survation,Overall,Con,35.0,,1
+2026-09-22,Survation,Overall,Lab,32.0,,1
+2026-09-22,Survation,Scotland,Con,36.0,,1
+2026-09-22,Survation,Scotland,Lab,29.0,,1
+2026-09-22,Survation,Southern England,Con,30.0,,1
+2026-09-22,Survation,Southern England,Lab,37.0,,1
+2026-09-22,Survation,Wales,Con,35.0,,1
+2026-09-22,Survation,Wales,Lab,32.0,,1
 2026-10-01,Opinium,18-34,Con,39.5,,2
 2026-10-01,Opinium,18-34,Lab,17.0,,2
 2026-10-01,Opinium,35-49,Con,33.0,,2
@@ -835,6 +877,36 @@ date,pollster,sample,option,value,base,n_merged
 2026-10-01,Opinium,Southern England,Lab,25.0,,2
 2026-10-01,Opinium,Wales,Con,28.0,,2
 2026-10-01,Opinium,Wales,Lab,22.0,,2
+2026-10-02,Survation,18-34,Con,50.5,,2
+2026-10-02,Survation,18-34,Lab,22.5,,2
+2026-10-02,Survation,35-49,Con,38.0,,2
+2026-10-02,Survation,35-49,Lab,23.0,,2
+2026-10-02,Survation,50-64,Con,34.0,,1
+2026-10-02,Survation,50-64,Lab,27.0,,1
+2026-10-02,Survation,65+,Con,28.0,,1
+2026-10-02,Survation,65+,Lab,43.0,,1
+2026-10-02,Survation,ABC1,Con,43.0,,1
+2026-10-02,Survation,ABC1,Lab,31.0,,1
+2026-10-02,Survation,C2DE,Con,33.0,,1
+2026-10-02,Survation,C2DE,Lab,26.0,,1
+2026-10-02,Survation,England,Con,39.0,,1
+2026-10-02,Survation,England,Lab,28.0,,1
+2026-10-02,Survation,London,Con,45.0,,1
+2026-10-02,Survation,London,Lab,29.0,,1
+2026-10-02,Survation,Midlands,Con,41.0,,1
+2026-10-02,Survation,Midlands,Lab,27.0,,1
+2026-10-02,Survation,Northern England,Con,42.0,,1
+2026-10-02,Survation,Northern England,Lab,28.0,,1
+2026-10-02,Survation,Northern Ireland,Con,33.0,,1
+2026-10-02,Survation,Northern Ireland,Lab,37.0,,1
+2026-10-02,Survation,Overall,Con,38.0,,1
+2026-10-02,Survation,Overall,Lab,29.0,,1
+2026-10-02,Survation,Scotland,Con,37.0,,1
+2026-10-02,Survation,Scotland,Lab,32.0,,1
+2026-10-02,Survation,Southern England,Con,34.0,,1
+2026-10-02,Survation,Southern England,Lab,30.0,,1
+2026-10-02,Survation,Wales,Con,29.0,,1
+2026-10-02,Survation,Wales,Lab,21.0,,1
 2026-10-24,Deltapoll,18-34,Con,25.2,518,2
 2026-10-24,Deltapoll,18-34,Lab,56.4,518,2
 2026-10-24,Deltapoll,35-49,Con,29.0,640,1
@@ -859,8 +931,8 @@ date,pollster,sample,option,value,base,n_merged
 2026-10-24,Deltapoll,Scotland,Lab,60.0,170,1
 2026-10-24,Deltapoll,Southern England,Con,40.0,634,1
 2026-10-24,Deltapoll,Southern England,Lab,38.0,634,1
-2026-10-31,Deltapoll,18-34,Con,23.5,575,2
-2026-10-31,Deltapoll,18-34,Lab,55.0,575,2
+2026-10-31,Deltapoll,18-34,Con,23.5,,2
+2026-10-31,Deltapoll,18-34,Lab,55.0,,2
 2026-10-31,Deltapoll,35-49,Con,31.0,,1
 2026-10-31,Deltapoll,35-49,Lab,47.0,,1
 2026-10-31,Deltapoll,50-64,Con,48.0,,1
