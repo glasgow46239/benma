@@ -419,6 +419,44 @@ date,pollster,sample,option,value,base,n_merged
 2026-03-11,Ipsos,65+,Positive,17.0,,1
 2026-03-11,Ipsos,Overall,Negative,37.0,,1
 2026-03-11,Ipsos,Overall,Positive,30.0,,1
+2026-03-14,YouGov,16-24,Negative,32.0,149,1
+2026-03-14,YouGov,16-24,Positive,40.0,149,1
+2026-03-14,YouGov,35-49,Negative,24.0,475,1
+2026-03-14,YouGov,35-49,Positive,24.0,475,1
+2026-03-14,YouGov,50-64,Negative,42.0,308,1
+2026-03-14,YouGov,50-64,Positive,13.0,308,1
+2026-03-14,YouGov,65+,Negative,48.0,286,1
+2026-03-14,YouGov,65+,Positive,11.0,286,1
+2026-03-14,YouGov,ABC1,Negative,34.1,644,2
+2026-03-14,YouGov,ABC1,Positive,19.3,644,2
+2026-03-14,YouGov,C2DE,Negative,38.0,387,1
+2026-03-14,YouGov,C2DE,Positive,14.0,387,1
+2026-03-14,YouGov,Central,Negative,38.0,148,1
+2026-03-14,YouGov,Central,Positive,16.0,148,1
+2026-03-14,YouGov,Fife Lothians,Negative,32.0,216,1
+2026-03-14,YouGov,Fife Lothians,Positive,24.0,216,1
+2026-03-14,YouGov,Glasgow,Negative,27.0,113,1
+2026-03-14,YouGov,Glasgow,Positive,34.0,113,1
+2026-03-14,YouGov,Green,Negative,6.0,153,1
+2026-03-14,YouGov,Green,Positive,65.0,153,1
+2026-03-14,YouGov,Highlands & Islands,Negative,34.0,115,1
+2026-03-14,YouGov,Highlands & Islands,Positive,21.0,115,1
+2026-03-14,YouGov,Labour,Negative,37.0,100,1
+2026-03-14,YouGov,Labour,Positive,26.0,100,1
+2026-03-14,YouGov,Mid-Scotland &,Negative,38.0,142,1
+2026-03-14,YouGov,Mid-Scotland &,Positive,18.0,142,1
+2026-03-14,YouGov,North East Scotland,Negative,37.0,178,1
+2026-03-14,YouGov,North East Scotland,Positive,18.0,178,1
+2026-03-14,YouGov,Ref,Negative,67.0,167,1
+2026-03-14,YouGov,Ref,Positive,6.0,167,1
+2026-03-14,YouGov,SNP,Negative,23.0,259,1
+2026-03-14,YouGov,SNP,Positive,27.0,259,1
+2026-03-14,YouGov,Scotland,Negative,35.0,1217,1
+2026-03-14,YouGov,Scotland,Positive,20.0,1217,1
+2026-03-14,YouGov,South Scotland,Negative,34.0,182,1
+2026-03-14,YouGov,South Scotland,Positive,17.0,182,1
+2026-03-14,YouGov,West Scotland,Negative,39.0,122,1
+2026-03-14,YouGov,West Scotland,Positive,12.0,122,1
 2026-03-19,Opinium,18-34,Negative,19.0,2050,1
 2026-03-19,Opinium,18-34,Positive,33.0,2050,1
 2026-03-19,Opinium,35-49,Negative,30.0,2050,1
@@ -869,6 +907,34 @@ date,pollster,sample,option,value,base,n_merged
 2026-08-18,YouGov,65+,Positive,10.0,,1
 2026-08-18,YouGov,Overall,Negative,48.0,,1
 2026-08-18,YouGov,Overall,Positive,19.0,,1
+2026-08-29,YouGov,16-24,Negative,27.0,141,1
+2026-08-29,YouGov,16-24,Positive,42.0,141,1
+2026-08-29,YouGov,35-49,Negative,34.0,412,1
+2026-08-29,YouGov,35-49,Positive,26.0,412,1
+2026-08-29,YouGov,50-64,Negative,49.0,282,1
+2026-08-29,YouGov,50-64,Positive,21.0,282,1
+2026-08-29,YouGov,65+,Negative,61.0,264,1
+2026-08-29,YouGov,65+,Positive,8.0,264,1
+2026-08-29,YouGov,ABC1,Negative,43.7,580,2
+2026-08-29,YouGov,ABC1,Positive,22.1,580,2
+2026-08-29,YouGov,C2DE,Negative,46.0,349,1
+2026-08-29,YouGov,C2DE,Positive,16.0,349,1
+2026-08-29,YouGov,Central,Negative,53.0,112,1
+2026-08-29,YouGov,Central,Positive,19.0,112,1
+2026-08-29,YouGov,Glasgow,Negative,35.0,114,1
+2026-08-29,YouGov,Glasgow,Positive,31.0,114,1
+2026-08-29,YouGov,Lothians,Negative,44.0,192,1
+2026-08-29,YouGov,Lothians,Positive,25.0,192,1
+2026-08-29,YouGov,Mid-Scotland & Fife,Negative,43.0,128,1
+2026-08-29,YouGov,Mid-Scotland & Fife,Positive,22.0,128,1
+2026-08-29,YouGov,North East Scotland,Negative,41.0,180,1
+2026-08-29,YouGov,North East Scotland,Positive,24.0,180,1
+2026-08-29,YouGov,Scotland,Negative,44.0,1098,1
+2026-08-29,YouGov,Scotland,Positive,23.0,1098,1
+2026-08-29,YouGov,South Scotland,Negative,51.0,144,1
+2026-08-29,YouGov,South Scotland,Positive,18.0,144,1
+2026-08-29,YouGov,West Scotland,Negative,42.0,135,1
+2026-08-29,YouGov,West Scotland,Positive,21.0,135,1
 2026-09-10,Opinium,18-34,Negative,22.0,,1
 2026-09-10,Opinium,18-34,Positive,33.0,,1
 2026-09-10,Opinium,35-49,Negative,33.0,,1
@@ -1069,6 +1135,34 @@ date,pollster,sample,option,value,base,n_merged
 2026-10-02,Survation,Southern England,Positive,18.0,,1
 2026-10-02,Survation,Wales,Negative,46.0,,1
 2026-10-02,Survation,Wales,Positive,5.0,,1
+2026-10-02,YouGov,16-24,Negative,31.0,136,1
+2026-10-02,YouGov,16-24,Positive,41.0,136,1
+2026-10-02,YouGov,35-49,Negative,38.0,397,1
+2026-10-02,YouGov,35-49,Positive,24.0,397,1
+2026-10-02,YouGov,50-64,Negative,51.0,272,1
+2026-10-02,YouGov,50-64,Positive,17.0,272,1
+2026-10-02,YouGov,65+,Negative,58.0,254,1
+2026-10-02,YouGov,65+,Positive,13.0,254,1
+2026-10-02,YouGov,ABC1,Negative,47.6,561,2
+2026-10-02,YouGov,ABC1,Positive,21.6,561,2
+2026-10-02,YouGov,C2DE,Negative,45.0,337,1
+2026-10-02,YouGov,C2DE,Positive,16.0,337,1
+2026-10-02,YouGov,Central,Negative,41.0,137,1
+2026-10-02,YouGov,Central,Positive,27.0,137,1
+2026-10-02,YouGov,Glasgow,Negative,39.0,125,1
+2026-10-02,YouGov,Glasgow,Positive,29.0,125,1
+2026-10-02,YouGov,Lothians,Negative,38.0,153,1
+2026-10-02,YouGov,Lothians,Positive,26.0,153,1
+2026-10-02,YouGov,Mid-Scotland & Fife,Negative,52.0,133,1
+2026-10-02,YouGov,Mid-Scotland & Fife,Positive,17.0,133,1
+2026-10-02,YouGov,North East Scotland,Negative,47.0,175,1
+2026-10-02,YouGov,North East Scotland,Positive,13.0,175,1
+2026-10-02,YouGov,Scotland,Negative,45.0,1060,1
+2026-10-02,YouGov,Scotland,Positive,21.0,1060,1
+2026-10-02,YouGov,South Scotland,Negative,50.0,139,1
+2026-10-02,YouGov,South Scotland,Positive,19.0,139,1
+2026-10-02,YouGov,West Scotland,Negative,53.0,102,1
+2026-10-02,YouGov,West Scotland,Positive,19.0,102,1
 2026-10-08,Opinium,18-34,Negative,25.0,,1
 2026-10-08,Opinium,18-34,Positive,30.0,,1
 2026-10-08,Opinium,35-49,Negative,39.0,,1
