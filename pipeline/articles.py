@@ -10,6 +10,7 @@ Each item: title, url, date (YYYY-MM-DD), desc, image (cover image URL or "").
 Usage: python pipeline/articles.py
 """
 import email.utils
+import html
 import json
 import os
 import re
@@ -95,6 +96,8 @@ def main():
     if not items:
         print(f"articles: nothing fetched; keeping {OUT}")
         return
+    for it in items:   # Substack writes some punctuation as codes, e.g. &#8217; for an apostrophe
+        it["title"], it["desc"] = html.unescape(it["title"]), html.unescape(it["desc"])
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         json.dump({"source": SITE, "items": items}, f, indent=1, ensure_ascii=False)
