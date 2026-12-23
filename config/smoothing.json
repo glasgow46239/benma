@@ -20,11 +20,12 @@
       "bandwidthDays": 240,
       "minPollsInWindow": 2,
       "marginOfError": 4,
-      "maxGapDays": 90
+      "maxGapDays": 180
     },
     "ldr_badenoch_all": {
       "bandwidthDays": 120,
       "minPollsInWindow": 4,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "bandwidthDays": 80,
@@ -83,6 +84,7 @@
     "ldr_blair_all": {
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "scotland": {
           "bandwidthDays": 60
@@ -95,6 +97,7 @@
     "ldr_brown_all": {
       "bandwidthDays": 60,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "bandwidthDays": 80
@@ -139,6 +142,7 @@
       ],
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "scotland": {
           "bandwidthDays": 60
@@ -159,6 +163,7 @@
       ],
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "bandwidthDays": 120
@@ -209,6 +214,7 @@
       ],
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "bandwidthDays": 120
@@ -251,6 +257,7 @@
     "ldr_davey_all": {
       "bandwidthDays": 100,
       "minPollsInWindow": 4,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "minPollsInWindow": 2
@@ -298,6 +305,7 @@
     "ldr_farage_all": {
       "bandwidthDays": 80,
       "minPollsInWindow": 4,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "bandwidthDays": 120,
@@ -356,6 +364,7 @@
     "ldr_johnson_all": {
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "scotland": {
           "bandwidthDays": 60
@@ -368,6 +377,7 @@
     "ldr_may_all": {
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "scotland": {
           "bandwidthDays": 60
@@ -380,6 +390,7 @@
     "ldr_miliband": {
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "bandwidthDays": 120
@@ -422,6 +433,7 @@
     "ldr_polanski_all": {
       "bandwidthDays": 80,
       "minPollsInWindow": 4,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "minPollsInWindow": 2
@@ -478,6 +490,7 @@
       ],
       "bandwidthDays": 100,
       "minPollsInWindow": 4,
+      "maxGapDays": 60,
       "subgroups": {
         "65+": {
           "bandwidthDays": 120,
@@ -536,6 +549,7 @@
     "ldr_sunak_all": {
       "bandwidthDays": 80,
       "minPollsInWindow": 2,
+      "maxGapDays": 60,
       "subgroups": {
         "scotland": {
           "bandwidthDays": 60
