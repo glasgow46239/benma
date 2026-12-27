@@ -2,7 +2,7 @@
   "meta": {
     "trackerName": "Scottish independence",
     "subgroup": "Scotland",
-    "generated": "2026-12-26T12:17:55Z",
+    "generated": "2026-12-27T12:32:16Z",
     "bandwidthDays": 90,
     "minPollsInWindow": 2,
     "bootstrapIterations": 200,
