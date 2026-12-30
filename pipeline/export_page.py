@@ -9,6 +9,9 @@ reads the line-<subgroup>.csv files smooth.py already wrote and writes:
                                     (and, for leader pages, the comparison set)
     <data dir>/page-<slug>.json     one file per group: smoothed segments,
                                     uncertainty bands and individual polls
+    <data dir>/polls-<slug>.json    the latest polls (pollster, date, sample size, figures)
+                                    for the "Latest polls" table. Written for every tracker;
+                                    the website shows it where a page's "show" has "table"
 
 Pages that combine several trackers (the all-leaders page) are defined in
 pages/<name>.json instead; see export_leaders_page().
@@ -39,13 +42,19 @@ The "page" block (all keys optional except "type"):
     }
 """
 import argparse
+import contextlib
 import csv
 import datetime as dt
 import glob
+import io
 import json
 import os
 
+import smooth
+
 EPOCH = dt.date(1970, 1, 1)
+TABLE_POLLS = 50           # polls per group in polls-<slug>.json
+NOT_POLLS = ("B.E.N.M.A.",)  # estimates and election results in the poll files, not polls
 
 DEFAULT_GROUPS = [
     {"id": "overall", "label": "All voters", "section": "", "short": "voters"},
@@ -118,6 +127,32 @@ def read_line_csv(path, parties, windows):
     return out
 
 
+def poll_table(config, group_ids):
+    """{group id: the latest polls, newest first}, each {"d": day, "who": pollster, "n": sample size or None,
+    "v": {series: tenths}}. The date is the middle of the fieldwork, as on the chart."""
+    with contextlib.redirect_stdout(io.StringIO()):
+        polls = smooth.fetch_polls(config)   # the same polls, with the same exclusions, as the average
+    bases = {}
+    src = config["dataSource"]
+    if src.get("type") == "long_csv":
+        with open(src["path"], newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                # a figure merged from several rows (n_merged) has their bases added up, which counts
+                # people twice when it is two questions in one poll, so leave the sample size out
+                if r.get("base") and r.get("n_merged", "1") == "1":
+                    bases[(r["date"], r["pollster"], r["sample"].strip().lower())] = int(float(r["base"]))
+    out = {g: [] for g in group_ids}
+    for p in polls:
+        gid = p["subgroup"].lower().replace(" ", "-")
+        vals = {k: t10(v) for k, v in p["values"].items() if v is not None}
+        if gid not in out or not vals or p["pollster"].startswith(NOT_POLLS):
+            continue
+        iso = p["date"].strftime("%Y-%m-%d")
+        out[gid].append({"d": day(iso), "who": p["pollster"],
+                         "n": bases.get((iso, p["pollster"], p["subgroup"].lower())), "v": vals})
+    return {g: sorted(rows, key=lambda r: (-r["d"], r["who"]))[:TABLE_POLLS] for g, rows in out.items()}
+
+
 def encode_segs(segs):
     enc = []
     for pts in segs:
@@ -183,6 +218,9 @@ def export_tracker(config_path):
                            "bandwidthDays": next((s.get("bandwidthDays") for s in config.get("subgroups", [])
                                                   if s["value"].replace(" ", "-") == g["id"]),
                                                  config.get("smoothing", {}).get("bandwidthDays"))})
+    for gid, rows in poll_table(config, [g["id"] for g in groups_out]).items():
+        with open(os.path.join(data_dir, f"polls-{gid}.json"), "w") as f:
+            json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
     index = {
         "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "type": page["type"],
