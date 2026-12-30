@@ -909,6 +909,8 @@ date,pollster,sample,option,value,base,n_merged
 2025-11-01,More in Common,Southern England,Positive,15.8,,3
 2025-11-01,More in Common,Wales,Negative,35.9,,1
 2025-11-01,More in Common,Wales,Positive,15.1,,1
+2025-11-02,YouGov,16-24,Negative,51.0,124,1
+2025-11-02,YouGov,16-24,Positive,15.0,124,1
 2025-11-02,YouGov,18-34,Negative,36.0,,1
 2025-11-02,YouGov,18-34,Positive,16.0,,1
 2025-11-02,YouGov,35-49,Negative,48.0,,1
@@ -917,8 +919,28 @@ date,pollster,sample,option,value,base,n_merged
 2025-11-02,YouGov,50-64,Positive,23.0,,1
 2025-11-02,YouGov,65+,Negative,47.0,,1
 2025-11-02,YouGov,65+,Positive,38.0,,1
+2025-11-02,YouGov,ABC1,Negative,61.0,529,1
+2025-11-02,YouGov,ABC1,Positive,15.0,529,1
+2025-11-02,YouGov,C2DE,Negative,63.0,488,1
+2025-11-02,YouGov,C2DE,Positive,14.0,488,1
+2025-11-02,YouGov,Central,Negative,65.0,121,1
+2025-11-02,YouGov,Central,Positive,13.0,121,1
+2025-11-02,YouGov,Glasgow,Negative,64.0,102,1
+2025-11-02,YouGov,Glasgow,Positive,8.0,102,1
+2025-11-02,YouGov,Lothians,Negative,69.0,166,1
+2025-11-02,YouGov,Lothians,Positive,11.0,166,1
+2025-11-02,YouGov,Mid-Scotland & Fife,Negative,58.0,125,1
+2025-11-02,YouGov,Mid-Scotland & Fife,Positive,16.0,125,1
+2025-11-02,YouGov,North East Scotland,Negative,52.0,156,1
+2025-11-02,YouGov,North East Scotland,Positive,19.0,156,1
 2025-11-02,YouGov,Overall,Negative,53.0,,1
 2025-11-02,YouGov,Overall,Positive,20.0,,1
+2025-11-02,YouGov,Scotland,Negative,62.0,1017,1
+2025-11-02,YouGov,Scotland,Positive,15.0,1017,1
+2025-11-02,YouGov,South Scotland,Negative,66.0,140,1
+2025-11-02,YouGov,South Scotland,Positive,12.0,140,1
+2025-11-02,YouGov,West Scotland,Negative,60.0,110,1
+2025-11-02,YouGov,West Scotland,Positive,17.0,110,1
 2025-11-06,Opinium,18-34,Negative,30.0,,2
 2025-11-06,Opinium,18-34,Positive,26.0,,2
 2025-11-06,Opinium,35-49,Negative,45.0,,2
