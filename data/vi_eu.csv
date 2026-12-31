@@ -731,6 +731,8 @@ date,pollster,sample,option,value,base,n_merged
 2022-11-15,YouGov,Overall,Remain / Rejoin,48.0,,1
 2022-11-29,BMG Research,Overall,Leave / Stay out,41.0,,1
 2022-11-29,BMG Research,Overall,Remain / Rejoin,45.0,,1
+2025-02-28,YouGov,Scotland,Leave / Stay out,21.0,1200,1
+2025-02-28,YouGov,Scotland,Remain / Rejoin,63.0,1200,1
 2025-03-17,Deltapoll,Overall,Leave / Stay out,35.0,,1
 2025-03-17,Deltapoll,Overall,Remain / Rejoin,49.0,,1
 2025-05-07,BMG Research,50-64,Leave / Stay out,50.0,,1
