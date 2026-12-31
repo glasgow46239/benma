@@ -1,11 +1,12 @@
 {
-  "_readme": "One place for smoothing settings. Per tracker: bandwidthDays / minPollsInWindow / marginOfError (tracker-wide), plus 'subgroups' overrides keyed by subgroup value (lowercase, e.g. 'overall', '65+'); a subgroup not listed inherits the tracker-wide value. 'defaults' apply to every tracker unless it sets the same key: localLinear (sloped local fit; removes lag at the latest edge) and maxGapDays (no curve is drawn where the polls either side of a date are further apart than this). Per tracker you can also set 'enabled': false to stop it being rebuilt and listed (its last output stays on the site until removed), and 'name' to label it in trackers/index.csv.",
+  "_readme": "One place for smoothing settings. Per tracker: bandwidthDays / minPollsInWindow / marginOfError (tracker-wide), plus 'subgroups' overrides keyed by subgroup value (lowercase, e.g. 'overall', '65+'); a subgroup not listed inherits the tracker-wide value. 'defaults' apply to every tracker unless it sets the same key: localLinear (sloped local fit; removes lag at the latest edge) and maxGapDays (no curve is drawn where the polls either side of a date are further apart than this). linkToOverall moves each subsample poll by the gap between that poll's own GB-wide figure and the GB-wide line before smoothing, so subsamples don't inherit the lean of the few pollsters that publish them. Per tracker you can also set 'enabled': false to stop it being rebuilt and listed (its last output stays on the site until removed), and 'name' to label it in trackers/index.csv.",
   "defaults": {
     "localLinear": true,
     "maxGapDays": 45,
     "pollsterAlpha": 0.5,
     "houseWindowDays": 120,
-    "houseShrink": 4
+    "houseShrink": 4,
+    "linkToOverall": true
   },
   "trackers": {
     "best_econ_all": {

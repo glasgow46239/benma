@@ -5,7 +5,7 @@ Smooths every Britain Elects tracker and publishes the results for Datawrapper a
 ## Where things are
 - `trackers/<id>/config.json`: one per tracker (parties/series, data source, subgroups, Datawrapper chart ids, `page` block for the website). Most read a parser CSV: `"dataSource": {"type": "long_csv", "path": "data/<file>.csv"}`.
 - `data/*.csv`: tracker CSVs pushed here by the parser's Publish tracker data workflow. Don't edit by hand.
-- `config/smoothing.json`: **all smoothing settings**, defaults then per tracker and per subgroup: bandwidthDays, minPollsInWindow, localLinear, maxGapDays (no line across longer gaps), breaks (smooth separately either side, e.g. elections), pollsterAlpha (damping), houseWindowDays / houseShrink (rolling house effects), marginOfError.
+- `config/smoothing.json`: **all smoothing settings**, defaults then per tracker and per subgroup: bandwidthDays, minPollsInWindow, localLinear, maxGapDays (no line across longer gaps), breaks (smooth separately either side, e.g. elections), pollsterAlpha (damping), houseWindowDays / houseShrink (rolling house effects), marginOfError, linkToOverall (subsamples tied to the GB-wide line, `link_to_overall` in smooth.py).
 - `pipeline/smooth.py`: the smoother; `pipeline/run_all.py` runs every enabled tracker; `pipeline/export_page.py --all` writes the website JSON; `pipeline/articles.py` fetches Substack (via the Apps Script relay in `substack_relay.gs`).
 - `trackers/<id>/data/compare-*.csv`: days-in-office comparisons (Burnham v past PMs, Badenoch v past Leaders of the Opposition).
 - `.github/workflows/nightly.yml`: the nightly run (smooth, export, articles, commit).

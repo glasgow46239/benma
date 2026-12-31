@@ -545,7 +545,77 @@ def generate_headline(polls, config, latest_smooth, subgroup_label=None):
 # Core build functions (operate on a filtered poll list)
 # ---------------------------------------------------------------------------
 
-def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None):
+OVERALL = "overall"
+LINK_LEAN_DAYS = 120        # a poll with no GB figure borrows its pollster's lean from this window
+
+
+def link_to_overall(polls, overall_polls, overall_json, config):
+    """Tie a subsample to the GB-wide line (settings: "linkToOverall").
+
+    Few pollsters publish every breakdown, so a subsample's own average takes on the lean of those that do.
+    Before smoothing, each poll's subsample figure moves by the gap between that poll's own GB figure and
+    our GB line on the day: a poll with Davey 5 points above the line has all its groups lowered by 5. The
+    gaps between groups inside a poll stay as published.
+
+    * A poll with no GB figure within 3 days uses its pollster's average gap over +/-120 days, shrunk
+      toward 0 when there are few; with none to go on it stays as published.
+    * B.E.N.M.A. rows (election results, not polls) are never moved.
+    Returns new polls for the fit; the published figures are untouched."""
+    breaks = sorted(days_since_epoch(datetime.strptime(b["date"].strip(), "%d/%m/%Y"))
+                    for b in config.get("breaks", []))
+    seg = lambda t: int(np.searchsorted(breaks, t, "right"))
+
+    lines = {}                      # (party, segment) -> days, values of the GB line
+    for pts in overall_json["series"].values():
+        for q in pts:
+            if q["value"] is not None:
+                lines.setdefault((q["party"], seg(q["t"])), []).append((q["t"], q["value"]))
+    lines = {k: tuple(np.array(a, float) for a in zip(*sorted(v))) for k, v in lines.items()}
+
+    def gb(party, t):
+        """The GB line on day t, or at its nearest day up to 10 days away on the same side of a break."""
+        if (party, seg(t)) not in lines:
+            return None
+        ts, vs = lines[party, seg(t)]
+        i = int(np.abs(ts - t).argmin())
+        return float(vs[i]) if abs(ts[i] - t) <= 10 else None
+
+    gaps = {}                       # (party, pollster) -> days, that pollster's GB figure minus the GB line
+    for p in overall_polls:
+        t = days_since_epoch(p["date"])
+        for party, v in p["values"].items():
+            h = gb(party, t) if v is not None else None
+            if h is not None:
+                gaps.setdefault((party, p["pollster"]), []).append((t, v - h, v))
+    gaps = {k: tuple(np.array(a, float) for a in zip(*v)) for k, v in gaps.items()}
+
+    out, moved, borrowed = [], 0, 0
+    for p in polls:
+        t, vals = days_since_epoch(p["date"]), dict(p["values"])
+        if not p["pollster"].upper().startswith("B.E.N.M.A"):
+            for party, v in p["values"].items():
+                g = gaps.get((party, p["pollster"]))
+                h = gb(party, t) if v is not None and g else None
+                if h is None:
+                    continue
+                days = np.abs(g[0] - t)
+                i = int(days.argmin())
+                if days[i] <= 3:
+                    shift = g[2][i] - h
+                    moved += 1
+                else:
+                    u = days / LINK_LEAN_DAYS
+                    w = np.where(u < 1, (1 - u ** 3) ** 3, 0.0)
+                    shift = float((w * g[1]).sum() / (w.sum() + 1))
+                    borrowed += 1
+                vals[party] = min(100.0, max(0.0, v - shift))
+        out.append({**p, "values": vals})
+    print(f"  Linked to the GB line: {moved} figures by their poll's own GB figure, {borrowed} by the pollster's lean")
+    return out
+
+
+def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None, fit_polls=None):
+    """fit_polls: the figures to smooth when they differ from the published ones (see link_to_overall)."""
     global_bw        = config["smoothing"]["bandwidthDays"]
     global_min_polls = config["smoothing"]["minPollsInWindow"]
     n_boot           = config["smoothing"].get("bootstrapIterations", 200)
@@ -603,7 +673,7 @@ def build_line_json(polls, config, subgroup_label=None, subgroup_cfg=None):
         name = party["name"]
         all_pts = [
             (days_since_epoch(p["date"]), p["values"][name], p["pollster"])
-            for p in polls
+            for p in (fit_polls or polls)
             if p["values"].get(name) is not None
         ]
         if not all_pts:
@@ -1254,6 +1324,15 @@ def main():
         # --- Subgroup mode: run pipeline once per subgroup ---
         print(f"Subgroup mode: {len(subgroups)} subgroups")
         subgroup_results = []  # collect (label, line_json) for summary CSV
+
+        # The GB-wide line comes first: every other subsample is tied to it
+        overall_sg = next((g for g in subgroups if g["value"] == OVERALL), None)
+        overall_polls = filter_polls_by_subgroup(all_polls, OVERALL) if overall_sg else []
+        overall_json = None
+        if len(subgroups) > 1 and overall_polls and config.get("smoothing", {}).get("linkToOverall", False):
+            print("\nBuilding the GB-wide line...")
+            overall_json = build_line_json(overall_polls, config, subgroup_label=overall_sg.get("name", OVERALL),
+                                           subgroup_cfg=overall_sg)
         for sg in subgroups:
             sg_value = sg["value"]
             sg_label = sg.get("name", sg_value)
@@ -1269,7 +1348,11 @@ def main():
             hist_series, hist_polls = load_historical_series(config, subgroup_value=sg_value)
 
             print("  Building smoothed series...")
-            line_json = build_line_json(polls, config, subgroup_label=sg_label, subgroup_cfg=sg)
+            if overall_json and sg_value == OVERALL:
+                line_json = overall_json
+            else:
+                fit = link_to_overall(polls, overall_polls, overall_json, config) if overall_json else None
+                line_json = build_line_json(polls, config, subgroup_label=sg_label, subgroup_cfg=sg, fit_polls=fit)
             bar_csv   = build_bar_csv(polls, config, subgroup_cfg=sg, line_json=line_json)
 
             line_json_path, bar_csv_path, line_csv_path, dw_line_id, dw_bar_id = \
